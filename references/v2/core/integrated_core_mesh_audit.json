@@ -1,0 +1,482 @@
+{
+  "scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "trace_sha256": "97abd1a14a20dd211ead34953ddef2d8d05ebe5d248d5a4e5f0f30ae9f28cb33",
+  "source_masterplan_sha256": "1b5b894a4d17878a87862aedb1404511c62017d027b66410a984b40d71c96fd9",
+  "source_masterplan_sha256_matches": true,
+  "reference_verified": true,
+  "validation_mode": "geometry_and_reference",
+  "scene_version": "0.6.0",
+  "metadata_core_landscape": {
+    "lawns": 26,
+    "trees": 60,
+    "trace_file": "references/v2/core/core_landscape_trace.json"
+  },
+  "all_scene_trees": 1471,
+  "fixed_tree_count": 60,
+  "actual_trunks_inside_protected_core": 60,
+  "unique_tree_matches": 60,
+  "max_fixed_tree_centre_error_m": 1.859071883278923e-06,
+  "float_storage_tolerance_m": 2e-05,
+  "unexpected_tree_indices_inside_core": [],
+  "legacy_meshes_found": [],
+  "actual_lawn_mesh_count": 26,
+  "ring_reference_section": "Ground glazing datum; upper facade and roof retreat follow HENN section, audited separately in v3",
+  "ring_expected_inner_outer_radius_m": [
+    118.52015519999999,
+    150.59433760000002
+  ],
+  "ring_actual_min_max_radius_m": [
+    118.5201476692523,
+    150.59434526637818
+  ],
+  "ring_max_radius_error_m": 7.666378166959475e-06,
+  "tree_matches": [
+    {
+      "id": "T01",
+      "mesh_tree_index": 8,
+      "centre_error_m": 1.3984519721893338e-06
+    },
+    {
+      "id": "T02",
+      "mesh_tree_index": 9,
+      "centre_error_m": 1.2062470112328192e-06
+    },
+    {
+      "id": "T03",
+      "mesh_tree_index": 10,
+      "centre_error_m": 1.1903741414796737e-06
+    },
+    {
+      "id": "T04",
+      "mesh_tree_index": 11,
+      "centre_error_m": 1.0386523650933979e-06
+    },
+    {
+      "id": "T05",
+      "mesh_tree_index": 12,
+      "centre_error_m": 5.839000849549092e-07
+    },
+    {
+      "id": "T06",
+      "mesh_tree_index": 13,
+      "centre_error_m": 1.495283781659011e-06
+    },
+    {
+      "id": "T07",
+      "mesh_tree_index": 14,
+      "centre_error_m": 1.9245080558035467e-07
+    },
+    {
+      "id": "T08",
+      "mesh_tree_index": 15,
+      "centre_error_m": 6.456648899278389e-07
+    },
+    {
+      "id": "T09",
+      "mesh_tree_index": 16,
+      "centre_error_m": 1.859071883278923e-06
+    },
+    {
+      "id": "T10",
+      "mesh_tree_index": 17,
+      "centre_error_m": 1.6891681742959453e-06
+    },
+    {
+      "id": "T11",
+      "mesh_tree_index": 18,
+      "centre_error_m": 5.57770294246457e-07
+    },
+    {
+      "id": "T12",
+      "mesh_tree_index": 19,
+      "centre_error_m": 1.358627759792944e-06
+    },
+    {
+      "id": "T13",
+      "mesh_tree_index": 20,
+      "centre_error_m": 3.499583404322823e-07
+    },
+    {
+      "id": "T14",
+      "mesh_tree_index": 21,
+      "centre_error_m": 5.977322490858201e-07
+    },
+    {
+      "id": "T15",
+      "mesh_tree_index": 22,
+      "centre_error_m": 7.581023975136606e-07
+    },
+    {
+      "id": "T16",
+      "mesh_tree_index": 23,
+      "centre_error_m": 3.419069202689957e-07
+    },
+    {
+      "id": "T17",
+      "mesh_tree_index": 24,
+      "centre_error_m": 1.0963756367436565e-06
+    },
+    {
+      "id": "T18",
+      "mesh_tree_index": 25,
+      "centre_error_m": 2.171214395793027e-07
+    },
+    {
+      "id": "T19",
+      "mesh_tree_index": 26,
+      "centre_error_m": 3.1797626505810333e-07
+    },
+    {
+      "id": "T20",
+      "mesh_tree_index": 27,
+      "centre_error_m": 6.977614992992257e-07
+    },
+    {
+      "id": "T21",
+      "mesh_tree_index": 28,
+      "centre_error_m": 7.968876405980258e-07
+    },
+    {
+      "id": "T22",
+      "mesh_tree_index": 29,
+      "centre_error_m": 1.516687044409147e-07
+    },
+    {
+      "id": "T23",
+      "mesh_tree_index": 30,
+      "centre_error_m": 5.55379231093599e-07
+    },
+    {
+      "id": "T24",
+      "mesh_tree_index": 31,
+      "centre_error_m": 4.126571384657641e-07
+    },
+    {
+      "id": "T25",
+      "mesh_tree_index": 32,
+      "centre_error_m": 7.091835304480301e-07
+    },
+    {
+      "id": "T26",
+      "mesh_tree_index": 33,
+      "centre_error_m": 5.852612747472647e-07
+    },
+    {
+      "id": "T27",
+      "mesh_tree_index": 34,
+      "centre_error_m": 4.0063394195673823e-07
+    },
+    {
+      "id": "T28",
+      "mesh_tree_index": 35,
+      "centre_error_m": 1.1396008274266539e-06
+    },
+    {
+      "id": "T29",
+      "mesh_tree_index": 36,
+      "centre_error_m": 5.739158691417172e-07
+    },
+    {
+      "id": "T30",
+      "mesh_tree_index": 37,
+      "centre_error_m": 5.382459225154145e-07
+    },
+    {
+      "id": "T31",
+      "mesh_tree_index": 38,
+      "centre_error_m": 5.26177878543715e-07
+    },
+    {
+      "id": "T32",
+      "mesh_tree_index": 39,
+      "centre_error_m": 4.22463061303323e-07
+    },
+    {
+      "id": "T33",
+      "mesh_tree_index": 40,
+      "centre_error_m": 7.332233410483266e-07
+    },
+    {
+      "id": "T34",
+      "mesh_tree_index": 41,
+      "centre_error_m": 3.893705099028106e-07
+    },
+    {
+      "id": "T35",
+      "mesh_tree_index": 42,
+      "centre_error_m": 1.5483580725814778e-06
+    },
+    {
+      "id": "T36",
+      "mesh_tree_index": 43,
+      "centre_error_m": 2.707480088335091e-07
+    },
+    {
+      "id": "T37",
+      "mesh_tree_index": 44,
+      "centre_error_m": 8.648897634856777e-07
+    },
+    {
+      "id": "T38",
+      "mesh_tree_index": 45,
+      "centre_error_m": 1.736113615562739e-06
+    },
+    {
+      "id": "T39",
+      "mesh_tree_index": 46,
+      "centre_error_m": 3.754882853486759e-07
+    },
+    {
+      "id": "T40",
+      "mesh_tree_index": 47,
+      "centre_error_m": 6.284469978857956e-07
+    },
+    {
+      "id": "T41",
+      "mesh_tree_index": 48,
+      "centre_error_m": 2.7954891947127916e-07
+    },
+    {
+      "id": "T42",
+      "mesh_tree_index": 49,
+      "centre_error_m": 6.98257682318701e-07
+    },
+    {
+      "id": "T43",
+      "mesh_tree_index": 50,
+      "centre_error_m": 8.756956868705754e-07
+    },
+    {
+      "id": "T44",
+      "mesh_tree_index": 51,
+      "centre_error_m": 1.1487297964017594e-06
+    },
+    {
+      "id": "T45",
+      "mesh_tree_index": 52,
+      "centre_error_m": 6.348639463790957e-07
+    },
+    {
+      "id": "T46",
+      "mesh_tree_index": 53,
+      "centre_error_m": 6.999496249717581e-07
+    },
+    {
+      "id": "T47",
+      "mesh_tree_index": 54,
+      "centre_error_m": 9.088659406558563e-07
+    },
+    {
+      "id": "T48",
+      "mesh_tree_index": 55,
+      "centre_error_m": 1.168400682614833e-06
+    },
+    {
+      "id": "T49",
+      "mesh_tree_index": 56,
+      "centre_error_m": 6.744068721285212e-07
+    },
+    {
+      "id": "T50",
+      "mesh_tree_index": 57,
+      "centre_error_m": 1.3238822311845733e-06
+    },
+    {
+      "id": "T51",
+      "mesh_tree_index": 58,
+      "centre_error_m": 8.188791036480913e-07
+    },
+    {
+      "id": "T52",
+      "mesh_tree_index": 59,
+      "centre_error_m": 1.183796840916919e-06
+    },
+    {
+      "id": "T53",
+      "mesh_tree_index": 60,
+      "centre_error_m": 7.635123472361389e-08
+    },
+    {
+      "id": "T54",
+      "mesh_tree_index": 61,
+      "centre_error_m": 1.0605386788691432e-06
+    },
+    {
+      "id": "T55",
+      "mesh_tree_index": 62,
+      "centre_error_m": 2.7819109080981476e-07
+    },
+    {
+      "id": "T56",
+      "mesh_tree_index": 63,
+      "centre_error_m": 1.4214456871453897e-07
+    },
+    {
+      "id": "T57",
+      "mesh_tree_index": 64,
+      "centre_error_m": 2.2973437333077263e-07
+    },
+    {
+      "id": "T58",
+      "mesh_tree_index": 65,
+      "centre_error_m": 4.637231036927017e-08
+    },
+    {
+      "id": "T59",
+      "mesh_tree_index": 66,
+      "centre_error_m": 1.4679635274078609e-06
+    },
+    {
+      "id": "T60",
+      "mesh_tree_index": 67,
+      "centre_error_m": 2.233532958943641e-07
+    }
+  ],
+  "scope": "Integrated-mesh position/topology audit. No surveyed accuracy or in-game driving test is implied.",
+  "pass": true,
+  "academic_bars": {
+    "source_sha256": "54986bd2b521ad4bf71cd03810c828351da301035cf77384ae04b8fc4481f0eb",
+    "expected_count": 27,
+    "actual_count": 27,
+    "missing": [],
+    "maximum_bbox_error_m": 1.2883203095197132e-05,
+    "total_protected_core_overlap_m2": 0.0,
+    "checks": [
+      {
+        "name": "academic_west_00",
+        "bbox_max_error_m": 7.0396484002791115e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_west_01",
+        "bbox_max_error_m": 1.2883203095197132e-05,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_west_02",
+        "bbox_max_error_m": 6.883593793332875e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_west_03",
+        "bbox_max_error_m": 4.9626952760037966e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_west_04",
+        "bbox_max_error_m": 7.294726609850477e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_west_05",
+        "bbox_max_error_m": 7.52285160825777e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southwest_00",
+        "bbox_max_error_m": 5.19082027441109e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southwest_01",
+        "bbox_max_error_m": 4.177148362472144e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southwest_02",
+        "bbox_max_error_m": 1.7212890210823388e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southwest_03",
+        "bbox_max_error_m": 5.53515633298739e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southwest_04",
+        "bbox_max_error_m": 3.680371123410805e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southwest_05",
+        "bbox_max_error_m": 2.2367187794079655e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southwest_06",
+        "bbox_max_error_m": 6.459570297809114e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southwest_07",
+        "bbox_max_error_m": 7.465820309599803e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_south_00",
+        "bbox_max_error_m": 7.041796961244473e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_south_01",
+        "bbox_max_error_m": 7.041796961244473e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_south_02",
+        "bbox_max_error_m": 7.235546848339436e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southeast_00",
+        "bbox_max_error_m": 6.893359350728497e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southeast_01",
+        "bbox_max_error_m": 3.7292968755071345e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southeast_02",
+        "bbox_max_error_m": 7.007421849932144e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southeast_03",
+        "bbox_max_error_m": 7.007421849932144e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_southeast_04",
+        "bbox_max_error_m": 6.573632797012761e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_east_00",
+        "bbox_max_error_m": 3.900390575256461e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_east_01",
+        "bbox_max_error_m": 3.900390575256461e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_east_02",
+        "bbox_max_error_m": 7.1355469794059905e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_east_03",
+        "bbox_max_error_m": 4.781836067914992e-06,
+        "protected_core_overlap_m2": 0.0
+      },
+      {
+        "name": "academic_east_04",
+        "bbox_max_error_m": 6.964453181544377e-06,
+        "protected_core_overlap_m2": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "method": "All scene meshes except explicit core layers, tree parts and global base terrain; triangle footprints with any vertex <=1.6m, projected and intersected against 26 exact grass polygons; physical road/wall meshes always considered; visual-only layers entirely <=0.076m classified as below grass.",
+  "problems": [],
+  "below_grass_visual_layers": [
+    {
+      "name": "LAND_north_forecourt_underlay__paving",
+      "min_y_m": 0.03999999910593033,
+      "max_y_m": 0.03999999910593033,
+      "overlap_lawn_m2": 49.22858,
+      "affected_lawns": [
+        {
+          "lawn": "L03",
+          "area_m2": 11.41481
+        },
+        {
+          "lawn": "L26",
+          "area_m2": 37.81378
+        }
+      ],
+      "affected_tree_discs_0_25m": []
+    }
+  ],
+  "problem_count": 0,
+  "pass": true
+}

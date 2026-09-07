@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "retrieved_date": "2026-09-06",
+  "site": "Westlake University Yungu Campus / 西湖大学云谷校区",
+  "status": "Evidence-backed reconstruction reference, not a survey, not an as-built BIM model",
+  "reference_image": {
+    "path": "references/henn_westlakeuniversity_plan_masterplan.jpg",
+    "width_px": 2000,
+    "height_px": 1414,
+    "immutable_for_tracing": true,
+    "north": "image up; drawing north arrow; no surveyed north calibration",
+    "pixel_axes": {
+      "u": "right / approximate east",
+      "v": "down / approximate south"
+    }
+  },
+  "coordinate_system": {
+    "geographic_crs": "EPSG:4326 (WGS84), OSM API data",
+    "origin_wgs84_lon_lat": [
+      120.0323958,
+      30.33634135
+    ],
+    "origin_description": "OSM academic hall footprint bounding-box center",
+    "local_axes": {
+      "x": "east",
+      "y": "north",
+      "z": "up"
+    },
+    "unit": "metre"
+  },
+  "scale": {
+    "recommended_uniform_m_per_px": 0.863,
+    "recommended_origin_pixel": [
+      790,
+      690
+    ],
+    "recommended_formula": {
+      "x": "(u - 790) * 0.863",
+      "y": "(690 - v) * 0.863"
+    },
+    "fitted_east_m_per_px": 0.856271747141935,
+    "fitted_north_m_per_px": 0.8689570605122277,
+    "affine_pixel_u_v_1_to_east_north_m": [
+      [
+        0.8562716543584133,
+        -0.0003986173700554415
+      ],
+      [
+        -0.0015575867065771298,
+        -0.8689556645408918
+      ],
+      [
+        -678.2112123143639,
+        599.1191109293298
+      ]
+    ],
+    "fit_rmse_m": 1.6269124569302396,
+    "fit_rmse_interpretation": "Correspondence residual between nine manually picked drawing points and OSM building bounding-box centers, not physical survey accuracy",
+    "scale_confidence": "medium; visual tracing + community mapping; overall dimensions are plausible, ground control unavailable",
+    "printed_scale_bar": {
+      "label_m": 100,
+      "measured_px_approx": 87,
+      "implied_m_per_px": 1.1494252873563218,
+      "accepted": false,
+      "reason": "Inconsistent with OSM campus bounds, hall size and pitch size; image/tableau scale mismatch is inferred, not confirmed by publisher"
+    },
+    "registration_landmarks_path": "references/raw/registration_landmarks.json"
+  },
+  "osm_reference": {
+    "raw_bbox_path": "references/raw/osm_campus_bbox.osm",
+    "geojson_path": "references/osm_context.geojson",
+    "bbox_lon_min_lat_min_lon_max_lat_max": [
+      120.025,
+      30.33,
+      120.039,
+      30.342
+    ],
+    "bbox_download_url": "https://www.openstreetmap.org/api/0.6/map?bbox=120.025,30.330,120.039,30.342",
+    "campus_way_id": 587362728,
+    "bounds_wgs84_lon_min_lat_min_lon_max_lat_max": [
+      120.0265253,
+      30.331463,
+      120.0373681,
+      30.3411288
+    ],
+    "calculated_bounds_m_approx": [
+      1041.76,
+      1076.0
+    ],
+    "calculated_area_m2_approx": 989109,
+    "license": "Open Database License 1.0",
+    "attribution": "© OpenStreetMap contributors",
+    "license_url": "https://www.openstreetmap.org/copyright",
+    "caution": "Public community-maintained geometry; building heights and some current footprints are incomplete. Calculated dimensions are reference values, not official survey data."
+  },
+  "dimension_checks": [
+    {
+      "feature": "Academic hall footprint",
+      "osm_way_id": 1044735126,
+      "osm_bbox_wh_m": [
+        86.2,
+        86.2
+      ],
+      "masterplan_diameter_px_approx": 100,
+      "implied_m_per_px_approx": 0.862
+    },
+    {
+      "feature": "Academic loop footprint bounding box",
+      "osm_way_id": 1044735117,
+      "osm_bbox_wh_m": [
+        300.6,
+        255.5
+      ]
+    },
+    {
+      "feature": "Main soccer pitch, playing field boundary",
+      "osm_way_id": 1089606335,
+      "osm_bbox_wh_m": [
+        69.0,
+        100.5
+      ],
+      "caution": "Do not assume a 105 m international-standard playing field or equate 400 m lap length to long-axis length."
+    }
+  ],
+  "verified_design_facts": [
+    {
+      "feature": "Campus form",
+      "value": "Academic core, water loop, living loop; incomplete academic building arc",
+      "source": "https://www.henn.com/en/project/westlake-university",
+      "confidence": "high"
+    },
+    {
+      "feature": "Final campus construction phase",
+      "value": "Complete by HENN 2025-11-11 publication",
+      "source": "https://www.henn.com/en/news/future-learning-landscapes-westlake-university-among-three-henn-designed-campuses-completed",
+      "confidence": "high"
+    },
+    {
+      "feature": "Library placement",
+      "value": "Northwest of central academic island",
+      "source": "https://cis.westlake.edu.cn/info/1022/1014.htm",
+      "confidence": "high"
+    },
+    {
+      "feature": "Teaching center placement",
+      "value": "Northeast of central academic island",
+      "source": "https://cis.westlake.edu.cn/info/1022/1014.htm",
+      "confidence": "high"
+    },
+    {
+      "feature": "Four undergraduate colleges",
+      "value": "Northeast campus",
+      "source": "https://cis.westlake.edu.cn/info/1022/1014.htm",
+      "confidence": "high"
+    },
+    {
+      "feature": "Landmark tower",
+      "height_m": 108,
+      "observation_platform_heights_m": [
+        30,
+        54,
+        84
+      ],
+      "cladding": "titanium",
+      "source": "https://www.gooood.cn/the-westlake-university-library-by-uad.htm",
+      "source_type": "Original architect-provided project account published by gooood",
+      "confidence": "high"
+    },
+    {
+      "feature": "Library opening",
+      "date": "2026-04-18",
+      "source": "https://www.gooood.cn/the-westlake-university-library-by-uad.htm",
+      "confidence": "high"
+    },
+    {
+      "feature": "Research building structural grid",
+      "grid_m": [
+        10.8,
+        9.6
+      ],
+      "ground_floor_height_m": 7.2,
+      "floors_2_to_4_height_m": 5.2,
+      "source": "https://www.archina.com/index.php/works/index/show/id/15289",
+      "source_type": "UAD project account",
+      "confidence": "medium-high; applies to corresponding research buildings only"
+    }
+  ],
+  "unresolved_or_approximated": [
+    "All geolocation and footprint positions are inferred from drawing + OSM alignment; no ground survey control.",
+    "Ground elevations, cambers, road crossfall, kerbs, drainage and exact asphalt texture are unknown.",
+    "Southeast academic exchange center height is approximately 80–88 m in differing publications; 17/18 storey counts differ.",
+    "Generic 12-bridge planning descriptions are not a complete present-day bridge inventory; later numbering includes bridge 17.",
+    "Tree positions, individual shrubs, street furniture, windows and roofing details outside published views are approximations.",
+    "Race circuits, racing kerbs, barriers, marshal posts, pit lane and grid are virtual additions; do not call these existing campus features."
+  ],
+  "references_manifest_path": "references/download_manifest.json",
+  "photographic_reference_rights": "Local visual reference only; no redistribution or texture reuse license inferred."
+}

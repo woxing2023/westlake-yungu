@@ -1,0 +1,57 @@
+{
+  "version": "0.6.0",
+  "scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "pass": true,
+  "checks": {
+    "v4_details_retained": true,
+    "old_public_boxes_removed": true,
+    "transparent_balustrades": true,
+    "administration_37_long_face_slots": true,
+    "administration_all_screen_fins": true,
+    "administration_actual_upward_arch": true,
+    "administration_nine_separate_roof_shades": true,
+    "administration_ascending_roof_shades": true,
+    "administration_glass_set_back": true,
+    "student_service_37_long_face_slots": true,
+    "student_service_all_screen_fins": true,
+    "student_service_actual_upward_arch": true,
+    "student_service_nine_separate_roof_shades": true,
+    "student_service_ascending_roof_shades": true,
+    "student_service_glass_set_back": true,
+    "canteen_0_two_storey_roof": true,
+    "canteen_0_round_columns": true,
+    "canteen_0_timber_and_glass_balcony": true,
+    "canteen_1_two_storey_roof": true,
+    "canteen_1_round_columns": true,
+    "canteen_1_timber_and_glass_balcony": true,
+    "no_elevated_root_spokes": true,
+    "garden_trace_preserved": true,
+    "final_spec_hash": true
+  },
+  "measurements": {
+    "administration": {
+      "fins": 140,
+      "long_face_openings": 37,
+      "source_traced_footprint_m": [
+        46.6022592,
+        55.2323072
+      ],
+      "arch_inner_midpoint_m": 13.199999809265137,
+      "roof_shade_count": 9,
+      "glass_outer_setback_m": 3.150001164257773
+    },
+    "student_service": {
+      "fins": 140,
+      "long_face_openings": 37,
+      "source_traced_footprint_m": [
+        46.6022592,
+        55.2323072
+      ],
+      "arch_inner_midpoint_m": 13.199999809265137,
+      "roof_shade_count": 9,
+      "glass_outer_setback_m": 3.1499969924803963
+    },
+    "maximum_root_to_primary_trunk_height_ratio": 0.08144180699211512
+  },
+  "scope": "Actual emitted counts and profiles versus the photo-fit specification. This does not certify real-world survey accuracy or game performance."
+}

@@ -1,0 +1,37 @@
+{
+  "status": "package_wiring_validated",
+  "game_tested": false,
+  "manifest_files": 20,
+  "layouts": {
+    "freeroam": {
+      "models": [
+        "campus.kn5",
+        "layout_freeroam.kn5"
+      ],
+      "meshes": 1947,
+      "pits": 1,
+      "ac_dummies": 9,
+      "physical_surfaces": [
+        "GRASS",
+        "ROAD",
+        "WALL"
+      ]
+    },
+    "circuit": {
+      "models": [
+        "campus.kn5",
+        "layout_circuit.kn5"
+      ],
+      "meshes": 1958,
+      "pits": 12,
+      "ac_dummies": 31,
+      "physical_surfaces": [
+        "GRASS",
+        "KERB",
+        "PIT",
+        "ROAD",
+        "WALL"
+      ]
+    }
+  }
+}

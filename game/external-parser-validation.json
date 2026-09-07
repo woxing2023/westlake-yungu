@@ -1,0 +1,35 @@
+{
+  "parser_source": "https://github.com/MarvinSt/kn5-obj-converter/blob/5de5ccdb0a7ade3a8dac8583d4558397b3045b14/convert.py",
+  "parser_sha256": "e66ceabed48732ed8c71b1792cbf5e69655d308adb5436c70d28e48c8bd2f36b",
+  "parser_modified": false,
+  "game_tested": false,
+  "results": [
+    {
+      "file": "campus.kn5",
+      "sha256": "f9df5982f0972bbef556321c1552c4c7b3ee7fabf30d2af3ca38ef3dd4911890",
+      "counts_match": true,
+      "materials": 93,
+      "nodes": 1946,
+      "vertices": 25937632,
+      "triangles": 12861117
+    },
+    {
+      "file": "layout_freeroam.kn5",
+      "sha256": "98a833aaf30ff7a6354c0ffbb8ead06d94525cf035870737d257d55abc4924bd",
+      "counts_match": true,
+      "materials": 2,
+      "nodes": 12,
+      "vertices": 22176,
+      "triangles": 11088
+    },
+    {
+      "file": "layout_circuit.kn5",
+      "sha256": "62f3b60bc645b8a46186778b255f6dafbdc8299837eb102ad836082352438d7d",
+      "counts_match": true,
+      "materials": 8,
+      "nodes": 45,
+      "vertices": 68908,
+      "triangles": 34106
+    }
+  ]
+}

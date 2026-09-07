@@ -1,0 +1,52 @@
+{
+  "version": "0.6.0",
+  "scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "spec_sha256": "cb3c5213e7a6ed0fc51029501a21d522832950b08f720127e8794073e8a5e82e",
+  "pass": true,
+  "checks": {
+    "scene_matches_current_builder_and_spec": true,
+    "60_actual_drop_columns": true,
+    "columns_evenly_spaced": true,
+    "inner_glass_is_receding": true,
+    "crown_matches_section_height": true,
+    "hall_design_roof_height": true,
+    "documented_water_datum": true,
+    "documented_bed_datum": true,
+    "virtual_drive_removed_from_reference_campus": true,
+    "virtual_race_removed_from_reference_campus": true,
+    "leaf_uvs_exclude_atlas_debris": true,
+    "original_garden_trace_preserved": true,
+    "exchange_oblique_ellipse": true
+  },
+  "actual_mesh_measurements": {
+    "column_count": 60,
+    "colonnade_height_m": 11.499999806284904,
+    "inner_glass_base_to_top_retreat_m": 6.729999613032575,
+    "water_levels_m": {
+      "WATER_north_canal__campus_water": [
+        -3.2
+      ],
+      "WATER_south_east__campus_water": [
+        -3.2
+      ],
+      "WATER_north_west__campus_water": [
+        -4.2
+      ],
+      "WATER_campus_loop__campus_water": [
+        -3.2
+      ],
+      "WATER_entrance_reflecting_pool__water_entrance_reflecting_pool": [
+        -0.1
+      ]
+    },
+    "exchange_principal_axis_ratio": 1.2819911660399281,
+    "exchange_principal_axis": [
+      0.5711782385319316,
+      0.8208260594227986
+    ],
+    "reference_only_shared_meshes": 1945,
+    "virtual_drive_meshes": 2,
+    "virtual_race_meshes": 13
+  },
+  "scope": "Counts, material UV domain, hydraulic heights, sloped facade geometry and layout isolation checked on final emitted mesh. This is not surveyed 1:1 accuracy or an AC game test."
+}

@@ -1,0 +1,330 @@
+{
+  "width_m": 8.0,
+  "building_count": 27,
+  "entries": [
+    {
+      "id": "academic_southwest_00",
+      "coords": [
+        487.576,
+        787.296,
+        67.024,
+        22.656
+      ],
+      "centerline_distance_m": 9.2204,
+      "lane_edge_clearance_m": 5.2204,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_west_00",
+      "coords": [
+        482.384,
+        647.112,
+        107.616,
+        21.712
+      ],
+      "centerline_distance_m": 11.5193,
+      "lane_edge_clearance_m": 7.5193,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_west_02",
+      "coords": [
+        445.568,
+        678.264,
+        77.408,
+        8.496
+      ],
+      "centerline_distance_m": 11.9207,
+      "lane_edge_clearance_m": 7.9207,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_south_00",
+      "coords": [
+        642.864,
+        884.528,
+        39.648,
+        111.392
+      ],
+      "centerline_distance_m": 12.6625,
+      "lane_edge_clearance_m": 8.6625,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southwest_02",
+      "coords": [
+        561.68,
+        826.0,
+        13.216,
+        77.408
+      ],
+      "centerline_distance_m": 13.5538,
+      "lane_edge_clearance_m": 9.5538,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southwest_03",
+      "coords": [
+        580.56,
+        834.496,
+        24.544,
+        49.088
+      ],
+      "centerline_distance_m": 14.402,
+      "lane_edge_clearance_m": 10.402,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southwest_05",
+      "coords": [
+        475.304,
+        767.944,
+        31.152,
+        17.936
+      ],
+      "centerline_distance_m": 14.5005,
+      "lane_edge_clearance_m": 10.5005,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_west_01",
+      "coords": [
+        469.64,
+        698.088,
+        114.224,
+        27.376
+      ],
+      "centerline_distance_m": 16.7964,
+      "lane_edge_clearance_m": 12.7964,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_west_04",
+      "coords": [
+        489.936,
+        627.288,
+        107.616,
+        17.936
+      ],
+      "centerline_distance_m": 17.7384,
+      "lane_edge_clearance_m": 13.7384,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southwest_06",
+      "coords": [
+        519.672,
+        845.352,
+        70.8,
+        12.272
+      ],
+      "centerline_distance_m": 20.0038,
+      "lane_edge_clearance_m": 16.0038,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southwest_01",
+      "coords": [
+        516.368,
+        826.472,
+        77.408,
+        25.488
+      ],
+      "centerline_distance_m": 28.9519,
+      "lane_edge_clearance_m": 24.9519,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_west_03",
+      "coords": [
+        493.24,
+        717.44,
+        72.688,
+        11.328
+      ],
+      "centerline_distance_m": 30.1088,
+      "lane_edge_clearance_m": 26.1088,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southwest_04",
+      "coords": [
+        528.64,
+        768.416,
+        75.52,
+        37.76
+      ],
+      "centerline_distance_m": 42.8776,
+      "lane_edge_clearance_m": 38.8776,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_west_05",
+      "coords": [
+        470.584,
+        665.992,
+        17.936,
+        16.048
+      ],
+      "centerline_distance_m": 46.017,
+      "lane_edge_clearance_m": 42.017,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southwest_07",
+      "coords": [
+        505.04,
+        806.176,
+        18.88,
+        15.104
+      ],
+      "centerline_distance_m": 47.4746,
+      "lane_edge_clearance_m": 43.4746,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_south_02",
+      "coords": [
+        682.512,
+        924.176,
+        39.648,
+        15.104
+      ],
+      "centerline_distance_m": 48.9115,
+      "lane_edge_clearance_m": 44.9115,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southeast_00",
+      "coords": [
+        784.936,
+        862.344,
+        38.704,
+        84.016
+      ],
+      "centerline_distance_m": 64.863,
+      "lane_edge_clearance_m": 60.863,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southeast_01",
+      "coords": [
+        835.912,
+        867.064,
+        63.248,
+        38.704
+      ],
+      "centerline_distance_m": 65.1322,
+      "lane_edge_clearance_m": 61.1322,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southeast_03",
+      "coords": [
+        877.448,
+        863.76,
+        19.824,
+        22.656
+      ],
+      "centerline_distance_m": 74.8196,
+      "lane_edge_clearance_m": 70.8196,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_south_01",
+      "coords": [
+        721.216,
+        885.472,
+        37.76,
+        109.504
+      ],
+      "centerline_distance_m": 85.1549,
+      "lane_edge_clearance_m": 81.1549,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southeast_02",
+      "coords": [
+        867.064,
+        843.936,
+        53.808,
+        16.992
+      ],
+      "centerline_distance_m": 95.4989,
+      "lane_edge_clearance_m": 91.4989,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_southeast_04",
+      "coords": [
+        854.32,
+        827.416,
+        16.992,
+        16.048
+      ],
+      "centerline_distance_m": 111.9218,
+      "lane_edge_clearance_m": 107.9218,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_east_03",
+      "coords": [
+        851.016,
+        810.896,
+        118.0,
+        15.104
+      ],
+      "centerline_distance_m": 126.5671,
+      "lane_edge_clearance_m": 122.5671,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_east_01",
+      "coords": [
+        851.016,
+        792.96,
+        129.328,
+        20.768
+      ],
+      "centerline_distance_m": 140.3752,
+      "lane_edge_clearance_m": 136.3752,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_east_00",
+      "coords": [
+        873.2,
+        750.48,
+        84.96,
+        22.656
+      ],
+      "centerline_distance_m": 150.0877,
+      "lane_edge_clearance_m": 146.0877,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_east_02",
+      "coords": [
+        875.56,
+        729.712,
+        68.912,
+        18.88
+      ],
+      "centerline_distance_m": 153.9438,
+      "lane_edge_clearance_m": 149.9438,
+      "overlap_m2": 0.0
+    },
+    {
+      "id": "academic_east_04",
+      "coords": [
+        898.216,
+        772.192,
+        17.936,
+        20.768
+      ],
+      "centerline_distance_m": 159.3613,
+      "lane_edge_clearance_m": 155.3613,
+      "overlap_m2": 0.0
+    }
+  ]
+}

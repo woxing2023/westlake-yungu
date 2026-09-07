@@ -1,0 +1,32 @@
+{
+  "scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "sample_spacing_m": 2.5,
+  "profile": {
+    "max_gradient_pct": 3.4223596114800796,
+    "height_range_m": 1.8,
+    "min_centerline_radius_m": 7.613454126048805,
+    "max_vertical_curvature_per_m": 0.0014269846323663486,
+    "max_segment_length_m": 2.8199221629475315,
+    "closed_seam_height_delta_m": 0.0,
+    "failures": []
+  },
+  "wheel_lane_offsets_m": [
+    -3.4,
+    0,
+    3.4
+  ],
+  "game_tested": false,
+  "limitations": "Point samples do not prove swept-volume collision clearance.",
+  "layouts": {
+    "freeroam": {
+      "samples": 2884,
+      "failed_samples": 0,
+      "failures": []
+    },
+    "circuit": {
+      "samples": 3210,
+      "failed_samples": 0,
+      "failures": []
+    }
+  }
+}

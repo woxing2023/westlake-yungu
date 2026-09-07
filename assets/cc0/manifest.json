@@ -1,0 +1,236 @@
+{
+  "license_source": "https://polyhaven.com/license",
+  "purpose": "Generic material scans matching observed campus materials; not on-site texture measurements",
+  "files": [
+    {
+      "asset": "asphalt_02",
+      "kind": "color",
+      "path": "assets/cc0/asphalt_02_color.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+      "page": "https://polyhaven.com/a/asphalt_02",
+      "license": "CC0-1.0",
+      "sha256": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c",
+      "bytes": 3075676
+    },
+    {
+      "asset": "asphalt_02",
+      "kind": "normal",
+      "path": "assets/cc0/asphalt_02_normal.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/asphalt_02/asphalt_02_nor_gl_2k.png",
+      "page": "https://polyhaven.com/a/asphalt_02",
+      "license": "CC0-1.0",
+      "sha256": "f96c0a1664e556d233b3f76e8f70ab08af5b1c342786efb99b72b8854563440e",
+      "bytes": 9122344
+    },
+    {
+      "asset": "asphalt_02",
+      "kind": "orm",
+      "path": "assets/cc0/asphalt_02_orm.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_arm_1k.jpg",
+      "page": "https://polyhaven.com/a/asphalt_02",
+      "license": "CC0-1.0",
+      "sha256": "56bd8e591a3db579846fcb5185f60b0651e0bd4ea85c3529c339e6746243c9cf",
+      "bytes": 296770
+    },
+    {
+      "asset": "leafy_grass",
+      "kind": "color",
+      "path": "assets/cc0/leafy_grass_color.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+      "page": "https://polyhaven.com/a/leafy_grass",
+      "license": "CC0-1.0",
+      "sha256": "8e1c6d21365d4b89bc5a35ab664da98a78dbc3ab9ba6100474881c8619a5b113",
+      "bytes": 4766204
+    },
+    {
+      "asset": "leafy_grass",
+      "kind": "normal",
+      "path": "assets/cc0/leafy_grass_normal.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/leafy_grass/leafy_grass_nor_gl_2k.png",
+      "page": "https://polyhaven.com/a/leafy_grass",
+      "license": "CC0-1.0",
+      "sha256": "476a34f2f60186f51644c3b9560d7659531a033f993b01f274f939e447f3de25",
+      "bytes": 24430051
+    },
+    {
+      "asset": "leafy_grass",
+      "kind": "orm",
+      "path": "assets/cc0/leafy_grass_orm.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_arm_1k.jpg",
+      "page": "https://polyhaven.com/a/leafy_grass",
+      "license": "CC0-1.0",
+      "sha256": "95432451cb2693794459fe7ea339ea9ffdb5959c40373740f80a4aa1703f089d",
+      "bytes": 1010081
+    },
+    {
+      "asset": "concrete_pavement",
+      "kind": "color",
+      "path": "assets/cc0/concrete_pavement_color.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement/concrete_pavement_diff_2k.jpg",
+      "page": "https://polyhaven.com/a/concrete_pavement",
+      "license": "CC0-1.0",
+      "sha256": "e5a1cecfe7765cc0b24a6ab0abf492bd21c9e7af64e97fc46ef6021d0645fbd3",
+      "bytes": 3817566
+    },
+    {
+      "asset": "concrete_pavement",
+      "kind": "normal",
+      "path": "assets/cc0/concrete_pavement_normal.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_pavement/concrete_pavement_nor_gl_2k.png",
+      "page": "https://polyhaven.com/a/concrete_pavement",
+      "license": "CC0-1.0",
+      "sha256": "f321f48798e0fa82c8f846a6df4dc9c5880d4945703878504cc53bc798520643",
+      "bytes": 23876585
+    },
+    {
+      "asset": "concrete_pavement",
+      "kind": "orm",
+      "path": "assets/cc0/concrete_pavement_orm.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement/concrete_pavement_arm_1k.jpg",
+      "page": "https://polyhaven.com/a/concrete_pavement",
+      "license": "CC0-1.0",
+      "sha256": "2895506708adad25d64c3d7c3d0f922a6df0468af4a9afe3d5d3a0fb35bb3afd",
+      "bytes": 802384
+    },
+    {
+      "asset": "concrete_layers_02",
+      "kind": "color",
+      "path": "assets/cc0/concrete_layers_02_color.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_layers_02/concrete_layers_02_diff_2k.jpg",
+      "page": "https://polyhaven.com/a/concrete_layers_02",
+      "license": "CC0-1.0",
+      "sha256": "f70070187573ad05457c65c3efe7fb25fe1e071a5490c760e5b90f845aab9b91",
+      "bytes": 2555097
+    },
+    {
+      "asset": "concrete_layers_02",
+      "kind": "normal",
+      "path": "assets/cc0/concrete_layers_02_normal.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/concrete_layers_02/concrete_layers_02_nor_gl_2k.png",
+      "page": "https://polyhaven.com/a/concrete_layers_02",
+      "license": "CC0-1.0",
+      "sha256": "7652237cbe4cfc00201dbf8509620906600737fdd36f267628d4c5b2df9c58a2",
+      "bytes": 24800490
+    },
+    {
+      "asset": "concrete_layers_02",
+      "kind": "orm",
+      "path": "assets/cc0/concrete_layers_02_orm.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_layers_02/concrete_layers_02_arm_1k.jpg",
+      "page": "https://polyhaven.com/a/concrete_layers_02",
+      "license": "CC0-1.0",
+      "sha256": "ceb9ecc305b5d8da143b239aec678d0671fa0cd46d008913fd3ba9105edca7e6",
+      "bytes": 509499
+    },
+    {
+      "asset": "japanese_camphor_bark",
+      "kind": "color",
+      "path": "assets/cc0/japanese_camphor_bark_color.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_camphor_bark/japanese_camphor_bark_diff_2k.jpg",
+      "page": "https://polyhaven.com/a/japanese_camphor_bark",
+      "license": "CC0-1.0",
+      "sha256": "a9b2dc4390705054193144699303a87eea29c5a483c26377b2b7a9e81c9969e6",
+      "bytes": 4318006
+    },
+    {
+      "asset": "japanese_camphor_bark",
+      "kind": "normal",
+      "path": "assets/cc0/japanese_camphor_bark_normal.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/png/2k/japanese_camphor_bark/japanese_camphor_bark_nor_gl_2k.png",
+      "page": "https://polyhaven.com/a/japanese_camphor_bark",
+      "license": "CC0-1.0",
+      "sha256": "31d9919acf566841e4b93574b78fc1e2b1584fba4a4cbfc926691b0ddbba92d1",
+      "bytes": 23341636
+    },
+    {
+      "asset": "japanese_camphor_bark",
+      "kind": "orm",
+      "path": "assets/cc0/japanese_camphor_bark_orm.jpg",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_camphor_bark/japanese_camphor_bark_arm_1k.jpg",
+      "page": "https://polyhaven.com/a/japanese_camphor_bark",
+      "license": "CC0-1.0",
+      "sha256": "96a0d2674328842b575f1b6f416ad9cef816c03997fbd2d55c86898fba1a1773",
+      "bytes": 939803
+    },
+    {
+      "asset": "tree_small_02",
+      "kind": "tree_small_02_leaves_alpha_1k",
+      "path": "assets/cc0/tree_small_02_leaves_alpha_1k.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_alpha_1k.png",
+      "page": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "sha256": "4f143e2dda8a6a572f427ac378b92255d21761e4611de0d26e21816c01aa533b",
+      "bytes": 264711
+    },
+    {
+      "asset": "tree_small_02",
+      "kind": "tree_small_02_leaves_diff_1k",
+      "path": "assets/cc0/tree_small_02_leaves_diff_1k.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_diff_1k.png",
+      "page": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "sha256": "d3fc48522c76aa1f91076c6b86f302669822ebe4e2acabd67d42c4d57eaa5ba0",
+      "bytes": 2338424
+    },
+    {
+      "asset": "tree_small_02",
+      "kind": "tree_small_02_leaves_nor_gl_1k",
+      "path": "assets/cc0/tree_small_02_leaves_nor_gl_1k.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/tree_small_02/tree_small_02_leaves_nor_gl_1k.png",
+      "page": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "sha256": "fa4ad390f2e68b745db8f568cad64c3272696c5e01312ae564795e37724d79b8",
+      "bytes": 4903387
+    },
+    {
+      "asset": "island_tree_01",
+      "kind": "island_tree_01_leaves_alpha_1k",
+      "path": "assets/cc0/island_tree_01_leaves_alpha_1k.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_leaves_alpha_1k.png",
+      "page": "https://polyhaven.com/a/island_tree_01",
+      "license": "CC0-1.0",
+      "sha256": "f4341f147988dbe6b58d9ca841a8f0e4bcff25bc40d05f9877da82006d489c39",
+      "bytes": 57438
+    },
+    {
+      "asset": "island_tree_01",
+      "kind": "island_tree_01_leaves_diff_1k",
+      "path": "assets/cc0/island_tree_01_leaves_diff_1k.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_leaves_diff_1k.png",
+      "page": "https://polyhaven.com/a/island_tree_01",
+      "license": "CC0-1.0",
+      "sha256": "63d3563a22a62151f338ceb4e992de7c31b62e8e3582e2762d5071f02d286349",
+      "bytes": 1638916
+    },
+    {
+      "asset": "island_tree_01",
+      "kind": "island_tree_01_leaves_nor_gl_1k",
+      "path": "assets/cc0/island_tree_01_leaves_nor_gl_1k.png",
+      "source": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/island_tree_01/island_tree_01_leaves_nor_gl_1k.png",
+      "page": "https://polyhaven.com/a/island_tree_01",
+      "license": "CC0-1.0",
+      "sha256": "e58402f30c7108ec6321e0c689009508f6ab138c81612d9a67238038ac108211",
+      "bytes": 2886859
+    },
+    {
+      "asset": "kloofendal_48d_partly_cloudy",
+      "kind": "HDR environment",
+      "path": "assets/cc0/daylight_1k.hdr",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_1k.hdr",
+      "page": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy",
+      "license": "CC0-1.0",
+      "sha256": "5477b7dbb2aea4a6947cb36b96339c119f90bf36a03b039af3254b5e6a22896d",
+      "bytes": 1637206
+    },
+    {
+      "asset": "kloppenheim_03_puresky",
+      "kind": "HDR environment",
+      "path": "assets/cc0/daylight_puresky_4k.hdr",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloppenheim_03_puresky_4k.hdr",
+      "page": "https://polyhaven.com/a/kloppenheim_03_puresky",
+      "license": "CC0-1.0",
+      "sha256": "f906a7334e5d57007fa5516bd141df2ada8fdc3d2ba0c8bdf445d64f1bbb010a",
+      "bytes": 19682492
+    }
+  ]
+}

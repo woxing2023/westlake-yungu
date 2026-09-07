@@ -1,0 +1,332 @@
+{
+  "version": "0.5.0",
+  "coordinate_frame": "HENN masterplan original 2000 x 1414 px; display = original * 0.944; metre scale = display * 0.9142",
+  "evidence": [
+    {
+      "file": "references/henn_westlakeuniversity_plan_masterplan.jpg",
+      "source": "https://www.henn.com/en/project/westlake-university",
+      "role": "horizontal plan trace; approximate registration, not surveyed as-built",
+      "sha256": "1b5b894a4d17878a87862aedb1404511c62017d027b66410a984b40d71c96fd9"
+    },
+    {
+      "file": "references/v4/research/chenxi_04.jpg",
+      "source": "https://www.chenxistudio.com/architecture/west-lake-university",
+      "role": "built south forecourt, four lawns, circle, entry basin, paths",
+      "sha256": "03ae18e45aaf8b11c75da4a1d23085c30229176116be1c2ca0b7e5511d178aff"
+    },
+    {
+      "file": "references/exterior_collection_2026-09-06/05_水景桥梁与园林/YG_0087_c36d1e9b68.jpg",
+      "source": "https://www.gooood.cn/westlake-university-yungu-campus-phase-i-by-uad.htm",
+      "role": "built broad seating terraces, inserted stairs and thin handrails",
+      "sha256": "c36d1e9b68607f091fcb1dad7e1d4cc483f995e660174ea9a167eb105dfcfb87"
+    },
+    {
+      "file": "references/v5/research_sources.json",
+      "source": "https://www.wes-la.de/de/projekte/3157/2018_West_Lake_University_Campus_Hangzhou",
+      "role": "landscape architect concepts; not used to overrule built photos",
+      "sha256": "c471c746e1f47a1f609370bcbec4da8786aa5478e57437cf90d6d48693fee000"
+    }
+  ],
+  "forecourt_bounds_original_px": [
+    650,
+    1108,
+    794,
+    1189
+  ],
+  "forecourt_lawns_original_px": [
+    [
+      650,
+      1116,
+      679,
+      1148
+    ],
+    [
+      650,
+      1158,
+      679,
+      1181
+    ],
+    [
+      765,
+      1116,
+      794,
+      1148
+    ],
+    [
+      765,
+      1158,
+      794,
+      1181
+    ]
+  ],
+  "entrance_axis_original_px": [
+    708,
+    1189,
+    737,
+    1254
+  ],
+  "reflecting_pool_original_px": [
+    719,
+    1205,
+    726,
+    1243
+  ],
+  "circle_center_original_px": [
+    724,
+    1149
+  ],
+  "circle_radius_original_px": 22,
+  "water_opening_original_px": [
+    [
+      648,
+      1049
+    ],
+    [
+      662,
+      1052
+    ],
+    [
+      740,
+      1052
+    ],
+    [
+      755,
+      1059
+    ],
+    [
+      775,
+      1055
+    ],
+    [
+      797,
+      1048
+    ],
+    [
+      802,
+      1066
+    ],
+    [
+      780,
+      1074
+    ],
+    [
+      758,
+      1073
+    ],
+    [
+      742,
+      1070
+    ],
+    [
+      731,
+      1078
+    ],
+    [
+      671,
+      1078
+    ],
+    [
+      660,
+      1071
+    ],
+    [
+      648,
+      1069
+    ]
+  ],
+  "water_steps": [
+    {
+      "bank": "north",
+      "row_edges_y_original_px": [
+        1023,
+        1027,
+        1031,
+        1035,
+        1039,
+        1043,
+        1047,
+        1052
+      ],
+      "row_end_x_original_px": [
+        708,
+        713,
+        737,
+        722,
+        728,
+        741,
+        742
+      ],
+      "stair_x_original_px": [
+        689,
+        692
+      ]
+    },
+    {
+      "bank": "south",
+      "row_edges_y_original_px": [
+        1107,
+        1103,
+        1099,
+        1095,
+        1091,
+        1087,
+        1083,
+        1078
+      ],
+      "row_end_x_original_px": [
+        783,
+        783,
+        783,
+        750,
+        743,
+        737,
+        737
+      ],
+      "stair_x_original_px": [
+        689,
+        692
+      ]
+    }
+  ],
+  "seating_riser_m": 0.42,
+  "flank_paths_original_px": [
+    [
+      [
+        650,
+        1201
+      ],
+      [
+        663,
+        1220
+      ],
+      [
+        684,
+        1234
+      ],
+      [
+        709,
+        1241
+      ]
+    ],
+    [
+      [
+        793,
+        1201
+      ],
+      [
+        782,
+        1221
+      ],
+      [
+        759,
+        1235
+      ],
+      [
+        737,
+        1241
+      ]
+    ],
+    [
+      [
+        650,
+        1189
+      ],
+      [
+        650,
+        1216
+      ],
+      [
+        651,
+        1245
+      ],
+      [
+        686,
+        1248
+      ],
+      [
+        708,
+        1248
+      ]
+    ],
+    [
+      [
+        794,
+        1189
+      ],
+      [
+        794,
+        1216
+      ],
+      [
+        793,
+        1245
+      ],
+      [
+        759,
+        1248
+      ],
+      [
+        737,
+        1248
+      ]
+    ]
+  ],
+  "entrance_trees_original_px": [
+    [
+      688,
+      1206
+    ],
+    [
+      688,
+      1220
+    ],
+    [
+      688,
+      1233
+    ],
+    [
+      759,
+      1206
+    ],
+    [
+      759,
+      1220
+    ],
+    [
+      759,
+      1233
+    ],
+    [
+      659,
+      1261
+    ],
+    [
+      675,
+      1263
+    ],
+    [
+      690,
+      1264
+    ],
+    [
+      759,
+      1264
+    ],
+    [
+      775,
+      1263
+    ],
+    [
+      791,
+      1261
+    ]
+  ],
+  "uncertainty": {
+    "plan_trace_px": 3,
+    "seating_riser_m": "0.42 estimated from photo and 3.2m engineered water offset, not surveyed",
+    "walking_riser_m": "0.14 estimated subdivision",
+    "paving_modules_m": "1.2 x 0.6 photo interpretation; individual real slab map unknown",
+    "entry_pool_local_y_m": "-0.10 estimated independently of river datum",
+    "non_core_tree_positions": "entrance trace coarse; other scattered trees illustrative. Core 60 positions unchanged"
+  }
+}

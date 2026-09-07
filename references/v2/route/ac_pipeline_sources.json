@@ -1,0 +1,26 @@
+{
+  "checked_date": "2026-09-06",
+  "scope": "Material conversion and optional CSP water configuration. URLs are implementation evidence, not a claim of in-game rendering validation.",
+  "sources": [
+    {
+      "url": "https://github.com/gro-ove/actools/blob/master/AcTools/Kn5File/Kn5Material.cs",
+      "supports": "KN5 material shader, alpha-tested flag, property and texture slot structure"
+    },
+    {
+      "url": "https://github.com/gro-ove/actools/blob/master/AcTools/Kn5File/Kn5MaterialBlendMode.cs",
+      "supports": "0 opaque, 1 alpha blend, 2 alpha to coverage"
+    },
+    {
+      "url": "https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/common/materials_track.ini",
+      "supports": "Material_Water template uses smWaterSurface, POND mode, normal reuse and depth-aware settings"
+    },
+    {
+      "url": "https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/sebring.ini",
+      "supports": "ksPerPixelAT alpha-test foliage/fence shader use in developer-maintained track configuration"
+    },
+    {
+      "url": "https://github.com/microsoft/DirectXTex/blob/main/skills/texture-converter/reference/examples.md",
+      "supports": "OpenGL-to-DirectX normal convention conversion by invert-Y"
+    }
+  ]
+}

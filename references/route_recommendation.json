@@ -1,0 +1,537 @@
+{
+  "coordinate_frame": "HENN masterplan displayed 1888x1334; original 2000x1414 unchanged; scale approx 0.91419m/displaypx",
+  "scope": "OSM/drawing comparison only; this is a virtual-racing route proposal, not a statement of driving permission or surveying precision",
+  "current_model_route": {
+    "length_m": 3921.486899435453,
+    "road_centerline_distance_percentiles_m": {
+      "50": 8.538816407155172,
+      "90": 32.70983173753982,
+      "95": 60.84748362109475,
+      "99": 105.97597867664999,
+      "100": 126.44448391218216
+    },
+    "fraction_length_samples_over_8m_from_mapped_road": 0.5299205236091632,
+    "centerline_building_crossings": [
+      {
+        "osm_way": "1089606300",
+        "name": "unnamed",
+        "center_display_px": [
+          173.9,
+          123.4
+        ],
+        "centerline_distance_m": 0.0,
+        "corridor_overlap_area_m2": 0.08
+      },
+      {
+        "osm_way": "1089606314",
+        "name": "unnamed",
+        "center_display_px": [
+          1241.8,
+          266.8
+        ],
+        "centerline_distance_m": 0.0,
+        "corridor_overlap_area_m2": 0.38
+      }
+    ],
+    "road_12m_building_overlaps": [
+      {
+        "osm_way": "1086146163",
+        "name": "本科生公寓H1",
+        "center_display_px": [
+          1162.6,
+          258.8
+        ],
+        "centerline_distance_m": 3.67,
+        "corridor_overlap_area_m2": 6.27
+      },
+      {
+        "osm_way": "1089412873",
+        "name": "后勤综合楼G2",
+        "center_display_px": [
+          354.3,
+          142.6
+        ],
+        "centerline_distance_m": 4.59,
+        "corridor_overlap_area_m2": 16.39
+      },
+      {
+        "osm_way": "1089412876",
+        "name": "本科生公寓H4",
+        "center_display_px": [
+          1208.9,
+          527.7
+        ],
+        "centerline_distance_m": 4.62,
+        "corridor_overlap_area_m2": 70.96
+      },
+      {
+        "osm_way": "1089606300",
+        "name": "unnamed",
+        "center_display_px": [
+          173.9,
+          123.4
+        ],
+        "centerline_distance_m": 0.0,
+        "corridor_overlap_area_m2": 73.19
+      },
+      {
+        "osm_way": "1089606314",
+        "name": "unnamed",
+        "center_display_px": [
+          1241.8,
+          266.8
+        ],
+        "centerline_distance_m": 0.0,
+        "corridor_overlap_area_m2": 242.59
+      },
+      {
+        "osm_way": "1089606315",
+        "name": "unnamed",
+        "center_display_px": [
+          1242.9,
+          448.4
+        ],
+        "centerline_distance_m": 4.6,
+        "corridor_overlap_area_m2": 51.67
+      }
+    ],
+    "landscape20m_building_overlaps": [
+      {
+        "osm_way": "1086146163",
+        "name": "本科生公寓H1",
+        "center_display_px": [
+          1162.6,
+          258.8
+        ],
+        "centerline_distance_m": 3.67,
+        "corridor_overlap_area_m2": 50.14
+      },
+      {
+        "osm_way": "1086146164",
+        "name": "本科生公寓H2",
+        "center_display_px": [
+          1206.1,
+          345.8
+        ],
+        "centerline_distance_m": 6.97,
+        "corridor_overlap_area_m2": 120.43
+      },
+      {
+        "osm_way": "1087909159",
+        "name": "F9",
+        "center_display_px": [
+          190.1,
+          357.4
+        ],
+        "centerline_distance_m": 9.03,
+        "corridor_overlap_area_m2": 12.53
+      },
+      {
+        "osm_way": "1088513748",
+        "name": "F12",
+        "center_display_px": [
+          190.3,
+          280.7
+        ],
+        "centerline_distance_m": 9.62,
+        "corridor_overlap_area_m2": 5.71
+      },
+      {
+        "osm_way": "1089412873",
+        "name": "后勤综合楼G2",
+        "center_display_px": [
+          354.3,
+          142.6
+        ],
+        "centerline_distance_m": 4.59,
+        "corridor_overlap_area_m2": 202.36
+      },
+      {
+        "osm_way": "1089412876",
+        "name": "本科生公寓H4",
+        "center_display_px": [
+          1208.9,
+          527.7
+        ],
+        "centerline_distance_m": 4.62,
+        "corridor_overlap_area_m2": 344.91
+      },
+      {
+        "osm_way": "1089606300",
+        "name": "unnamed",
+        "center_display_px": [
+          173.9,
+          123.4
+        ],
+        "centerline_distance_m": 0.0,
+        "corridor_overlap_area_m2": 145.83
+      },
+      {
+        "osm_way": "1089606314",
+        "name": "unnamed",
+        "center_display_px": [
+          1241.8,
+          266.8
+        ],
+        "centerline_distance_m": 0.0,
+        "corridor_overlap_area_m2": 352.77
+      },
+      {
+        "osm_way": "1089606315",
+        "name": "unnamed",
+        "center_display_px": [
+          1242.9,
+          448.4
+        ],
+        "centerline_distance_m": 4.6,
+        "corridor_overlap_area_m2": 215.27
+      }
+    ],
+    "generated_model_audit": {
+      "method": "Conservative XZ bounding boxes of generated non-racing 1WALL meshes; circular ring bounding box is conservative. Uses mesh scale in build metadata.",
+      "snapshot_model_scale": 0.9142,
+      "minimum_centerline_building_clearance_m": 5.667,
+      "closest_buildings": [
+        {
+          "name": "1WALL_north_campus_8__precast_concrete",
+          "distance_m": 5.667
+        },
+        {
+          "name": "1WALL_north_campus_0__precast_concrete",
+          "distance_m": 7.074
+        },
+        {
+          "name": "1WALL_north_campus_10__precast_concrete",
+          "distance_m": 12.497
+        },
+        {
+          "name": "1WALL_north_campus_3__precast_concrete",
+          "distance_m": 12.658
+        },
+        {
+          "name": "1WALL_college_0_0__precast_concrete",
+          "distance_m": 16.789
+        },
+        {
+          "name": "1WALL_college_3_2__precast_concrete",
+          "distance_m": 16.833
+        },
+        {
+          "name": "1WALL_college_3_0__precast_concrete",
+          "distance_m": 17.215
+        },
+        {
+          "name": "1WALL_college_3_3__precast_concrete",
+          "distance_m": 17.225
+        },
+        {
+          "name": "1WALL_north_campus_6__precast_concrete",
+          "distance_m": 18.669
+        },
+        {
+          "name": "1WALL_college_1_0__precast_concrete",
+          "distance_m": 18.946
+        }
+      ],
+      "road_12m_overlaps": [
+        {
+          "name": "1WALL_north_campus_8__precast_concrete",
+          "centerline_distance_m": 5.667
+        }
+      ]
+    }
+  },
+  "recommended_virtual_perimeter": {
+    "length_m": 3972.2074588010587,
+    "centerline_building_crossings": [],
+    "road_12m_building_overlaps": [],
+    "road_8m_building_overlaps": [],
+    "road20m_building_overlaps": [],
+    "route_px": [
+      [
+        695,
+        1240
+      ],
+      [
+        460,
+        1240
+      ],
+      [
+        204,
+        1240
+      ],
+      [
+        170,
+        1233
+      ],
+      [
+        151,
+        1208
+      ],
+      [
+        149,
+        977
+      ],
+      [
+        149,
+        735
+      ],
+      [
+        147,
+        515
+      ],
+      [
+        147,
+        294
+      ],
+      [
+        150,
+        153
+      ],
+      [
+        150,
+        120
+      ],
+      [
+        158,
+        106
+      ],
+      [
+        171,
+        101
+      ],
+      [
+        190,
+        101
+      ],
+      [
+        220,
+        101
+      ],
+      [
+        280,
+        95
+      ],
+      [
+        350,
+        95
+      ],
+      [
+        411,
+        96
+      ],
+      [
+        530,
+        108
+      ],
+      [
+        648,
+        119
+      ],
+      [
+        766,
+        134
+      ],
+      [
+        881,
+        152
+      ],
+      [
+        1081,
+        190
+      ],
+      [
+        1221,
+        216
+      ],
+      [
+        1255,
+        230
+      ],
+      [
+        1272,
+        257
+      ],
+      [
+        1272,
+        491
+      ],
+      [
+        1270,
+        718
+      ],
+      [
+        1270,
+        960
+      ],
+      [
+        1270,
+        1189
+      ],
+      [
+        1260,
+        1220
+      ],
+      [
+        1237,
+        1240
+      ],
+      [
+        1038,
+        1240
+      ],
+      [
+        818,
+        1240
+      ]
+    ],
+    "source": "Manual virtual perimeter correction following HENN corridors and OSM geometric clearances; not an OSM routed closed circuit",
+    "generated_model_audit": {
+      "method": "Conservative XZ bounding boxes of generated non-racing 1WALL meshes; circular ring bounding box is conservative. Uses mesh scale in build metadata.",
+      "snapshot_model_scale": 0.9142,
+      "minimum_centerline_building_clearance_m": 10.475,
+      "closest_buildings": [
+        {
+          "name": "1WALL_north_campus_8__precast_concrete",
+          "distance_m": 10.475
+        },
+        {
+          "name": "1WALL_north_campus_10__precast_concrete",
+          "distance_m": 14.597
+        },
+        {
+          "name": "1WALL_housing_core_19_0_-15.6__precast_concrete",
+          "distance_m": 16.256
+        },
+        {
+          "name": "1WALL_north_campus_0__precast_concrete",
+          "distance_m": 17.261
+        },
+        {
+          "name": "1WALL_housing_core_19_0_15.6__precast_concrete",
+          "distance_m": 18.588
+        },
+        {
+          "name": "1WALL_housing_19_0__precast_concrete",
+          "distance_m": 20.639
+        },
+        {
+          "name": "1WALL_north_campus_3__precast_concrete",
+          "distance_m": 21.866
+        },
+        {
+          "name": "1WALL_north_campus_11__precast_concrete",
+          "distance_m": 22.828
+        },
+        {
+          "name": "1WALL_college_0_0__precast_concrete",
+          "distance_m": 23.371
+        },
+        {
+          "name": "1WALL_north_campus_1__precast_concrete",
+          "distance_m": 23.515
+        }
+      ],
+      "road_12m_overlaps": []
+    },
+    "road_width_m": 12,
+    "layout_status": "Proposed virtual racing layout; route centerline and widening are not an existing as-built circuit.",
+    "building_clearance_caveat": "No building polygon overlap is a static geometric condition only. Vehicle width/steering, barriers, furniture, road profile and spawn positions still need separate model/game verification.",
+    "sections": [
+      {
+        "name": "West service-road corridor",
+        "display_area": "x147–151, y294–1208",
+        "evidence": "HENN plan corridor + several OSM vehicle-road segments",
+        "virtual_changes": [
+          "Uniform 12 m width",
+          "Selective verge widening",
+          "Removal or relocation of fences, bollards and trees not mapped here"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "name": "Northwest return and north edge",
+        "display_area": "(150,120) through (411,96) to (1221,216)",
+        "evidence": "Road corridor in HENN and OSM; local bends adjusted around known buildings",
+        "virtual_changes": [
+          "Extra spline control points prevent curve overshoot",
+          "Local centerline shift and kerbs",
+          "12 m width is unverified"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "name": "East boundary",
+        "display_area": "x1270–1272, y257–1189",
+        "evidence": "HENN edge corridor; OSM includes roadside parking buildings at x1242 which this route avoids",
+        "virtual_changes": [
+          "Shift centerline outward from initial model",
+          "Uniform width and local verge occupation"
+        ],
+        "confidence": "medium-low"
+      },
+      {
+        "name": "Southeast closure and southern straight",
+        "display_area": "(1270,1189) through (1237,1240) to (695,1240)",
+        "evidence": "HENN perimeter strip; OSM vehicle network does not establish a continuous matching closed loop; southeastern parcel is partly outside mapped university boundary",
+        "virtual_changes": [
+          "Treat continuous road connection as a fictional simulator modification",
+          "Any water crossing needs an explicitly modeled bridge or culvert",
+          "Pit area and access must be redesigned for the shifted route"
+        ],
+        "confidence": "low; proposed virtual connection"
+      },
+      {
+        "name": "Southwest return",
+        "display_area": "(460,1240) through (170,1233) to (151,1208)",
+        "evidence": "HENN perimeter corridor and mapped nearby roads; moved south to clear C6",
+        "virtual_changes": [
+          "Widening and slight realignment",
+          "Spline control points added"
+        ],
+        "confidence": "medium-low"
+      }
+    ]
+  },
+  "snapshot": {
+    "model_build_report_sha256": "4d5c9389190ff5398df88a061019d34e170f62ef4283220fe0955be94296acf8",
+    "model_build_report_scale": 0.9142,
+    "audit_source": "references/raw/audit_route.py",
+    "audit_libraries": "numpy/networkx/scipy; shapely installed only under /tmp/yungu-reference-libs for local audit",
+    "date": "2026-09-06"
+  },
+  "final_generated_model_audit": {
+    "model_version": "0.1.0",
+    "scene_model_scale": 0.9142,
+    "route_source": "model/scene.json metadata.route; generated final route geometry",
+    "geometry_method": "Conservative XZ boxes of non-RACE 1WALL meshes",
+    "route_length_m": 3973.266588168449,
+    "minimum_centerline_building_clearance_m": 10.397796516530267,
+    "minimum_12m_road_edge_building_clearance_m": 4.397796516530267,
+    "road_12m_overlaps": [],
+    "nearest_collision_meshes": [
+      {
+        "name": "1WALL_north_campus_8__precast_concrete",
+        "centerline_distance_m": 10.397796516530267
+      },
+      {
+        "name": "1WALL_north_campus_10__precast_concrete",
+        "centerline_distance_m": 14.491094326126099
+      },
+      {
+        "name": "1WALL_housing_core_19_0_-15.6__precast_concrete",
+        "centerline_distance_m": 16.131863065039504
+      },
+      {
+        "name": "1WALL_north_campus_0__precast_concrete",
+        "centerline_distance_m": 17.13380477407901
+      },
+      {
+        "name": "1WALL_housing_core_19_0_15.6__precast_concrete",
+        "centerline_distance_m": 18.448746491773736
+      }
+    ],
+    "build_report_sha256": "4d5c9389190ff5398df88a061019d34e170f62ef4283220fe0955be94296acf8",
+    "notes": "Static planar geometry only, not dynamic or game validation."
+  }
+}

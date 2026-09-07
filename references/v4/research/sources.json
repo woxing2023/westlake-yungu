@@ -1,0 +1,55 @@
+[
+  {
+    "key": "official_2021",
+    "url": "https://en.westlake.edu.cn/news_events/westlakenews/UniversityNews/202110/t20211009_13570.html",
+    "path": "references/v4/research/official_2021.html",
+    "bytes": 120640,
+    "sha256": "e1eec41989e6f35766614b372e817634b03907ab6c5af82eecf367adb9fdc194",
+    "images": []
+  },
+  {
+    "key": "chenxi",
+    "url": "https://www.chenxistudio.com/architecture/west-lake-university",
+    "path": "references/v4/research/chenxi.html",
+    "bytes": 1000351,
+    "sha256": "4cf113b8482059b6f160fa9fd252d6faeafb2e34ba14441471c91ad86e5731c5",
+    "images": [
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/76c09ee1-f7f4-4001-a134-2742a8cf70c7/Xi+Chen+Logo.png?format=1500w",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/9fe903e2-989a-4f37-a980-3bfef67757d9/DJI_20250320173037_0306_D.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/59abc4f8-d828-4fee-9d0e-c3e116ba8012/DJI_0011-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/d92955e1-372b-4496-ae99-ab09feadde09/DJI_0963-HDR-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/fb838e8a-2315-4c17-8f09-23892353f516/DJI_0396-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/2b709703-8122-42fe-b7ca-6fc9d03b29ba/DJI_0931-HDR-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/fb37eee7-1449-4f02-bed6-15afa006b2cf/DJI_0996-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/da52c67b-d638-40d8-b378-015b4e0e8366/DSC03399-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/9cbe73e7-93b6-4363-98b9-da15c1149d25/DSC03433-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/a5d30ef1-b7cb-4857-b8c9-de30f557a701/DSC03578-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/d4467de8-fb25-45fb-926e-fc110de6788b/DSC03630-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/9099b06b-0ff1-48f7-8cc3-e73be706e742/DSC03717-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/d177e041-4ada-44c3-a3ff-5b226f48aeee/DSC03791-HDR-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/7fb076a7-c7af-4c61-a2e7-21454d35a8e3/DSC03867-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/eaf55ec3-1d0d-4a70-b4eb-20272d86b411/DSC03953-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/f24d3142-3218-4cc7-91a9-2eb77f6b437a/DSC04116-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/6d36c71a-f794-421c-a38d-5e219e3e5457/DSC04355-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/208e4a39-febf-4a81-98af-57f4ae1ccd14/DSC04360-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/9b53ede2-86dc-4ffb-aad7-e3d8d0f58fe6/IMG_4076-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/2c6d0d21-7ccd-4d31-8ff5-e6579734a994/IMG_4408-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/125503ab-9655-49d2-8fb2-204430d1b0b0/IMG_4083-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/2ccecc4f-93b3-40c8-9ab5-02f1ead942fd/DSC07046-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/3fcc8f82-f764-41f6-bd77-1dce9dd49ada/DSC07063-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/8d774ee3-0c45-4e00-8158-bd357898522e/DSC07069-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/e1334978-588a-4c86-84b7-d0c162b9192e/DSC07078-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/884d2b76-ac2f-456d-9972-c2621f7e1edb/DSC07092-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/ddea3113-238e-47a1-b1d5-e1bf89595261/DSC07105-Pano-Edit.jpg",
+      "https://images.squarespace-cdn.com/content/v1/629580cadf761c0fd6024cdf/c032d2a3-9a0a-411e-b655-731a33f0591c/DSC07114-Pano-Edit.jpg"
+    ]
+  },
+  {
+    "key": "phase3_report",
+    "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/ae3edd885e7444d1a15141a2d407b88a.pdf",
+    "path": "references/v4/research/phase3_report.pdf",
+    "bytes": 2723891,
+    "sha256": "547d0f117ce529c088a6d1c8a3007b769662f6cc8d4214122b3353bb40e28e45",
+    "images": []
+  }
+]

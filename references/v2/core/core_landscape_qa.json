@@ -1,0 +1,19 @@
+{
+  "all_lawn_polygons_valid": true,
+  "paved_domain_valid": true,
+  "pairwise_overlap_source_px2": 0.0,
+  "lawn_area_outside_domain_source_px2": 0.0,
+  "tree_centres_outside_lawns": [],
+  "triangulation_max_area_error_source_px2": 8.762981451582164e-10,
+  "walkway_connected": true,
+  "lawn_count": 26,
+  "tree_count": 60,
+  "builder_summary": {
+    "lawns": 26,
+    "trees": 60,
+    "trace_file": "references/v2/core/core_landscape_trace.json"
+  },
+  "builder_triangles": 2357,
+  "tree_calls": 60,
+  "pass": true
+}

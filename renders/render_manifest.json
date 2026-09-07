@@ -1,0 +1,426 @@
+{
+  "renderer": "Blender Cycles",
+  "input_model": "model/westlake_yungu.glb",
+  "input_model_sha256": "6e0874185ea92536178952fc681e3977765a53c3620998149b05bfa01ff0327b",
+  "real_model_render": true,
+  "geometry_modified": false,
+  "environment": "assets/cc0/daylight_puresky_4k.hdr",
+  "input_combined_glb_sha256": "0eadc51ca62e0c9b766b5b9b5e83841a815a8bdae1c07baa3688e4b521fe3141",
+  "lighting_preset": "daylight",
+  "lighting_settings": {
+    "label": "\u6674\u65e5\u81ea\u7136\u5149",
+    "environment_strength": 0.65,
+    "exposure_ev": 0.5,
+    "radiance_cap": null
+  },
+  "lighting_spec_sha256": "1187bed18efa8acb65bda4f6661de2ea62e75a950b2aebd465790959f0d53f69",
+  "renderer_script_sha256": "4b462e6427a41c6a9aead981a43c97dade1f9bd2afb43f49c6fb60d5a881ac23",
+  "environment_sha256": "f906a7334e5d57007fa5516bd141df2ada8fdc3d2ba0c8bdf445d64f1bbb010a",
+  "environment_strength": 0.65,
+  "sun_energy": 0,
+  "exposure_ev": 0.5,
+  "samples": 96,
+  "material_adjustments": {
+    "water": [
+      "campus_water",
+      "water_entrance_reflecting_pool"
+    ],
+    "glass": [
+      "auditorium_lobby_glass",
+      "blue_grey_glass",
+      "exchange_tower_coated_glass",
+      "library_balustrade_glass",
+      "library_glass_0",
+      "library_glass_1",
+      "library_glass_2",
+      "library_glass_3",
+      "library_glass_4",
+      "public_balustrade_glass",
+      "public_dome_glass",
+      "public_recessed_curtain_glass",
+      "ring_coated_glass"
+    ],
+    "foliage": [
+      "foliage_1",
+      "foliage_broadleaf_scanned_0",
+      "foliage_broadleaf_scanned_1",
+      "foliage_broadleaf_scanned_2",
+      "foliage_broadleaf_scanned_3"
+    ]
+  },
+  "views": {
+    "campus_aerial": {
+      "camera_blender_xyz": [
+        784.3451538085938,
+        -1539.006103515625,
+        1400.8055419921875
+      ],
+      "camera_rotation_radians": [
+        0.8917425274848938,
+        2.548877375829761e-08,
+        0.4666062295436859
+      ],
+      "lens_mm": 45.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 141.03,
+      "sha256": "18a96942d5b5953be179a370e0743a2d064c180b81c6697d5cfe60e9b51a47d8"
+    },
+    "academic_core": {
+      "camera_blender_xyz": [
+        335.0,
+        -455.0,
+        325.0
+      ],
+      "camera_rotation_radians": [
+        1.1273019313812256,
+        -4.561014677051389e-09,
+        0.5815648436546326
+      ],
+      "lens_mm": 48.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 165.08,
+      "sha256": "94fbd9e08c8c187d221eff01d7f03a6ceb7d5ef1f0585d2ecb8f84e2bea42327"
+    },
+    "library_tower_detail": {
+      "camera_blender_xyz": [
+        75.0,
+        62.0,
+        36.0
+      ],
+      "camera_rotation_radians": [
+        1.6207008361816406,
+        2.696477707786471e-09,
+        0.8400063514709473
+      ],
+      "lens_mm": 41.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 185.21,
+      "sha256": "f2cc3792e44baa06b41be6be010660da5058b6ac41d14a835ebf9e233d278b28"
+    },
+    "academic_courtyard_detail": {
+      "camera_blender_xyz": [
+        -95.07679748535156,
+        -79.535400390625,
+        1.7200000286102295
+      ],
+      "camera_rotation_radians": [
+        1.595245361328125,
+        7.398346824061264e-09,
+        -0.3542594909667969
+      ],
+      "lens_mm": 23.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 170.93,
+      "sha256": "8e8485238f908cee794378d921f65cdce4032a5ed5eb94e03d74ec9ce613e7ea"
+    },
+    "auditorium_colonnade_detail": {
+      "camera_blender_xyz": [
+        19.198200225830078,
+        -84.10639953613281,
+        2.0999999046325684
+      ],
+      "camera_rotation_radians": [
+        1.6334295272827148,
+        -3.06760448154364e-08,
+        -0.22952736914157867
+      ],
+      "lens_mm": 31.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 180.93,
+      "sha256": "a78fb0e0cd2de4f8e42303711be8c07636c22d7384b57051d00ba75e1fb19b77"
+    },
+    "exchange_center_detail": {
+      "camera_blender_xyz": [
+        322.71258544921875,
+        -552.1768188476562,
+        13.0
+      ],
+      "camera_rotation_radians": [
+        1.6818078756332397,
+        -2.871441751040038e-08,
+        0.9787558913230896
+      ],
+      "lens_mm": 40.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 182.07,
+      "sha256": "01277c1530dc6663127affc2766c4425414b9aff53b91464b41d2f29a266ffc4"
+    },
+    "circuit_driver_view": {
+      "camera_blender_xyz": [
+        -138.4762725830078,
+        138.65225219726562,
+        1.7599999904632568
+      ],
+      "camera_rotation_radians": [
+        1.5676544904708862,
+        -6.080952630327374e-08,
+        -1.6155158281326294
+      ],
+      "lens_mm": 26.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "race_collection_visible": true,
+      "luminance_95th_percentile_8bit": 180.78,
+      "source_route_index": 432,
+      "eye_blender_xyz": [
+        -138.4762725830078,
+        138.65225219726562,
+        1.7599999904632568
+      ],
+      "eye_height_above_road_m": 1.6,
+      "direction_blender_xyz": [
+        0.9989953637123108,
+        -0.04470450431108475,
+        -0.0031419135630130768
+      ],
+      "camera_anchor_plan_px": [
+        548,
+        518
+      ],
+      "sha256": "284f2b6f71f9dd66a1e4c3cba4e215a76bc629cf0f5f50787de46b29ca803716"
+    },
+    "administration_arch_detail": {
+      "camera_blender_xyz": [
+        -38.396400451660156,
+        -411.3900146484375,
+        3.0
+      ],
+      "camera_rotation_radians": [
+        1.6623880863189697,
+        -6.990939027673448e-08,
+        1.192368984222412
+      ],
+      "lens_mm": 34.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 183.78,
+      "sha256": "837a833b05fadf69b4b0cf5d52912a2374fc096df550e12ec26fa1f1f74a150a"
+    },
+    "student_service_detail": {
+      "camera_blender_xyz": [
+        0.0,
+        -406.8190002441406,
+        3.0999999046325684
+      ],
+      "camera_rotation_radians": [
+        1.6599199771881104,
+        8.173506671482755e-08,
+        -1.2691774368286133
+      ],
+      "lens_mm": 38.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 183.86,
+      "sha256": "dd9e67400b78ce2b3f7204d4f0964718d721b511158c94b126bcfc9f59a295e4"
+    },
+    "canteen_colonnade_detail": {
+      "camera_blender_xyz": [
+        -167.29859924316406,
+        -265.1180114746094,
+        2.5
+      ],
+      "camera_rotation_radians": [
+        1.620140552520752,
+        -4.2042344716719526e-08,
+        1.687151312828064
+      ],
+      "lens_mm": 37.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 183.93,
+      "sha256": "ed0bf4a1d7a7ffcb1a18e94884574c50dd19cc1e57670688e319940db15f7100"
+    },
+    "waterfront_detail": {
+      "camera_blender_xyz": [
+        311.7421875,
+        -54.85200119018555,
+        3.0999999046325684
+      ],
+      "camera_rotation_radians": [
+        1.5920203924179077,
+        -4.9590667572374514e-08,
+        0.9742952585220337
+      ],
+      "lens_mm": 29.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 183.0,
+      "sha256": "3a03cceefda47d5a48124b30b32b54d4cf4e7355c89ece00eed52e7a902c4684"
+    },
+    "south_precinct_detail": {
+      "camera_blender_xyz": [
+        -17.369800567626953,
+        -658.2239990234375,
+        130.0
+      ],
+      "camera_rotation_radians": [
+        1.20925772190094,
+        -0.0,
+        0.0
+      ],
+      "lens_mm": 30.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 181.93,
+      "sha256": "729c2c624a6b4c9581ab7d46e52991bc6ec0b7d6b159aa90b4b540a5077c0bff"
+    },
+    "research_cladding_detail": {
+      "camera_blender_xyz": [
+        -31.082799911499023,
+        -266.0321960449219,
+        2.0999999046325684
+      ],
+      "camera_rotation_radians": [
+        1.8981900215148926,
+        3.951432603344074e-08,
+        0.8134285807609558
+      ],
+      "lens_mm": 27.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 193.57,
+      "sha256": "1a925f3157055f73e4a6f7d0725ae75bab695eb2ee4dece565a7d91a1b7a7e64"
+    },
+    "library_tower_base_detail": {
+      "camera_blender_xyz": [
+        0.0,
+        181.0115966796875,
+        2.0
+      ],
+      "camera_rotation_radians": [
+        1.9938653707504272,
+        -6.480134118191927e-08,
+        0.9806795120239258
+      ],
+      "lens_mm": 27.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 179.14,
+      "sha256": "88b65d3cb7c43d68710c4ecb3bc60a47cb3df0a3b01479ae1967d03e5f241f34"
+    },
+    "water_steps_detail": {
+      "camera_blender_xyz": [
+        -7.313600063323975,
+        -329.11199951171875,
+        4.300000190734863
+      ],
+      "camera_rotation_radians": [
+        1.4848862886428833,
+        1.201724586508135e-08,
+        0.456605464220047
+      ],
+      "lens_mm": 27.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 192.5,
+      "sha256": "b75d9f05fd4446b8abfa8858829e7dc9379de6cbeb002fd176ae4c433df9a091"
+    },
+    "forecourt_ground_detail": {
+      "camera_blender_xyz": [
+        33.825401306152344,
+        -429.67401123046875,
+        39.0
+      ],
+      "camera_rotation_radians": [
+        1.1282814741134644,
+        -2.2899442342350085e-08,
+        0.7146502137184143
+      ],
+      "lens_mm": 32.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": false,
+      "luminance_95th_percentile_8bit": 187.57,
+      "sha256": "02fe659cab435a08189e4969ef2f539a630445157ac7a2f7f6c99d83388235c4"
+    },
+    "forecourt_event_conversion": {
+      "camera_blender_xyz": [
+        33.825401306152344,
+        -429.67401123046875,
+        39.0
+      ],
+      "camera_rotation_radians": [
+        1.1282814741134644,
+        -2.2899442342350085e-08,
+        0.7146502137184143
+      ],
+      "lens_mm": 32.0,
+      "lens_shift_y": 0.0,
+      "resolution": [
+        1920,
+        1440
+      ],
+      "race_collection_visible": true,
+      "luminance_95th_percentile_8bit": 186.86,
+      "sha256": "18c86f04f2a9bc78cad55933e11c9eda03003250e002fcf78ec30fad64d218b2"
+    }
+  }
+}

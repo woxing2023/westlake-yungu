@@ -1,0 +1,814 @@
+{
+  "schema_version": 1,
+  "version": "0.2.0",
+  "status": "Source-drawing exterior massing correction; these are visible roof/building envelopes, not as-built wall surveys",
+  "source": {
+    "id": "henn_masterplan_2000",
+    "local_file": "references/henn_westlakeuniversity_plan_masterplan.jpg",
+    "url": "https://www.henn.com/en/project/westlake-university",
+    "size_pixels": [
+      2000,
+      1414
+    ],
+    "sha256": "1b5b894a4d17878a87862aedb1404511c62017d027b66410a984b40d71c96fd9"
+  },
+  "coordinate_formula": "For each original bbox [x0,y0,x1,y1], builder px=(x0+x1)/2*.944, py=(y0+y1)/2*.944, pw=(x1-x0)*.944, pd=(y1-y0)*.944",
+  "scope": "Replace only the main-institute bars inside academic_core(); preserve ring, auditorium and all 60 fixed landscape tree coordinates",
+  "construction_note": "Several separate rectangles represent stepped fragments of the same physical research building. These are not additional campus buildings. Rectangles may overlap the ring exterior to reproduce the joined footprint, but never the traced courtyard. Rectangular roof extents and inferred heights remain an approximation.",
+  "entries": [
+    {
+      "name": "academic_west_00",
+      "physical_group": "west",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        454,
+        674,
+        568,
+        697
+      ],
+      "builder_coords": [
+        482.384,
+        647.112,
+        107.616,
+        21.712
+      ],
+      "height_m": 25,
+      "accent": "green",
+      "role": "primary upper research bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_west_01",
+      "physical_group": "west",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        437,
+        725,
+        558,
+        754
+      ],
+      "builder_coords": [
+        469.64,
+        698.088,
+        114.224,
+        27.376
+      ],
+      "height_m": 25,
+      "accent": "green",
+      "role": "primary lower research bar; fixes old intrusion into ring courtyard",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_west_02",
+      "physical_group": "west",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        431,
+        714,
+        513,
+        723
+      ],
+      "builder_coords": [
+        445.568,
+        678.264,
+        77.408,
+        8.496
+      ],
+      "height_m": 18,
+      "accent": "green",
+      "role": "narrow upper connector bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_west_03",
+      "physical_group": "west",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        484,
+        754,
+        561,
+        766
+      ],
+      "builder_coords": [
+        493.24,
+        717.44,
+        72.688,
+        11.328
+      ],
+      "height_m": 18,
+      "accent": "green",
+      "role": "southern roof/setback strip",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_west_04",
+      "physical_group": "west",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        462,
+        655,
+        576,
+        674
+      ],
+      "builder_coords": [
+        489.936,
+        627.288,
+        107.616,
+        17.936
+      ],
+      "height_m": 18,
+      "accent": "green",
+      "role": "northern roof/setback strip",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_west_05",
+      "physical_group": "west",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        489,
+        697,
+        508,
+        714
+      ],
+      "builder_coords": [
+        470.584,
+        665.992,
+        17.936,
+        16.048
+      ],
+      "height_m": 7.2,
+      "accent": "green",
+      "role": "courtyard cross-link; height inferred",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_00",
+      "physical_group": "southwest",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        481,
+        822,
+        552,
+        846
+      ],
+      "builder_coords": [
+        487.576,
+        787.296,
+        67.024,
+        22.656
+      ],
+      "height_m": 25,
+      "accent": "blue",
+      "role": "western part of upper L-shaped bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_01",
+      "physical_group": "southwest",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        506,
+        862,
+        588,
+        889
+      ],
+      "builder_coords": [
+        516.368,
+        826.472,
+        77.408,
+        25.488
+      ],
+      "height_m": 25,
+      "accent": "blue",
+      "role": "lower horizontal bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_02",
+      "physical_group": "southwest",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        588,
+        834,
+        602,
+        916
+      ],
+      "builder_coords": [
+        561.68,
+        826.0,
+        13.216,
+        77.408
+      ],
+      "height_m": 18,
+      "accent": "blue",
+      "role": "western leg of the vertical bar; original north tip shortened to ring exterior",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_03",
+      "physical_group": "southwest",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        602,
+        858,
+        628,
+        910
+      ],
+      "builder_coords": [
+        580.56,
+        834.496,
+        24.544,
+        49.088
+      ],
+      "height_m": 18,
+      "accent": "blue",
+      "role": "eastern leg / stepped edge of vertical bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_04",
+      "physical_group": "southwest",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        520,
+        794,
+        600,
+        834
+      ],
+      "builder_coords": [
+        528.64,
+        768.416,
+        75.52,
+        37.76
+      ],
+      "height_m": 25,
+      "accent": "blue",
+      "role": "upper L-shaped connector into outside of curved ring",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_05",
+      "physical_group": "southwest",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        487,
+        804,
+        520,
+        823
+      ],
+      "builder_coords": [
+        475.304,
+        767.944,
+        31.152,
+        17.936
+      ],
+      "height_m": 18,
+      "accent": "blue",
+      "role": "upper west roof/setback strip",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_06",
+      "physical_group": "southwest",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        513,
+        889,
+        588,
+        902
+      ],
+      "builder_coords": [
+        519.672,
+        845.352,
+        70.8,
+        12.272
+      ],
+      "height_m": 18,
+      "accent": "blue",
+      "role": "lower south roof/setback strip",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_07",
+      "physical_group": "southwest",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        525,
+        846,
+        545,
+        862
+      ],
+      "builder_coords": [
+        505.04,
+        806.176,
+        18.88,
+        15.104
+      ],
+      "height_m": 7.2,
+      "accent": "blue",
+      "role": "courtyard cross-link; height inferred",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_south_00",
+      "physical_group": "south",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        660,
+        878,
+        702,
+        996
+      ],
+      "builder_coords": [
+        642.864,
+        884.528,
+        39.648,
+        111.392
+      ],
+      "height_m": 25,
+      "accent": "neutral",
+      "role": "west long south-facing bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_south_01",
+      "physical_group": "south",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        744,
+        880,
+        784,
+        996
+      ],
+      "builder_coords": [
+        721.216,
+        885.472,
+        37.76,
+        109.504
+      ],
+      "height_m": 25,
+      "accent": "neutral",
+      "role": "east long south-facing bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_south_02",
+      "physical_group": "south",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        702,
+        971,
+        744,
+        987
+      ],
+      "builder_coords": [
+        682.512,
+        924.176,
+        39.648,
+        15.104
+      ],
+      "height_m": 18,
+      "accent": "neutral",
+      "role": "southern connecting cross-bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southeast_00",
+      "physical_group": "southeast",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        811,
+        869,
+        852,
+        958
+      ],
+      "builder_coords": [
+        784.936,
+        862.344,
+        38.704,
+        84.016
+      ],
+      "height_m": 25,
+      "accent": "red",
+      "role": "vertical bar; restores west position from source drawing",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southeast_01",
+      "physical_group": "southeast",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        852,
+        898,
+        919,
+        939
+      ],
+      "builder_coords": [
+        835.912,
+        867.064,
+        63.248,
+        38.704
+      ],
+      "height_m": 25,
+      "accent": "red",
+      "role": "main east-west lower bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southeast_02",
+      "physical_group": "southeast",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        890,
+        885,
+        947,
+        903
+      ],
+      "builder_coords": [
+        867.064,
+        843.936,
+        53.808,
+        16.992
+      ],
+      "height_m": 18,
+      "accent": "red",
+      "role": "upper eastern stepped wing",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southeast_03",
+      "physical_group": "southeast",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        919,
+        903,
+        940,
+        927
+      ],
+      "builder_coords": [
+        877.448,
+        863.76,
+        19.824,
+        22.656
+      ],
+      "height_m": 18,
+      "accent": "red",
+      "role": "short east end of main bar",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southeast_04",
+      "physical_group": "southeast",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        896,
+        868,
+        914,
+        885
+      ],
+      "builder_coords": [
+        854.32,
+        827.416,
+        16.992,
+        16.048
+      ],
+      "height_m": 7.2,
+      "accent": "red",
+      "role": "courtyard cross-link; height inferred",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_east_00",
+      "physical_group": "east",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        880,
+        783,
+        970,
+        807
+      ],
+      "builder_coords": [
+        873.2,
+        750.48,
+        84.96,
+        22.656
+      ],
+      "height_m": 25,
+      "accent": "red",
+      "role": "upper east-west primary bar; western tip stops in ring exterior",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_east_01",
+      "physical_group": "east",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        833,
+        829,
+        970,
+        851
+      ],
+      "builder_coords": [
+        851.016,
+        792.96,
+        129.328,
+        20.768
+      ],
+      "height_m": 25,
+      "accent": "red",
+      "role": "lower east-west primary bar; curved-ring portion deliberately overlaps existing ring",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_east_02",
+      "physical_group": "east",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        891,
+        763,
+        964,
+        783
+      ],
+      "builder_coords": [
+        875.56,
+        729.712,
+        68.912,
+        18.88
+      ],
+      "height_m": 18,
+      "accent": "red",
+      "role": "northern roof/setback strip; replaces former block in the inter-bar court",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_east_03",
+      "physical_group": "east",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        839,
+        851,
+        964,
+        867
+      ],
+      "builder_coords": [
+        851.016,
+        810.896,
+        118.0,
+        15.104
+      ],
+      "height_m": 18,
+      "accent": "red",
+      "role": "southern roof/setback strip",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_east_04",
+      "physical_group": "east",
+      "source_id": "henn_masterplan_2000",
+      "source_bbox_pixels": [
+        942,
+        807,
+        961,
+        829
+      ],
+      "builder_coords": [
+        898.216,
+        772.192,
+        17.936,
+        20.768
+      ],
+      "height_m": 7.2,
+      "accent": "red",
+      "role": "courtyard cross-link; height inferred",
+      "position_confidence": "manual visible outline approximately 1-3 original pixels; inherited drawing scale is not a survey",
+      "height_confidence": "25/18m carried over from existing model massing; 7.2m courtyard links inferred from typical first-floor height, not a measured section",
+      "core_paving_overlap_m2": 0.0
+    }
+  ],
+  "old_envelopes_audit": [
+    {
+      "name": "academic_west_00",
+      "source_bbox_pixels": [
+        456.5677966101695,
+        670.5508474576271,
+        560.3813559322034,
+        695.9745762711865
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_west_01",
+      "source_bbox_pixels": [
+        453.9194915254238,
+        724.5762711864407,
+        605.4025423728814,
+        752.1186440677966
+      ],
+      "core_paving_overlap_m2": 216.663052
+    },
+    {
+      "name": "academic_west_02",
+      "source_bbox_pixels": [
+        432.2033898305085,
+        706.0381355932204,
+        514.8305084745763,
+        719.8093220338983
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_west_03",
+      "source_bbox_pixels": [
+        493.11440677966107,
+        756.3559322033899,
+        576.8008474576271,
+        766.9491525423729
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_00",
+      "source_bbox_pixels": [
+        481.99152542372883,
+        807.7330508474577,
+        600.635593220339,
+        838.4533898305085
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_01",
+      "source_bbox_pixels": [
+        497.35169491525426,
+        861.7584745762713,
+        585.2754237288136,
+        890.3601694915254
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southwest_02",
+      "source_bbox_pixels": [
+        587.3940677966102,
+        799.7881355932204,
+        624.4703389830509,
+        918.4322033898305
+      ],
+      "core_paving_overlap_m2": 5.713158
+    },
+    {
+      "name": "academic_south_00",
+      "source_bbox_pixels": [
+        655.1906779661017,
+        887.1822033898305,
+        694.385593220339,
+        992.0550847457628
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_south_01",
+      "source_bbox_pixels": [
+        734.6398305084746,
+        887.1822033898305,
+        773.8347457627119,
+        992.0550847457628
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_south_02",
+      "source_bbox_pixels": [
+        694.9152542372882,
+        969.2796610169491,
+        737.2881355932204,
+        990.4661016949153
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southeast_00",
+      "source_bbox_pixels": [
+        849.0466101694916,
+        867.0550847457628,
+        888.2415254237288,
+        959.2161016949153
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southeast_01",
+      "source_bbox_pixels": [
+        878.7076271186442,
+        892.4788135593221,
+        934.8516949152543,
+        925.3177966101696
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_southeast_02",
+      "source_bbox_pixels": [
+        927.9661016949153,
+        884.5338983050848,
+        957.6271186440679,
+        899.3644067796611
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_east_00",
+      "source_bbox_pixels": [
+        849.0466101694916,
+        772.2457627118645,
+        968.75,
+        804.0254237288136
+      ],
+      "core_paving_overlap_m2": 14.680615
+    },
+    {
+      "name": "academic_east_01",
+      "source_bbox_pixels": [
+        824.1525423728814,
+        827.8601694915254,
+        961.8644067796611,
+        864.9364406779662
+      ],
+      "core_paving_overlap_m2": 0.0
+    },
+    {
+      "name": "academic_east_02",
+      "source_bbox_pixels": [
+        854.3432203389831,
+        804.0254237288136,
+        893.5381355932204,
+        814.6186440677967
+      ],
+      "core_paving_overlap_m2": 0.0
+    }
+  ],
+  "verification": {
+    "entry_count": 27,
+    "all_entries_clear_traced_core": true,
+    "new_total_core_overlap_m2": 0.0,
+    "old_total_core_overlap_m2": 237.05682499999998,
+    "affected_old_names": [
+      "academic_west_01",
+      "academic_southwest_02",
+      "academic_east_00"
+    ]
+  }
+}

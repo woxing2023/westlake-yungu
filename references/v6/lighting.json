@@ -1,0 +1,20 @@
+{
+  "default": "daylight",
+  "environment": "assets/cc0/daylight_puresky_4k.hdr",
+  "rotation_deg": 60,
+  "scope": "Generic sky matched in appearance, not date/time calibrated site illumination",
+  "presets": {
+    "daylight": {
+      "label": "晴日自然光",
+      "environment_strength": 0.65,
+      "exposure_ev": 0.5,
+      "radiance_cap": null
+    },
+    "overcast": {
+      "label": "柔光天空",
+      "environment_strength": 0.85,
+      "exposure_ev": 0.7,
+      "radiance_cap": 3.0
+    }
+  }
+}

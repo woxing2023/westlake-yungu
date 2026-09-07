@@ -1,0 +1,82 @@
+/** Browser regression and screenshots for the actual distributed GLB.
+ * Install playwright for this optional QA, or set PLAYWRIGHT_MODULE to its index.mjs.
+ * PLAYWRIGHT_CHROMIUM may select an existing Chromium executable.
+ */
+import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_CHROMIUM?{executablePath:process.env.PLAYWRIGHT_CHROMIUM}:{}),args:['--no-sandbox','--enable-unsafe-swiftshader','--js-flags=--max-old-space-size=8192']});
+const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
+page.setDefaultTimeout(90000);
+const issues=[],requests=[],shots=[];
+page.on('pageerror',e=>issues.push(e.message));
+page.on('console',m=>{if(m.type()==='error'||m.text().includes('GL_INVALID')||m.text().includes('Shader Error'))issues.push(m.text())});
+await page.route('**/*',route=>{const u=new URL(route.request().url());requests.push(u.href);return u.hostname==='127.0.0.1'?route.continue():route.abort()});
+const check=(v,message)=>{if(!v)throw new Error(message)};
+const state=()=>page.evaluate(()=>window.__YUNGU_VIEWER__.getState());
+const shot=async name=>{console.log('Screenshot:',name);await page.screenshot({path:root+'/preview/screenshots/'+name+'.png'});shots.push(name+'.png')};
+const testedModelSha256=crypto.createHash('sha256').update(await fs.readFile(root+'/model/westlake_yungu.glb')).digest('hex');
+await page.goto('http://127.0.0.1:8765/preview/');
+await page.waitForFunction(()=>window.__YUNGU_VIEWER__?.getState().ready,null,{timeout:240000});
+console.log('Model ready');
+const initial=await state();check(initial.visibleRaceObjects===0,'Campus must hide race facilities');check(initial.visibleDriveObjects===0,'Reference campus must hide virtual flat drive links');check(initial.landmarks>=11,'Updated landmark metadata must load');
+check(initial.raceObjects===0,'Initial campus must not load the optional race GLB');
+check(!requests.some(u=>u.endsWith('/westlake_yungu_race.glb')),'Optional race asset must be lazy loaded');
+check(initial.campusOriginalObjects>0&&initial.visibleCampusOriginalObjects===initial.campusOriginalObjects,'Campus bridges and planting must start restored');
+const water0=await page.evaluate(()=>window.__YUNGU_VIEWER__.getWaterState());
+check(water0.reflected&&water0.environment,'Planar water reflection and HDR environment must exist');
+check(water0.levels.includes(-3.2)&&water0.levels.includes(-4.2),'Reflection planes must match authored water levels');
+await shot('campus');
+await page.locator('#lighting-preset').selectOption('overcast');
+check((await state()).lighting==='overcast','Overcast preset must apply');
+const softLight=await page.evaluate(()=>window.__YUNGU_VIEWER__.getLightingState());
+check(softLight.sunIntensity===.12&&softLight.environmentIntensity===.85&&softLight.backgroundIsTexture,'Soft light must change actual sun, sky and environment');
+await shot('soft_daylight');
+await page.locator('#lighting-preset').selectOption('daylight');
+check((await state()).lighting==='daylight','Daylight preset must restore');
+const dayLight=await page.evaluate(()=>window.__YUNGU_VIEWER__.getLightingState());
+check(dayLight.sunIntensity===2.5&&dayLight.sunDirection[1]>0,'Sun must match upper HDR sky and restore intensity');
+const visibleCount=async()=>Number((await page.locator('#metric-meshes').textContent()).replaceAll(',',''));
+console.log('Checking layer switches');
+const beforeTrees=await visibleCount();await page.locator('#layer-trees').uncheck({force:true});const afterTrees=await visibleCount();check(afterTrees<beforeTrees,'Tree layer must hide real meshes');
+await page.locator('#layer-buildings').uncheck({force:true});const afterBuildings=await visibleCount();check(afterBuildings<afterTrees,'Building layer must hide real meshes');
+await page.locator('#reset-layers').click();await page.locator('#race-mode').click();
+await page.waitForFunction(()=>window.__YUNGU_VIEWER__.getState().mode==='race',null,{timeout:180000});
+const racing=await state();check(racing.visibleRaceObjects===racing.raceObjects&&racing.raceObjects>0,'Race facilities must be visible');
+check(racing.visibleCampusOriginalObjects===0,'Only declared original features must be temporarily replaced');
+await page.locator('#layer-labels').check({force:true});check(await page.locator('.building-label:visible').count()>0,'Labels must appear');check(await page.locator('#route-map').isVisible(),'Route map must appear');
+check((await page.locator('#route-map p').textContent()).includes('8 m'),'Interior route width must be current');await shot('circuit');
+await page.locator('#layer-labels').uncheck({force:true});
+for(const [view,name] of [['detail','architecture'],['library','library'],['administration','administration'],['service','service'],['canteen','canteen'],['waterside','waterside'],['forecourt','forecourt'],['watersteps','watersteps'],['street','street']]){
+ await page.evaluate(v=>window.__YUNGU_VIEWER__.setView(v,true),view);
+ check((await state()).view===view,'Camera preset '+view);await shot(name);
+}
+await page.locator('#canvas-host canvas').focus();
+const streetStart=(await state()).camera;await page.keyboard.down('KeyW');
+await page.waitForFunction(start=>Math.hypot(...window.__YUNGU_VIEWER__.getState().camera.map((v,i)=>v-start[i]))>.2,streetStart,{timeout:90000});
+await page.keyboard.up('KeyW');const streetEnd=(await state()).camera;
+const moved=Math.hypot(...streetStart.map((v,i)=>streetEnd[i]-v));check(moved>.1,'WASD must move camera');
+await page.locator('#reset-camera').click();check(Math.hypot(...(await state()).camera.map((v,i)=>streetStart[i]-v))<.01,'Reset must restore street spawn');
+console.log('Checking route tour');
+await page.locator('#route-tour').click();await page.waitForFunction(()=>window.__YUNGU_VIEWER__.getState().touring);const tour0=await state();check(tour0.touring,'Tour must start');
+// Wait for an actual rendered update, including on a slow software GPU.
+await page.waitForFunction(start=>Math.hypot(...window.__YUNGU_VIEWER__.getState().camera.map((v,i)=>v-start[i]))>.1,tour0.camera,{timeout:90000});
+const tour1=await state();
+const tourMoved=Math.hypot(...tour0.camera.map((v,i)=>tour1.camera[i]-v));check(tourMoved>.1,'Tour must move along interior route');
+await page.locator('#route-tour').click();check(!(await state()).touring,'Tour must pause');
+const water1=await page.evaluate(()=>window.__YUNGU_VIEWER__.getWaterState());check(water1.time>water0.time,'Water waves must advance');
+const cm=JSON.parse(await fs.readFile(root+'/game/content-manager-links.json','utf8'));
+check(await page.locator('#open-content-manager').getAttribute('href')===cm.circuit.select,'CM preset must match the generated package');
+const archive=await page.locator('.race-package-links a[download]').getAttribute('href');check(archive.includes('0.6.0-dev'),'Download must point to current version');
+await page.locator('#open-sources').click();check(await page.locator('#sources-dialog').isVisible(),'Sources dialog must open');await page.keyboard.press('Escape');check(!(await page.locator('#sources-dialog').isVisible()),'Sources dialog must close');
+await page.locator('#campus-mode').click();check((await state()).visibleRaceObjects===0,'Returning to campus must remove race geometry');
+check((await state()).visibleCampusOriginalObjects===initial.campusOriginalObjects,'Every replaced bridge, lawn and tree must return');
+await page.setViewportSize({width:430,height:932});await page.evaluate(()=>window.__YUNGU_VIEWER__.setView('aerial',true));await shot('mobile');
+check(await page.locator('#campus-mode').isVisible(),'Mobile mode switch must remain accessible');check(await page.locator('#open-sources').isVisible(),'Mobile source link must remain accessible');
+check(issues.length===0,'Browser errors: '+issues.join('; '));
+check(testedModelSha256===crypto.createHash('sha256').update(await fs.readFile(root+'/model/westlake_yungu.glb')).digest('hex'),'Model changed during browser QA');
+const results={date:new Date().toISOString(),browser:await browser.version(),modelSha256:crypto.createHash('sha256').update(await fs.readFile(root+'/model/westlake_yungu.glb')).digest('hex'),initial,racing,water:{...water1,animated:water1.time>water0.time},treeLayerMeshReduction:beforeTrees-afterTrees,buildingLayerMeshReduction:afterTrees-afterBuildings,streetMovementMeters:moved,tourMovementMeters:tourMoved,localOnlyRequests:requests.every(u=>u.startsWith('http://127.0.0.1:8765/')),browserErrors:issues,screenshots:shots,contentManager:{selectLinkMatchesGeneratedPreset:true,archiveLink:archive,protocolLaunched:false},checks:'Actual GLB + HDR environment + planar animated water; all camera views; campus/circuit/layers; labels; 8m interior route; automatic tour and pause; WASD/reset; CM preset link; source dialog; mobile controls'};
+await fs.writeFile(root+'/preview/qa-results.json',JSON.stringify(results,null,2)+'\n');console.log(JSON.stringify(results,null,2));await browser.close();

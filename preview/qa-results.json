@@ -1,0 +1,91 @@
+{
+  "date": "2026-09-07T04:04:52.005Z",
+  "browser": "153.0.8010.12",
+  "modelSha256": "6e0874185ea92536178952fc681e3977765a53c3620998149b05bfa01ff0327b",
+  "initial": {
+    "lighting": "daylight",
+    "mode": "campus",
+    "view": "aerial",
+    "ready": true,
+    "meshCount": 1964,
+    "trees": true,
+    "buildings": true,
+    "water": true,
+    "labels": false,
+    "touring": false,
+    "landmarks": 14,
+    "raceObjects": 0,
+    "visibleRaceObjects": 0,
+    "campusOriginalObjects": 21,
+    "visibleCampusOriginalObjects": 21,
+    "visibleDriveObjects": 0,
+    "camera": [
+      716.2323943661972,
+      957.3063380281693,
+      1237.3767605633805
+    ],
+    "triangles": 13099092
+  },
+  "racing": {
+    "lighting": "daylight",
+    "mode": "race",
+    "view": "aerial",
+    "ready": true,
+    "meshCount": 1977,
+    "trees": true,
+    "buildings": true,
+    "water": true,
+    "labels": false,
+    "touring": false,
+    "landmarks": 14,
+    "raceObjects": 13,
+    "visibleRaceObjects": 13,
+    "campusOriginalObjects": 21,
+    "visibleCampusOriginalObjects": 0,
+    "visibleDriveObjects": 0,
+    "camera": [
+      716.2323943661972,
+      957.3063380281693,
+      1237.3767605633805
+    ],
+    "triangles": 12928102
+  },
+  "water": {
+    "reflected": true,
+    "time": 17.775760500068667,
+    "levels": [
+      -3.2,
+      -4.2,
+      -0.1
+    ],
+    "environment": true,
+    "animated": true
+  },
+  "treeLayerMeshReduction": 401,
+  "buildingLayerMeshReduction": 1420,
+  "streetMovementMeters": 0.2338000000001626,
+  "tourMovementMeters": 67.10472820793562,
+  "localOnlyRequests": true,
+  "browserErrors": [],
+  "screenshots": [
+    "campus.png",
+    "soft_daylight.png",
+    "circuit.png",
+    "architecture.png",
+    "library.png",
+    "administration.png",
+    "service.png",
+    "canteen.png",
+    "waterside.png",
+    "forecourt.png",
+    "watersteps.png",
+    "street.png",
+    "mobile.png"
+  ],
+  "contentManager": {
+    "selectLinkMatchesGeneratedPreset": true,
+    "archiveLink": "../dist/westlake_yungu_AC_0.6.0-dev.zip",
+    "protocolLaunched": false
+  },
+  "checks": "Actual GLB + HDR environment + planar animated water; all camera views; campus/circuit/layers; labels; 8m interior route; automatic tour and pause; WASD/reset; CM preset link; source dialog; mobile controls"
+}

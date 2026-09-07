@@ -1,0 +1,285 @@
+{
+  "version": "0.3.0",
+  "target": "As-built 1:1 exterior reconstruction; public design evidence does not certify survey accuracy",
+  "sources": {
+    "henn": {
+      "url": "https://www.henn.com/en/project/westlake-university",
+      "kind": "Architect original plans, sections and 2025 built photos"
+    },
+    "uad_phase1": {
+      "url": "https://www.gooood.cn/westlake-university-yungu-campus-phase-i-by-uad.htm",
+      "kind": "Architect-supplied publication, 2023-03-01; photos 10,20,21,25-32,35-40 and plans 41-47"
+    },
+    "water_report_2021": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1838/site/attach/0/fcb9608bd1e2425e8666287dfb0457da.pdf",
+      "file": "references/v3/water_conservation_report.pdf",
+      "date": "2021-05",
+      "pages": {
+        "buildings": [
+          42,
+          43
+        ],
+        "roads": [
+          44,
+          45
+        ],
+        "bridges": [
+          46
+        ],
+        "water_and_grades": [
+          48,
+          49,
+          50
+        ],
+        "drawings": [
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190,
+          191,
+          192,
+          193,
+          194,
+          195
+        ]
+      },
+      "sha256": "6e63039b52385306b0ccf007b63fe75862fae4c9bf5fefac6558427a0bae5956",
+      "scope": "Phase I amended design report submitted by owner; not a 2026 as-built survey"
+    },
+    "construction_2019": {
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1838/site/attach/0/374d7028c9ae45e381dab3edeb95d8b7.pdf",
+      "file": "references/v3/construction_execution_plan.pdf",
+      "date": "2019-05",
+      "pdf_page": 5,
+      "sha256": "d2b2913c22a71524a36c1325ecec6fd62fb80df7e7c2ed9b1f4fded55b220f42",
+      "scope": "Contemporaneous contractor design baseline; later design changes may supersede values"
+    }
+  },
+  "academic_ring": {
+    "center_display_pixels": [
+      688.176,
+      676.848
+    ],
+    "radii_display_pixels": [
+      128.856,
+      164.728
+    ],
+    "angle_degrees": [
+      -4,
+      224
+    ],
+    "floor_levels_m": [
+      0.3,
+      7.5,
+      12.7,
+      17.9,
+      23.1
+    ],
+    "inner_glass_retreat_m": [
+      0.72,
+      0.72,
+      2.9,
+      5.1,
+      7.45
+    ],
+    "roof_crown_m": 27.0,
+    "evidence": "UAD ground floor 7.2m and upper floors 5.2m; HENN section_academic_loop shows sloped inner glazing and tapered cladding; keep v0.2 plan trace fixed",
+    "confidence": "Floor-to-floor heights explicit; 0.3m ground rise from E-zone 6.0/5.7m; radial setbacks, shade depths and roof profile fitted from section, approximately +/-0.5m; continuous arc remains idealised"
+  },
+  "auditorium": {
+    "center_display_pixels": [
+      745.76,
+      655.136
+    ],
+    "column_count": 60,
+    "column_center_radius_m": 40.9,
+    "column_length_m": 2.5,
+    "column_width_m": 1.1,
+    "column_rotation_degrees": 32,
+    "colonnade_height_m": 11.5,
+    "glazing_setback_m": 4.2,
+    "plinth_radius_m": 42.2872352,
+    "upper_drum_offset_m": [
+      5,
+      -9
+    ],
+    "upper_drum_radius_m": 22.855,
+    "total_height_m": 20.9,
+    "evidence": "UAD text explicitly identifies 60 drop-section enamelled steel columns; photos 29-31 and HENN section define the recessed lobby, soffit and offset upper drum; 20.9m is contractor 2019 design height",
+    "confidence": "Column count verified; section rotation, plan dimensions and visible facade heights fitted, not shop-drawing dimensions. Plinth stays inside v0.2 protected garden footprint"
+  },
+  "research_bars": {
+    "four_floor_roof_slab_m": 23.1,
+    "three_floor_roof_slab_m": 17.9,
+    "column_grid_m": [
+      10.8,
+      9.6
+    ],
+    "evidence": "UAD explicit floor heights and column grid; 2019 building table lists four institute heights 23.10m; photos 26-28,40 distinguish end walls, colored aluminium and long glazing",
+    "confidence": "Heights are design baseline; individual low fragments and equipment enclosures remain inferred; no new footprint guesses"
+  },
+  "exchange_center": {
+    "tower_outline_source_pixels": [
+      [
+        933,
+        1208
+      ],
+      [
+        941,
+        1205
+      ],
+      [
+        952,
+        1208
+      ],
+      [
+        962,
+        1216
+      ],
+      [
+        969,
+        1228
+      ],
+      [
+        971,
+        1238
+      ],
+      [
+        967,
+        1247
+      ],
+      [
+        960,
+        1253
+      ],
+      [
+        951,
+        1253
+      ],
+      [
+        941,
+        1248
+      ],
+      [
+        933,
+        1240
+      ],
+      [
+        928,
+        1229
+      ],
+      [
+        928,
+        1219
+      ]
+    ],
+    "podium_outline_source_pixels": [
+      [
+        862,
+        1203
+      ],
+      [
+        932,
+        1203
+      ],
+      [
+        928,
+        1219
+      ],
+      [
+        927,
+        1231
+      ],
+      [
+        933,
+        1244
+      ],
+      [
+        945,
+        1253
+      ],
+      [
+        960,
+        1256
+      ],
+      [
+        971,
+        1252
+      ],
+      [
+        971,
+        1265
+      ],
+      [
+        862,
+        1265
+      ]
+    ],
+    "podium_height_m": 9.1,
+    "roof_height_m": 80.0,
+    "label_display_pixels": [
+      895,
+      1160
+    ],
+    "evidence": "HENN masterplan original pixels; UAD 2026 publication compares the library tower to the 80m exchange centre; 2021 report identifies 2/17 storeys",
+    "confidence": "Plan traced to approximately 1-3px (0.9-2.6m); 80m is design/published nominal. 2019 lists75.7m, other reports80-88m; top datum unresolved. Podium height and floor distribution inferred; no claim to recovered helical detail"
+  },
+  "south_gate": {
+    "center_display_pixels": [
+      681,
+      1204
+    ],
+    "outer_dimensions_m": [
+      44,
+      12,
+      7.5
+    ],
+    "opening_m": [
+      33,
+      8.6
+    ],
+    "evidence": "UAD built south gate photo32 and HENN plan; replace absent landmark with mitred white-stone portal",
+    "confidence": "Silhouette and site position photo/plan supported; opening dimensions inferred +/-1.5m, pending dimensioned gate drawing"
+  },
+  "hydrology": {
+    "local_zero_design_elevation_m": 5.7,
+    "campus_water_design_elevation_m": 2.5,
+    "external_water_design_elevation_m": 1.5,
+    "bed_design_elevation_m": 0.0,
+    "water_local_y_m": -3.2,
+    "bed_local_y_m": -5.7,
+    "bank_top_local_y_m": -0.015,
+    "soft_bank_slope_horizontal_per_vertical": 2.5,
+    "evidence": "2021 report PDF48-50 gives water/bed and E-zone ground; PDF49 and194 identify seven shore treatments including submerged masonry, vegetated slopes and steps",
+    "confidence": "Water/bed levels are documented design values, not observed current levels. Common campus reference zero remains5.7m; full site variable grades and exact shore-type stationing not yet surveyed. Outer contextual canals retain a separately marked approximation"
+  },
+  "preserved": {
+    "core_lawns": 26,
+    "fixed_core_tree_centers": 60,
+    "garden_trace_sha256": "97abd1a14a20dd211ead34953ddef2d8d05ebe5d248d5a4e5f0f30ae9f28cb33"
+  },
+  "remaining_high_priority": [
+    "Full as-built site control / 1:500 coordinate registration",
+    "Current building floor/roof datum reconciliation",
+    "Phase-II/III building-by-building footprints and facades",
+    "Actual road and bridge centreline/section reconstruction",
+    "Tree trunk survey versus plan crown centres",
+    "Campus circulation must ultimately replace the still virtual continuous drive links"
+  ],
+  "administration": {
+    "body_height_m": 23.2,
+    "facade_floors": 5,
+    "roof_skylight_height_m": 3.0,
+    "evidence": "2019 contractor building table gives23.2m; 2021 amended report identifies5 storeys, superseding earlier4-storey notation",
+    "confidence": "23.2m is retained design nominal, not surveyed current top datum. Five facade levels reflect2021 source; detailed courtyard/skylight geometry and exact floor heights remain photo-fit approximations"
+  },
+  "botany": {
+    "uv_method": "Actual leaf geometry samples only one isolated scan leaf in the CC0 atlas; detached branch UV islands excluded",
+    "species_status": "Generic broadleaf, not a verified camphor inventory"
+  }
+}

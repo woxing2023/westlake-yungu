@@ -1,0 +1,130 @@
+{
+  "title": "Westlake University Yungu Campus \u2014 detailed reference reconstruction",
+  "version": "0.6.0",
+  "units": "metres",
+  "axes": "X east, Y up, Z south",
+  "fidelity": "Drawing-traced core landscape and photograph-reconstructed library/tower; not surveyed as-built geometry.",
+  "plan_scale_m_per_display_pixel": 0.9142,
+  "scale_status": "OSM multi-building registration; see docs/ACCURACY.md",
+  "building_envelopes": 204,
+  "mesh_count": 1981,
+  "triangles": 13145513,
+  "core_landscape": {
+    "lawns": 26,
+    "trees": 60,
+    "trace_file": "references/v2/core/core_landscape_trace.json"
+  },
+  "academic_bar_trace": "references/v2/core/academic_bar_envelopes.json",
+  "surface_and_botany": {
+    "tree_count": 1471,
+    "leaf_cards": 2824320,
+    "branch_segments": 60311,
+    "materials_source": "assets/cc0/manifest.json"
+  },
+  "input_fingerprints": {
+    "tools/build_campus.py": "7b5cbc460728f39409742f99b1405d131784147e610b3cb6766a72ee7b80e017",
+    "tools/realism.py": "12cd6564aab2b41dc2fa69b2077c68d0d6b9e633acd4f2715407ff703cbaf5cd",
+    "tools/detail_tower.py": "38356229f72aab3d638d92e78c79eb8c2230db2a48082ee143f841b6cb3376b6",
+    "tools/core_landscape.py": "66188fd591fc0cd74399ebf48e200423fe42b4738a2210d344f24e481f6e5533",
+    "tools/interior_route.py": "ad7243a8e939de43f811d7fae6516addce99c61ee068aa25f619393315a5d579",
+    "tools/architecture_v3.py": "2c93570a3975b6e89f19fceb6be116373f0a2cc4086e926eaf3c348c8bb55aad",
+    "tools/hydrology_v3.py": "e8165ac1d85cdbb3790dae1c8f6bc9e3cde7bf273b93aa9930cb45e72b033ccf",
+    "tools/architecture_v4.py": "b217d6614cdbef73c6cfdbb8de3243eac363d6dbb27d87905687f13626002813",
+    "references/v3/replica_spec.json": "cb3c5213e7a6ed0fc51029501a21d522832950b08f720127e8794073e8a5e82e",
+    "references/v2/core/core_landscape_trace.json": "97abd1a14a20dd211ead34953ddef2d8d05ebe5d248d5a4e5f0f30ae9f28cb33",
+    "references/v2/core/academic_bar_envelopes.json": "54986bd2b521ad4bf71cd03810c828351da301035cf77384ae04b8fc4481f0eb",
+    "references/v4/detail_spec.json": "dbd3c0a8ce5380f901bf1c2622a5dd58e9b3991a6aa26c1b19146dab3655e2b6",
+    "tools/groundscape_v5.py": "7d5c82a2e6af2d31f723f98e0926c7a6823e6973d0d9f15c6415d0665e98a75c",
+    "references/v5/groundscape_trace.json": "06d63f0fae1005f694fbbc24e17fd1eb74feef540a7ca248a4e8627d3841ea83",
+    "tools/refinement_v6.py": "c65ac7432588b6d2626a93f9b95d19e838591d37296c502b4465e24664df3fa4",
+    "references/v6/refinement_spec.json": "e51b2199230ac003887de608a5bf096360252d42666a5db4ff0ddd7603ecdc07"
+  },
+  "replica_spec": "references/v3/replica_spec.json",
+  "detail_spec": "references/v4/detail_spec.json",
+  "hydrology": {
+    "campus_water_local_y_m": -3.2,
+    "bed_local_y_m": -5.7,
+    "design_datum_m": 5.7,
+    "normal_water_depth_m": 2.5,
+    "excavated_plan_area_m2": 146534.31,
+    "protected_core_trace_unchanged": true,
+    "scope": "Documented relative water/bed levels, approximate shoreline and bank slope stationing; full variable site grades remain unresolved"
+  },
+  "float32_winding_repairs": 0,
+  "width": 8.0,
+  "track_width": 8.0,
+  "track_length_m": 2393.28,
+  "pit_position": [
+    -17.3698,
+    0.16,
+    383.964
+  ],
+  "pit_heading": [
+    1,
+    0,
+    0
+  ],
+  "pit_count": 12,
+  "relief_features": [
+    {
+      "name": "South canal approach",
+      "pixel": [
+        610,
+        980
+      ],
+      "height_m": 1.7,
+      "half_length_m": 78,
+      "distance_m": 194.184,
+      "source": "virtual removable race bridge profile; not measured campus elevation"
+    },
+    {
+      "name": "North-east water crossing",
+      "pixel": [
+        972,
+        475
+      ],
+      "height_m": 1.8,
+      "half_length_m": 83,
+      "distance_m": 1311.163,
+      "source": "virtual removable race bridge profile; not measured campus elevation"
+    },
+    {
+      "name": "South-east garden bridge",
+      "pixel": [
+        830,
+        990
+      ],
+      "height_m": 1.5,
+      "half_length_m": 72,
+      "distance_m": 2134.314,
+      "source": "virtual removable race bridge profile; not measured campus elevation"
+    }
+  ],
+  "race_relief_enabled": true,
+  "timing_distances_m": [
+    0,
+    960.3209470913919,
+    1715.0416409888908
+  ],
+  "clockwise": true,
+  "route_design": "campus_interior_v2",
+  "groundscape": {
+    "stone_slabs": 18588,
+    "seating_tiers": 14,
+    "walking_treads": 42,
+    "source": "references/v5/groundscape_trace.json",
+    "campus_before_event": true
+  },
+  "refinement": {
+    "ribbed_end_faces": 54,
+    "uhpc_ribs": 11110,
+    "horizontal_panel_joints": 190,
+    "physical_uv_materials": 9,
+    "spec": "references/v6/refinement_spec.json",
+    "microstructure": "Original procedural PBR; not on-site scans",
+    "tree_positions": "Unchanged; denser leaf sprays at original tree sites"
+  },
+  "campus_mesh_count": 1966,
+  "campus_triangles": 13100319,
+  "default_export": "authentic campus only; event overlay is a separate GLB"
+}

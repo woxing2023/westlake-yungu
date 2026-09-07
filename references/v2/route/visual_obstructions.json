@@ -1,0 +1,19 @@
+{
+  "scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "sample_spacing_m": 1.0,
+  "scope": "Opaque low visual surfaces only. A blocker may be a decorative step, deck, fence or branch; findings require geometry review. Alpha-cut foliage is excluded.",
+  "layouts": {
+    "freeroam": {
+      "samples": 7182,
+      "candidate_triangles": 295214,
+      "opaque_visual_obstructions": {},
+      "thin_rail_net_crossings": {}
+    },
+    "circuit": {
+      "samples": 7182,
+      "candidate_triangles": 407794,
+      "opaque_visual_obstructions": {},
+      "thin_rail_net_crossings": {}
+    }
+  }
+}

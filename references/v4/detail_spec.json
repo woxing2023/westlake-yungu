@@ -1,0 +1,153 @@
+{
+  "version": "0.4.0",
+  "target": "Current Yungu exteriors, with dimensions classified as documentary or photo-fitted; no surveyed 1:1 claim",
+  "references": [
+    {
+      "id": "YG_0038",
+      "path": "references/exterior_collection_2026-09-06/03_教学科研建筑与连廊/YG_0038_0185a84249.jpg",
+      "sha256": "0185a84249494515631f8ceba092bd32b8da26910177976f93af77d24dfb2d58",
+      "source_page": "https://www.archdaily.cn/cn/1035987/xi-hu-da-xue-yun-gu-xiao-qu-henn-hai-yin-jian-zhu",
+      "caption": "行政楼外部拱形门廊"
+    },
+    {
+      "id": "YG_0042",
+      "path": "references/exterior_collection_2026-09-06/03_教学科研建筑与连廊/YG_0042_b122d3d265.jpg",
+      "sha256": "b122d3d265b16828b6ece2ea034d7aa21d4c0075cb3fbb31f1d503bfbe285ad5",
+      "source_page": "https://www.archina.com/index.php?a=show&g=works&id=10504&m=index",
+      "caption": "行政办公楼外部拱廊与立柱"
+    },
+    {
+      "id": "YG_0044",
+      "path": "references/exterior_collection_2026-09-06/03_教学科研建筑与连廊/YG_0044_cc1b1b8178.jpg",
+      "sha256": "cc1b1b8178b96b0eee00d8f9fb0e580f92008912dbd9c21eba726124c0f862dc",
+      "source_page": "https://www.archina.com/index.php?a=show&g=works&id=10504&m=index",
+      "caption": "行政办公楼外部入口"
+    },
+    {
+      "id": "YG_0088",
+      "path": "references/exterior_collection_2026-09-06/07_宿舍食堂与生活区外观/YG_0088_2b5ddb7f52.jpg",
+      "sha256": "2b5ddb7f52473b5e2296678c8bfc32c036c9d95ef7dd52fd59e8cb48254c0141",
+      "source_page": "https://www.henn.com/en/project/westlake-university",
+      "caption": "学生食堂室外立面"
+    },
+    {
+      "id": "YG_0090",
+      "path": "references/exterior_collection_2026-09-06/07_宿舍食堂与生活区外观/YG_0090_344217f5f5.jpg",
+      "sha256": "344217f5f53eafa2ea0ef03a11a75670d600dab7b7d6b15eaa0e511eb041ef7e",
+      "source_page": "https://www.archina.com/index.php?a=show&g=works&id=11330&m=index",
+      "caption": "食堂室外平台望向行政楼"
+    },
+    {
+      "id": "YG_0092",
+      "path": "references/exterior_collection_2026-09-06/07_宿舍食堂与生活区外观/YG_0092_44693243d7.jpg",
+      "sha256": "44693243d739b0f7366069223384a4007a0720b2850ca3e06028f156e2e30bf8",
+      "source_page": "https://www.gooood.cn/westlake-university-yungu-campus-phase-i-by-uad.htm",
+      "caption": "食堂室外平台与水环两岸建筑"
+    },
+    {
+      "id": "YG_0093",
+      "path": "references/exterior_collection_2026-09-06/07_宿舍食堂与生活区外观/YG_0093_d826a176eb.jpg",
+      "sha256": "d826a176eb84a73e7660170cd5837a1fd9f7daa996877b3640d8d6fce324d45e",
+      "source_page": "https://www.gooood.cn/westlake-university-yungu-campus-phase-i-by-uad.htm",
+      "caption": "食堂与水环绿坡"
+    },
+    {
+      "id": "YG_0094",
+      "path": "references/exterior_collection_2026-09-06/07_宿舍食堂与生活区外观/YG_0094_29943fe9f3.png",
+      "sha256": "29943fe9f33f3f0193b37ca6f796342192ac0edcb1c615c7d0b79a9143abe514",
+      "source_page": "https://news.eol.cn/dongtai/202110/t20211012_2163203.shtml",
+      "caption": "师生服务中心与校前区"
+    },
+    {
+      "id": "YG_0095",
+      "path": "references/exterior_collection_2026-09-06/07_宿舍食堂与生活区外观/YG_0095_63b653f824.png",
+      "sha256": "63b653f8242aad7b89c53ff9c45cc633a3c46110ef18dfc58e93dc7ebdb27d43",
+      "source_page": "https://news.eol.cn/dongtai/202110/t20211012_2163203.shtml",
+      "caption": "行政办公楼外景"
+    },
+    {
+      "id": "YG_0097",
+      "path": "references/exterior_collection_2026-09-06/07_宿舍食堂与生活区外观/YG_0097_85610f4805.png",
+      "sha256": "85610f4805904ce6931f1ffd8c18c096cd6081d85741b3197bbeb1e7215c189a",
+      "source_page": "https://news.eol.cn/dongtai/202110/t20211012_2163203.shtml",
+      "caption": "学术交流中心塔楼"
+    }
+  ],
+  "new_photographer_source": "https://www.chenxistudio.com/architecture/west-lake-university",
+  "new_photo_manifest": "references/v4/research/detail_photos.json",
+  "public_pair": {
+    "plan_source": "references/henn_westlakeuniversity_plan_masterplan.jpg",
+    "plan_source_sha256": "1b5b894a4d17878a87862aedb1404511c62017d027b66410a984b40d71c96fd9",
+    "source_to_display_scale": 0.944,
+    "buildings": [
+      {
+        "id": "administration",
+        "label": "行政办公楼",
+        "source_rect_px": [
+          582,
+          1120,
+          636,
+          1184
+        ],
+        "entrance_side": "east",
+        "interior": "recessed_glass"
+      },
+      {
+        "id": "student_service",
+        "label": "师生服务中心",
+        "source_rect_px": [
+          810,
+          1120,
+          864,
+          1184
+        ],
+        "entrance_side": "west",
+        "interior": "orange_terraces"
+      }
+    ],
+    "platform_m": 1.6,
+    "facade_top_m": 19.0,
+    "arch_inner_peak_m": 13.2,
+    "arch_outer_peak_m": 15.3,
+    "side_trough_m": 3.2,
+    "cladding_depth_m": 1.25,
+    "glass_setback_m": 3.15,
+    "long_elevation_openings": 37,
+    "short_elevation_openings": 31,
+    "dome_radius_m": 17.4,
+    "dome_height_m": 5.0,
+    "dome_sunshade_rings": 9,
+    "documentary_height_m": 23.2,
+    "evidence": "CX09 front elevation has37 narrow orange-reveal slots; CX04/YG0094/YG0095 show alternating upward and downward outer arches, roof terrace and9 concentric roof shades. HENN plan bounding rectangles traced in original2000x1414 raster. Documentary23.2m is a building-height entry, not an explicit exterior wall datum.",
+    "confidence": "Counts visible in images. Exact arch curves, envelope-to-dome height split, short-face opening count, floor slabs and steps fitted to photos, approximately1-2m height uncertainty. Facade19m+dome5m is not a newly measured24m height."
+  },
+  "canteens": {
+    "builder_rects": [
+      [
+        440,
+        969,
+        42,
+        42
+      ],
+      [
+        501,
+        1010,
+        44,
+        40
+      ]
+    ],
+    "roof_m": 12.1,
+    "upper_floor_m": 5.4,
+    "roof_soffit_m": 11.35,
+    "column_radius_m": 0.2,
+    "outer_column_spacing_m": 7.2,
+    "glazing_setback_m": 3.2,
+    "evidence": "YG0088,YG0090,YG0092,YG0093 show two-storey glazed restaurants, orange timber vertical screens, gray round columns, glass balcony and deep orange-brown soffit. Contractor2019 c17/c18 table12.1m/2F.",
+    "confidence": "Building selection follows HENN two square footprints northwest of administrative building; assignment to c17 versusc18 and panel/grid dimensions remain photo fits. No new unreferenced cafe furniture."
+  },
+  "preserved": {
+    "garden_trace_sha256": "97abd1a14a20dd211ead34953ddef2d8d05ebe5d248d5a4e5f0f30ae9f28cb33",
+    "route_design": "Administration forecourt temporary drive controls shifted3 display pixels east to avoid newly reconstructed entrance steps; academic garden and other sectors unchanged.",
+    "water_datum_m": -3.2
+  }
+}

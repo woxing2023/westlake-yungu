@@ -1,0 +1,10 @@
+{
+  "freeroam": {
+    "select": "acmanager://race/quick?preset=%7B%22Mode%22%3A%22%2FPages%2FDrive%2FQuickDrive_Practice.xaml%22%2C%22ModeData%22%3A%22%7B%5C%22StartType%5C%22%3A+%5C%22PIT%5C%22%2C+%5C%22Penalties%5C%22%3A+false%7D%22%2C%22TrackId%22%3A%22westlake_yungu%2Ffreeroam%22%2C%22WeatherId%22%3A%223_clear%22%2C%22Time%22%3A43200%2C%22TimeMultipler%22%3A1%2C%22Temperature%22%3A24%2C%22RealConditions%22%3Afalse%2C%22WindSpeedMin%22%3A0%2C%22WindSpeedMax%22%3A0%7D&loadPreset=1",
+    "drive": "acmanager://race/quick?preset=%7B%22Mode%22%3A%22%2FPages%2FDrive%2FQuickDrive_Practice.xaml%22%2C%22ModeData%22%3A%22%7B%5C%22StartType%5C%22%3A+%5C%22PIT%5C%22%2C+%5C%22Penalties%5C%22%3A+false%7D%22%2C%22TrackId%22%3A%22westlake_yungu%2Ffreeroam%22%2C%22WeatherId%22%3A%223_clear%22%2C%22Time%22%3A43200%2C%22TimeMultipler%22%3A1%2C%22Temperature%22%3A24%2C%22RealConditions%22%3Afalse%2C%22WindSpeedMin%22%3A0%2C%22WindSpeedMax%22%3A0%7D"
+  },
+  "circuit": {
+    "select": "acmanager://race/quick?preset=%7B%22Mode%22%3A%22%2FPages%2FDrive%2FQuickDrive_Practice.xaml%22%2C%22ModeData%22%3A%22%7B%5C%22StartType%5C%22%3A+%5C%22PIT%5C%22%2C+%5C%22Penalties%5C%22%3A+false%7D%22%2C%22TrackId%22%3A%22westlake_yungu%2Fcircuit%22%2C%22WeatherId%22%3A%223_clear%22%2C%22Time%22%3A43200%2C%22TimeMultipler%22%3A1%2C%22Temperature%22%3A24%2C%22RealConditions%22%3Afalse%2C%22WindSpeedMin%22%3A0%2C%22WindSpeedMax%22%3A0%7D&loadPreset=1",
+    "drive": "acmanager://race/quick?preset=%7B%22Mode%22%3A%22%2FPages%2FDrive%2FQuickDrive_Practice.xaml%22%2C%22ModeData%22%3A%22%7B%5C%22StartType%5C%22%3A+%5C%22PIT%5C%22%2C+%5C%22Penalties%5C%22%3A+false%7D%22%2C%22TrackId%22%3A%22westlake_yungu%2Fcircuit%22%2C%22WeatherId%22%3A%223_clear%22%2C%22Time%22%3A43200%2C%22TimeMultipler%22%3A1%2C%22Temperature%22%3A24%2C%22RealConditions%22%3Afalse%2C%22WindSpeedMin%22%3A0%2C%22WindSpeedMax%22%3A0%7D"
+  }
+}

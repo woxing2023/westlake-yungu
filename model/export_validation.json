@@ -1,0 +1,35 @@
+{
+  "input_glb_sha256": "6e0874185ea92536178952fc681e3977765a53c3620998149b05bfa01ff0327b",
+  "input_scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "pass": true,
+  "scope": "Reopened actual BLEND and imported actual FBX; checked geometry counts, collection separation and packed images. Does not prove simulator behavior.",
+  "exports": [
+    {
+      "foliage_max_world_height_m": 34.03137969970703,
+      "file": "model/westlake_yungu.blend",
+      "bytes": 1656912715,
+      "sha256": "4b5e5239cfc2742f5c6d7d432ce21dc183ce368eb6d807e73277f7636483d6b8",
+      "meshes": 1981,
+      "triangles": 13145513,
+      "mesh_counts_match_source": true,
+      "balustrade_alpha": 0.2199999988079071,
+      "campus_collection": true,
+      "race_collection": true,
+      "drive_collection": true,
+      "lighting_preset": "daylight",
+      "packed_sky_width": 4096,
+      "packed_images": 34,
+      "race_switch_and_restoration_verified": true
+    },
+    {
+      "foliage_max_world_height_m": 34.031375885009766,
+      "file": "model/westlake_yungu.fbx",
+      "bytes": 675289260,
+      "sha256": "6317983ea28475b18acb1cec3d9234cbbc60fa14e929c64fec87e623eea880f3",
+      "meshes": 1966,
+      "triangles": 13100319,
+      "mesh_counts_match_source": true,
+      "balustrade_alpha": 0.2199999988079071
+    }
+  ]
+}

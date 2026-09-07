@@ -1,0 +1,145 @@
+{
+  "origin_wgs84": [
+    120.0323958,
+    30.33634135
+  ],
+  "image_file": "henn_westlakeuniversity_plan_masterplan.jpg",
+  "image_size": [
+    2000,
+    1414
+  ],
+  "landmarks": [
+    {
+      "osm_way": "1044735126",
+      "name": "Academic hall E0",
+      "image_pixel": [
+        790,
+        690
+      ],
+      "osm_bbox_center_wgs84": [
+        120.0323958,
+        30.336341349999998
+      ],
+      "residual_m": 2.94
+    },
+    {
+      "osm_way": "1084289997",
+      "name": "Service A2",
+      "image_pixel": [
+        837,
+        1152
+      ],
+      "osm_bbox_center_wgs84": [
+        120.032798,
+        30.332735800000002
+      ],
+      "residual_m": 2.14
+    },
+    {
+      "osm_way": "1084289998",
+      "name": "Admin A1",
+      "image_pixel": [
+        607,
+        1152
+      ],
+      "osm_bbox_center_wgs84": [
+        120.03073194999999,
+        30.33272685
+      ],
+      "residual_m": 0.44
+    },
+    {
+      "osm_way": "1084290001",
+      "name": "Sports hall J1",
+      "image_pixel": [
+        1228,
+        775
+      ],
+      "osm_bbox_center_wgs84": [
+        120.03625075,
+        30.33566535
+      ],
+      "residual_m": 1.77
+    },
+    {
+      "osm_way": "1044735118",
+      "name": "Science E5",
+      "image_pixel": [
+        680,
+        936
+      ],
+      "osm_bbox_center_wgs84": [
+        120.03138469999999,
+        30.3344169
+      ],
+      "residual_m": 0.37
+    },
+    {
+      "osm_way": "1044735119",
+      "name": "Science E4",
+      "image_pixel": [
+        766,
+        937
+      ],
+      "osm_bbox_center_wgs84": [
+        120.0321348,
+        30.334396599999998
+      ],
+      "residual_m": 1.71
+    },
+    {
+      "osm_way": "1084289989",
+      "name": "Animal house",
+      "image_pixel": [
+        493,
+        596
+      ],
+      "osm_bbox_center_wgs84": [
+        120.02971685,
+        30.337070150000002
+      ],
+      "residual_m": 0.4
+    },
+    {
+      "osm_way": "1084290027",
+      "name": "Canteen C17",
+      "image_pixel": [
+        530,
+        1070
+      ],
+      "osm_bbox_center_wgs84": [
+        120.03003519999999,
+        30.3333765
+      ],
+      "residual_m": 1.11
+    },
+    {
+      "osm_way": "1084290028",
+      "name": "Canteen C18",
+      "image_pixel": [
+        464,
+        1026
+      ],
+      "osm_bbox_center_wgs84": [
+        120.0294422,
+        30.33370275
+      ],
+      "residual_m": 1.69
+    }
+  ],
+  "affine_pixel_xy1_to_east_north_m": [
+    [
+      0.8562716543584133,
+      -0.0003986173700554415
+    ],
+    [
+      -0.0015575867065771298,
+      -0.8689556645408918
+    ],
+    [
+      -678.2112123143639,
+      599.1191109293298
+    ]
+  ],
+  "rmse_m": 1.6269124569302396
+}

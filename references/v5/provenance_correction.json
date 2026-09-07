@@ -1,0 +1,10 @@
+{
+  "field": "evidence[1].source",
+  "old": "https://www.gooood.cn/westlake-university-yungu-campus-phase-i-by-uad.htm",
+  "corrected": "https://www.chenxistudio.com/architecture/west-lake-university",
+  "verified_against": "references/v4/research/detail_photos.json",
+  "geometry_parameters_changed": false,
+  "old_spec_sha256": "941f2fd5553460f02e6f658aac88b0810cc4e6065ae9a90ead73b83b0fac403d",
+  "corrected_spec_sha256": "06d63f0fae1005f694fbbc24e17fd1eb74feef540a7ca248a4e8627d3841ea83",
+  "operation": "Corrected source attribution only; updated spec digest in scene/build metadata, no vertices or export assets changed."
+}

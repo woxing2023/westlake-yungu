@@ -1,0 +1,19 @@
+{
+  "uv_tangents": "passed",
+  "normal_and_alpha_kn5": "passed",
+  "explicit_pits": "passed",
+  "profile": {
+    "max_gradient_pct": 3.4223232107196457,
+    "height_range_m": 1.8,
+    "min_centerline_radius_m": 7.613454126048805,
+    "max_vertical_curvature_per_m": 0.0014269846323663486,
+    "max_segment_length_m": 2.8199221629475315,
+    "closed_seam_height_delta_m": 0.0,
+    "failures": []
+  },
+  "road_samples": {
+    "freeroam": 2884,
+    "circuit": 3210
+  },
+  "scope": "Isolated route geometry and material regression; full campus collision audit is separate."
+}

@@ -1,0 +1,15 @@
+{
+  "issue": "Original v4 step toes overlapped8m virtual corridor by36.047m2 in final plane audit; point samples did not detect low step toes.",
+  "fix": "Shift three southern forecourt route control points3 display pixels east; retain architecture profile.",
+  "delta_east_m": 2.7426,
+  "stair_to_centerline_distance_m": 5.934323326336183,
+  "stair_to_road_edge_clearance_m": 1.934323326336183,
+  "scope": "Analytic footprint preflight. Final serialized road and wall meshes must pass ac_route_plan_audit.py again.",
+  "final_mesh_validation": {
+    "scene_sha256": "f4b06fb58512c9f182dfc146fb9cd505e951461a5850757a257dffddf3a6ffc8",
+    "road_matches_design": true,
+    "building_footprint_overlaps": [],
+    "actual_road_lawn_overlaps": [],
+    "report": "references/v2/route/plan_route_audit.json"
+  }
+}

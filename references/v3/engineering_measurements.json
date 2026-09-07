@@ -1,0 +1,157 @@
+{
+  "source_url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1838/site/attach/0/fcb9608bd1e2425e8666287dfb0457da.pdf",
+  "source_date": "2021-05",
+  "pdf_pages": {
+    "bridge_table": 46,
+    "road_sections": [
+      44,
+      45
+    ],
+    "water": [
+      48,
+      49,
+      50
+    ]
+  },
+  "status": "Transcribed engineering design values; correspondence to current campus bridge IDs and exact placements pending. These are not automatically imposed on the existing approximate bridge meshes.",
+  "road_design": {
+    "phase1_main_ring_width_m": 8,
+    "phase1_main_ring_length_m": 2660,
+    "main_minimum_turn_radius_m": 13,
+    "fire_access_width_range_m": [
+      4,
+      7
+    ],
+    "fire_access_minimum_turn_radius_m": 9,
+    "crossfall_percent": 1.5
+  },
+  "bridge_designs": [
+    {
+      "phase1_number": 1,
+      "span_arrangement_m": [
+        30
+      ],
+      "overall_length_m": 33.86,
+      "deck_width_m": 11,
+      "bridge_river_skew_degrees": 90,
+      "use": "vehicle",
+      "model_correspondence": null
+    },
+    {
+      "phase1_number": 2,
+      "span_arrangement_m": [
+        23.5
+      ],
+      "overall_length_m": 28.794,
+      "deck_width_m": 11,
+      "bridge_river_skew_degrees": 122,
+      "use": "vehicle",
+      "model_correspondence": null
+    },
+    {
+      "phase1_number": 3,
+      "span_arrangement_m": [
+        15,
+        26,
+        15
+      ],
+      "overall_length_m": 59,
+      "deck_width_m": 12,
+      "bridge_river_skew_degrees": 90,
+      "use": "fire_access",
+      "model_correspondence": null
+    },
+    {
+      "phase1_number": 4,
+      "span_arrangement_m": [
+        13,
+        22,
+        13
+      ],
+      "overall_length_m": 51,
+      "deck_width_m": 12,
+      "bridge_river_skew_degrees": 90,
+      "use": "fire_access",
+      "model_correspondence": null
+    },
+    {
+      "phase1_number": 5,
+      "span_arrangement_m": [
+        31
+      ],
+      "overall_length_m": 33.04,
+      "deck_width_m": 11,
+      "bridge_river_skew_degrees": 90,
+      "use": "pedestrian",
+      "model_correspondence": null
+    },
+    {
+      "phase1_number": 6,
+      "span_arrangement_m": [
+        14,
+        28,
+        14
+      ],
+      "overall_length_m": 59,
+      "deck_width_m": 6,
+      "bridge_river_skew_degrees": 90,
+      "use": "pedestrian",
+      "model_correspondence": null
+    },
+    {
+      "phase1_number": 7,
+      "span_arrangement_m": [
+        18
+      ],
+      "overall_length_m": 21.86,
+      "deck_width_m": 4,
+      "bridge_river_skew_degrees": 90,
+      "use": "pedestrian",
+      "model_correspondence": null
+    },
+    {
+      "phase1_number": 8,
+      "span_arrangement_m": [
+        12
+      ],
+      "overall_length_m": 17.26,
+      "deck_width_m": 11,
+      "bridge_river_skew_degrees": 90,
+      "use": "vehicle",
+      "model_correspondence": null
+    },
+    {
+      "phase1_number": 9,
+      "span_arrangement_m": [
+        20
+      ],
+      "overall_length_m": 23.86,
+      "deck_width_m": 11,
+      "bridge_river_skew_degrees": 90,
+      "use": "vehicle",
+      "model_correspondence": null
+    },
+    {
+      "phase1_number": 10,
+      "span_arrangement_m": [
+        18
+      ],
+      "overall_length_m": 21.86,
+      "deck_width_m": 4,
+      "bridge_river_skew_degrees": 90,
+      "use": "pedestrian",
+      "model_correspondence": null
+    }
+  ],
+  "water_design": {
+    "campus_normal_level_m": 2.5,
+    "external_normal_level_m": 1.5,
+    "bed_elevation_m": 0,
+    "river_width_range_m": [
+      10,
+      35
+    ],
+    "fifty_year_flood_level_m": 3.91,
+    "elevation_datum": "Report datum; not a newly surveyed datum"
+  }
+}

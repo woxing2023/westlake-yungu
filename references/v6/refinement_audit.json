@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "checks": {
+    "ribbed_endwalls_are_exported": true,
+    "real_horizontal_panel_courses": true,
+    "physical_relief_has_distinct_shading_normals": true,
+    "tower_slots_run_from_base_to_gallery": true,
+    "tower_slots_have_glazing_material": true,
+    "separate_surface_families": true,
+    "surface_grain_uses_metre_uvs": true,
+    "portable_water_is_calm_nonmetallic": true,
+    "revision_fingerprints_present": true
+  },
+  "measurements": {
+    "ribbed_meshes": 27,
+    "ribbed_skin_triangles": 326424,
+    "tower_slot_height_m": [
+      0.0,
+      84.0
+    ],
+    "max_physical_uv_error_m": 1.524864683233318e-05
+  },
+  "scope": "Final geometry and portable PBR QA; photo-estimated relief does not establish surveyed dimensions or photographic similarity."
+}

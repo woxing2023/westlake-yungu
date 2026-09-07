@@ -1,0 +1,12 @@
+{
+  "archive": "dist/westlake_yungu_AC_0.6.0-dev.zip",
+  "bytes": 793625195,
+  "files": 35,
+  "checked_content_hashes": 20,
+  "crc_ok": true,
+  "manifest_ok": true,
+  "scene_qa_hashes_match": true,
+  "scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "game_tested": false,
+  "sha256": "4c0d9ba686454dc701ebe2fd48bb837938825897a78e2f1d7d26b01dc9f4340b"
+}

@@ -1,0 +1,81 @@
+{
+  "scene_sha256": "12ac14ffea923fbd0928dfebbdccc2b8939459f693564af22b127eb4e077b4fe",
+  "scene_route_matches_design": true,
+  "actual_road_mesh_lawn_overlaps": [],
+  "core_trace_sha256": "97abd1a14a20dd211ead34953ddef2d8d05ebe5d248d5a4e5f0f30ae9f28cb33",
+  "protected_tree_count": 60,
+  "core_lawn_overlaps": [],
+  "nearest_core_trees": [
+    {
+      "id": "T01",
+      "centerline_distance_m": 10.612,
+      "trunk_road_edge_clearance_m": 6.262
+    },
+    {
+      "id": "T06",
+      "centerline_distance_m": 16.767,
+      "trunk_road_edge_clearance_m": 12.417
+    },
+    {
+      "id": "T07",
+      "centerline_distance_m": 16.969,
+      "trunk_road_edge_clearance_m": 12.619
+    },
+    {
+      "id": "T02",
+      "centerline_distance_m": 17.622,
+      "trunk_road_edge_clearance_m": 13.272
+    },
+    {
+      "id": "T03",
+      "centerline_distance_m": 20.105,
+      "trunk_road_edge_clearance_m": 15.755
+    },
+    {
+      "id": "T04",
+      "centerline_distance_m": 22.694,
+      "trunk_road_edge_clearance_m": 18.344
+    },
+    {
+      "id": "T05",
+      "centerline_distance_m": 26.146,
+      "trunk_road_edge_clearance_m": 21.796
+    },
+    {
+      "id": "T08",
+      "centerline_distance_m": 27.52,
+      "trunk_road_edge_clearance_m": 23.17
+    }
+  ],
+  "mesh_audit_skipped": false,
+  "length_m": 2393.2785106197916,
+  "width_m": 8.0,
+  "min_radius_m": 7.613454126048805,
+  "max_gradient_pct": 3.4223596114800796,
+  "relief_range_m": 1.8,
+  "osm_footprint_overlaps": [
+    {
+      "name": "1087909093",
+      "distance_m": 0.0,
+      "overlap_m2": 182.017,
+      "bbox_pixels": [
+        537.6004764531207,
+        457.35582613413453,
+        654.3026816094698,
+        514.1696294747063
+      ],
+      "conflict_pixel": [
+        602.3252830644024,
+        511.43656704878555
+      ]
+    }
+  ],
+  "current_mesh_footprint_overlaps": [],
+  "reference_discrepancies": [
+    {
+      "osm_way": "1087909093",
+      "issue": "Registered OSM library south edge lies at display y514.17; HENN traced podium is y506 and stairs y505-507. Route follows the requested architectural drawing and reconstructed physical library; the OSM overlap is retained as an unresolved source-alignment difference."
+    }
+  ],
+  "scope": "Manual plan corridor review, not proof of surveyed road widths; OSM registration is approximate."
+}

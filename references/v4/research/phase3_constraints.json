@@ -1,0 +1,110 @@
+{
+  "source": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3249/site/attach/0/ae3edd885e7444d1a15141a2d407b88a.pdf",
+  "source_sha256": "547d0f117ce529c088a6d1c8a3007b769662f6cc8d4214122b3353bb40e28e45",
+  "table": "2-4",
+  "status": "documentary_design_constraints_pending_building_registration",
+  "applied_in_v4": false,
+  "notes": [
+    "Documentary design values, not as-built measurements.",
+    "e-9 storey count conflicts with the interpreted existing library stack; do not directly rescale.",
+    "f-9~11 table says15F but functional range says2F-16F; source inconsistency retained."
+  ],
+  "buildings": [
+    {
+      "id": "e-9",
+      "name": "图书中心",
+      "height_m": 39.3,
+      "floors": "8F/1D",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "e-9 tower",
+      "name": "校园标志构筑物",
+      "height_m": 108,
+      "floors": "1-5F functional levels",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "e-5",
+      "name": "教学中心",
+      "height_m": 23.4,
+      "floors": "5F/1D",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "e-11",
+      "name": "科研中心",
+      "height_m": 22.8,
+      "floors": "5F/1D",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "f-1",
+      "name": "教师周转公寓",
+      "height_m": 38.7,
+      "floors": "11F/1D",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "f-2",
+      "name": "教师周转公寓",
+      "height_m": 38,
+      "floors": "11F/1D",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "f-3~5",
+      "name": "教师周转公寓",
+      "height_m": 40.8,
+      "floors": "13F/1D",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "f-6~8",
+      "name": "教师周转公寓",
+      "height_m": 39.4,
+      "floors": "11F/1D",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "f-9~11",
+      "name": "博士后公寓",
+      "height_m": 48.85,
+      "floors": "15F/1D",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "f-12~15",
+      "name": "研究生公寓",
+      "height_m": 53.55,
+      "floors": "16F/1D",
+      "pdf_page_one_based": 15,
+      "registered_model_object": null
+    },
+    {
+      "id": "f-16",
+      "name": "教工之家",
+      "height_m": 9.503,
+      "floors": "1F/1D",
+      "pdf_page_one_based": 16,
+      "registered_model_object": null
+    },
+    {
+      "id": "f-17",
+      "name": "师生食堂",
+      "height_m": 15.8,
+      "floors": "3F/1D",
+      "pdf_page_one_based": 16,
+      "registered_model_object": null
+    }
+  ]
+}

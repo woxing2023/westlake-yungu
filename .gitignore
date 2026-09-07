@@ -1,0 +1,15 @@
+# 大模型文件（Release 附件提供，仓库不含）
+model/*.blend
+model/*.blend1
+model/*.fbx
+model/westlake_yungu.glb
+model/westlake_yungu_scene.glb
+dist/
+
+# 工作目录
+.venv/
+.blender-deps/
+.blender-export-textures/
+.blender-export-text/
+__pycache__/
+*.pyc

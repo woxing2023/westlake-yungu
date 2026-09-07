@@ -1,0 +1,3481 @@
+{
+  "schema_version": 2,
+  "title": "Westlake Yungu academic-core landscape, explicit reviewed drawing trace",
+  "version": "0.2.0",
+  "created_date": "2026-09-06",
+  "status": "Drawing reconstruction with photo cross-checks; NOT a surveyed tree inventory, measured terrain, or verified 1:1 as-built model",
+  "coordinate_system": {
+    "source_image_size": [
+      2000,
+      1414
+    ],
+    "source_pixel_to_builder_pixel_factor": 0.944,
+    "builder_xy": "((px-700)*0.9142, (py-670)*0.9142)",
+    "image_pixel_to_m": 0.8630048,
+    "scale_basis": "Inherited OSM-calibrated masterplan scale; does not assert cadastral/survey accuracy",
+    "z_heights": "Flat lawn .076 m and paving .052 m are rendering assumptions, not measured terrain"
+  },
+  "sources": [
+    {
+      "id": "henn_masterplan_2000",
+      "local_file": "references/henn_westlakeuniversity_plan_masterplan.jpg",
+      "url": "https://www.henn.com/en/project/westlake-university",
+      "role": "Primary geometry reference; original published masterplan; all committed XY values are in this image",
+      "image_size": [
+        2000,
+        1414
+      ],
+      "sha256": "1b5b894a4d17878a87862aedb1404511c62017d027b66410a984b40d71c96fd9"
+    },
+    {
+      "id": "henn_groundfloor",
+      "local_file": "references/henn_westlakeuniversity_plan_ground_floor.jpg",
+      "url": "https://www.henn.com/en/project/westlake-university",
+      "role": "Cross-check leaf-shaped lawn topology; not mixed into the coordinate transform"
+    },
+    {
+      "id": "henn_core04",
+      "local_file": "references/henn_westlakeuniversity_04_core.jpg",
+      "url": "https://www.henn.com/en/project/westlake-university",
+      "role": "Built photograph: grey stone paving, flush lawn edge, open tree crowns, tree supports"
+    },
+    {
+      "id": "henn_core05",
+      "local_file": "references/henn_westlakeuniversity_05_core.jpg",
+      "url": "https://www.henn.com/en/project/westlake-university",
+      "role": "Built oblique photograph: asymmetric lawn islands and branched paths are corroborated"
+    },
+    {
+      "id": "wes_landscape",
+      "local_file": "references/v2/core/2230_25108-1-ger-DE-wes-west-lake-university-campus-10-lageplan-wes-neu.webp",
+      "url": "https://www.wes-la.de/de/?we_objectID=3156",
+      "role": "Landscape designer published plan, alternate design-stage planting; reviewed but NOT used to override HENN positions"
+    }
+  ],
+  "paved_domain": {
+    "source_id": "henn_masterplan_2000",
+    "source_pixels": [
+      [
+        648,
+        546
+      ],
+      [
+        704,
+        546
+      ],
+      [
+        704,
+        536
+      ],
+      [
+        748,
+        536
+      ],
+      [
+        748,
+        531
+      ],
+      [
+        795,
+        533
+      ],
+      [
+        795,
+        548
+      ],
+      [
+        809,
+        548
+      ],
+      [
+        810,
+        565
+      ],
+      [
+        850,
+        591
+      ],
+      [
+        878,
+        625
+      ],
+      [
+        898,
+        686
+      ],
+      [
+        899,
+        713
+      ],
+      [
+        865.1,
+        717.0
+      ],
+      [
+        865.017,
+        721.75
+      ],
+      [
+        864.768,
+        726.494
+      ],
+      [
+        864.354,
+        731.226
+      ],
+      [
+        863.775,
+        735.941
+      ],
+      [
+        863.032,
+        740.634
+      ],
+      [
+        862.126,
+        745.297
+      ],
+      [
+        861.057,
+        749.926
+      ],
+      [
+        859.828,
+        754.514
+      ],
+      [
+        858.439,
+        759.057
+      ],
+      [
+        856.892,
+        763.549
+      ],
+      [
+        855.19,
+        767.984
+      ],
+      [
+        853.334,
+        772.357
+      ],
+      [
+        851.326,
+        776.662
+      ],
+      [
+        849.169,
+        780.895
+      ],
+      [
+        846.866,
+        785.05
+      ],
+      [
+        844.419,
+        789.122
+      ],
+      [
+        841.832,
+        793.106
+      ],
+      [
+        839.107,
+        796.998
+      ],
+      [
+        836.248,
+        800.792
+      ],
+      [
+        833.259,
+        804.483
+      ],
+      [
+        830.142,
+        808.069
+      ],
+      [
+        826.902,
+        811.543
+      ],
+      [
+        823.543,
+        814.902
+      ],
+      [
+        820.069,
+        818.142
+      ],
+      [
+        816.483,
+        821.259
+      ],
+      [
+        812.792,
+        824.248
+      ],
+      [
+        808.998,
+        827.107
+      ],
+      [
+        805.106,
+        829.832
+      ],
+      [
+        801.122,
+        832.419
+      ],
+      [
+        797.05,
+        834.866
+      ],
+      [
+        792.895,
+        837.169
+      ],
+      [
+        788.662,
+        839.326
+      ],
+      [
+        784.357,
+        841.334
+      ],
+      [
+        779.984,
+        843.19
+      ],
+      [
+        775.549,
+        844.892
+      ],
+      [
+        771.057,
+        846.439
+      ],
+      [
+        766.514,
+        847.828
+      ],
+      [
+        761.926,
+        849.057
+      ],
+      [
+        757.297,
+        850.126
+      ],
+      [
+        752.634,
+        851.032
+      ],
+      [
+        747.941,
+        851.775
+      ],
+      [
+        743.226,
+        852.354
+      ],
+      [
+        738.494,
+        852.768
+      ],
+      [
+        733.75,
+        853.017
+      ],
+      [
+        729.0,
+        853.1
+      ],
+      [
+        724.25,
+        853.017
+      ],
+      [
+        719.506,
+        852.768
+      ],
+      [
+        714.774,
+        852.354
+      ],
+      [
+        710.059,
+        851.775
+      ],
+      [
+        705.366,
+        851.032
+      ],
+      [
+        700.703,
+        850.126
+      ],
+      [
+        696.074,
+        849.057
+      ],
+      [
+        691.486,
+        847.828
+      ],
+      [
+        686.943,
+        846.439
+      ],
+      [
+        682.451,
+        844.892
+      ],
+      [
+        678.016,
+        843.19
+      ],
+      [
+        673.643,
+        841.334
+      ],
+      [
+        669.338,
+        839.326
+      ],
+      [
+        665.105,
+        837.169
+      ],
+      [
+        660.95,
+        834.866
+      ],
+      [
+        656.878,
+        832.419
+      ],
+      [
+        652.894,
+        829.832
+      ],
+      [
+        649.002,
+        827.107
+      ],
+      [
+        645.208,
+        824.248
+      ],
+      [
+        641.517,
+        821.259
+      ],
+      [
+        637.931,
+        818.142
+      ],
+      [
+        634.457,
+        814.902
+      ],
+      [
+        631.098,
+        811.543
+      ],
+      [
+        627.858,
+        808.069
+      ],
+      [
+        624.741,
+        804.483
+      ],
+      [
+        621.752,
+        800.792
+      ],
+      [
+        618.893,
+        796.998
+      ],
+      [
+        616.168,
+        793.106
+      ],
+      [
+        613.581,
+        789.122
+      ],
+      [
+        611.134,
+        785.05
+      ],
+      [
+        608.831,
+        780.895
+      ],
+      [
+        606.674,
+        776.662
+      ],
+      [
+        604.666,
+        772.357
+      ],
+      [
+        602.81,
+        767.984
+      ],
+      [
+        601.108,
+        763.549
+      ],
+      [
+        599.561,
+        759.057
+      ],
+      [
+        598.172,
+        754.514
+      ],
+      [
+        596.943,
+        749.926
+      ],
+      [
+        595.874,
+        745.297
+      ],
+      [
+        594.968,
+        740.634
+      ],
+      [
+        594.225,
+        735.941
+      ],
+      [
+        593.646,
+        731.226
+      ],
+      [
+        593.232,
+        726.494
+      ],
+      [
+        592.983,
+        721.75
+      ],
+      [
+        592.9,
+        717.0
+      ],
+      [
+        592.983,
+        712.25
+      ],
+      [
+        593.232,
+        707.506
+      ],
+      [
+        593.646,
+        702.774
+      ],
+      [
+        594.225,
+        698.059
+      ],
+      [
+        594.968,
+        693.366
+      ],
+      [
+        595.874,
+        688.703
+      ],
+      [
+        596.943,
+        684.074
+      ],
+      [
+        598.172,
+        679.486
+      ],
+      [
+        599.561,
+        674.943
+      ],
+      [
+        601.108,
+        670.451
+      ],
+      [
+        602.81,
+        666.016
+      ],
+      [
+        604.666,
+        661.643
+      ],
+      [
+        606.674,
+        657.338
+      ],
+      [
+        608.831,
+        653.105
+      ],
+      [
+        611.134,
+        648.95
+      ],
+      [
+        613.581,
+        644.878
+      ],
+      [
+        616.168,
+        640.894
+      ],
+      [
+        618.893,
+        637.002
+      ],
+      [
+        621.752,
+        633.208
+      ],
+      [
+        624.741,
+        629.517
+      ],
+      [
+        611,
+        597
+      ],
+      [
+        595,
+        585
+      ]
+    ],
+    "explanation": "Connected grey paving inside the traced courtyard. All walk widths and fork shapes are obtained as the space between the 26 lawn boundaries; there are no generated radial paths."
+  },
+  "lawns": [
+    {
+      "id": "L01",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          608,
+          585
+        ],
+        [
+          633,
+          568
+        ],
+        [
+          653,
+          551
+        ],
+        [
+          672,
+          550
+        ],
+        [
+          674,
+          570
+        ],
+        [
+          672,
+          592
+        ],
+        [
+          665,
+          604
+        ],
+        [
+          645,
+          612
+        ],
+        [
+          628,
+          601
+        ],
+        [
+          617,
+          592
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L02",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Visually reviewed source colour boundary; no tree symbols cross this island outline; minor 1px edge cleanup",
+      "source_pixels": [
+        [
+          676.0,
+          560.0
+        ],
+        [
+          676.0,
+          573.0
+        ],
+        [
+          678.0,
+          578.0
+        ],
+        [
+          680.0,
+          580.0
+        ],
+        [
+          680.0,
+          585.0
+        ],
+        [
+          682.0,
+          589.0
+        ],
+        [
+          686.0,
+          589.0
+        ],
+        [
+          688.0,
+          587.0
+        ],
+        [
+          693.0,
+          587.0
+        ],
+        [
+          696.0,
+          585.0
+        ],
+        [
+          701.0,
+          585.0
+        ],
+        [
+          704.0,
+          583.0
+        ],
+        [
+          714.0,
+          583.0
+        ],
+        [
+          715.0,
+          582.0
+        ],
+        [
+          711.0,
+          577.0
+        ],
+        [
+          711.0,
+          574.0
+        ],
+        [
+          707.0,
+          570.0
+        ],
+        [
+          706.0,
+          567.0
+        ],
+        [
+          705.0,
+          568.0
+        ],
+        [
+          703.0,
+          566.0
+        ],
+        [
+          703.0,
+          564.0
+        ],
+        [
+          699.0,
+          560.0
+        ],
+        [
+          697.0,
+          560.0
+        ],
+        [
+          695.0,
+          558.0
+        ],
+        [
+          695.0,
+          556.0
+        ],
+        [
+          683.0,
+          557.0
+        ],
+        [
+          682.0,
+          558.0
+        ],
+        [
+          680.0,
+          558.0
+        ],
+        [
+          678.0,
+          560.0
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L03",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Visually reviewed source colour boundary; no tree symbols cross this island outline; minor 1px edge cleanup",
+      "source_pixels": [
+        [
+          705.0,
+          556.0
+        ],
+        [
+          706.0,
+          563.0
+        ],
+        [
+          709.0,
+          567.0
+        ],
+        [
+          712.0,
+          569.0
+        ],
+        [
+          712.0,
+          572.0
+        ],
+        [
+          714.0,
+          574.0
+        ],
+        [
+          717.0,
+          581.0
+        ],
+        [
+          718.0,
+          580.0
+        ],
+        [
+          720.0,
+          582.0
+        ],
+        [
+          739.0,
+          582.0
+        ],
+        [
+          743.0,
+          575.0
+        ],
+        [
+          743.0,
+          569.0
+        ],
+        [
+          745.0,
+          567.0
+        ],
+        [
+          746.0,
+          562.0
+        ],
+        [
+          747.0,
+          561.0
+        ],
+        [
+          746.0,
+          559.0
+        ],
+        [
+          746.0,
+          554.0
+        ],
+        [
+          744.0,
+          552.0
+        ],
+        [
+          709.0,
+          552.0
+        ],
+        [
+          708.0,
+          554.0
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L04",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Visually reviewed source colour boundary; no tree symbols cross this island outline; minor 1px edge cleanup",
+      "source_pixels": [
+        [
+          757.0,
+          554.0
+        ],
+        [
+          753.0,
+          558.0
+        ],
+        [
+          752.0,
+          558.0
+        ],
+        [
+          752.0,
+          566.0
+        ],
+        [
+          750.0,
+          568.0
+        ],
+        [
+          749.0,
+          573.0
+        ],
+        [
+          747.0,
+          576.0
+        ],
+        [
+          746.0,
+          583.0
+        ],
+        [
+          758.0,
+          583.0
+        ],
+        [
+          760.0,
+          585.0
+        ],
+        [
+          766.0,
+          585.0
+        ],
+        [
+          768.0,
+          588.0
+        ],
+        [
+          775.0,
+          589.0
+        ],
+        [
+          778.0,
+          585.0
+        ],
+        [
+          779.0,
+          581.0
+        ],
+        [
+          782.0,
+          579.0
+        ],
+        [
+          783.0,
+          576.0
+        ],
+        [
+          786.0,
+          573.0
+        ],
+        [
+          786.0,
+          568.0
+        ],
+        [
+          787.0,
+          567.0
+        ],
+        [
+          786.0,
+          562.0
+        ],
+        [
+          784.0,
+          560.0
+        ],
+        [
+          777.0,
+          560.0
+        ],
+        [
+          775.0,
+          557.0
+        ],
+        [
+          772.0,
+          557.0
+        ],
+        [
+          771.0,
+          556.0
+        ],
+        [
+          768.0,
+          556.0
+        ],
+        [
+          763.0,
+          554.0
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L05",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Visually reviewed source colour boundary; no tree symbols cross this island outline; minor 1px edge cleanup",
+      "source_pixels": [
+        [
+          720.0,
+          586.0
+        ],
+        [
+          720.0,
+          589.0
+        ],
+        [
+          722.0,
+          592.0
+        ],
+        [
+          722.0,
+          597.0
+        ],
+        [
+          723.0,
+          598.0
+        ],
+        [
+          724.0,
+          604.0
+        ],
+        [
+          729.0,
+          605.0
+        ],
+        [
+          731.0,
+          602.0
+        ],
+        [
+          732.0,
+          598.0
+        ],
+        [
+          735.0,
+          594.0
+        ],
+        [
+          735.0,
+          586.0
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L06",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Visually reviewed source colour boundary; no tree symbols cross this island outline; minor 1px edge cleanup",
+      "source_pixels": [
+        [
+          686.0,
+          592.0
+        ],
+        [
+          685.0,
+          593.0
+        ],
+        [
+          685.0,
+          595.0
+        ],
+        [
+          689.0,
+          603.0
+        ],
+        [
+          692.0,
+          605.0
+        ],
+        [
+          693.0,
+          607.0
+        ],
+        [
+          692.0,
+          608.0
+        ],
+        [
+          696.0,
+          613.0
+        ],
+        [
+          696.0,
+          615.0
+        ],
+        [
+          698.0,
+          617.0
+        ],
+        [
+          698.0,
+          619.0
+        ],
+        [
+          701.0,
+          625.0
+        ],
+        [
+          702.0,
+          624.0
+        ],
+        [
+          704.0,
+          626.0
+        ],
+        [
+          704.0,
+          631.0
+        ],
+        [
+          706.0,
+          633.0
+        ],
+        [
+          708.0,
+          640.0
+        ],
+        [
+          712.0,
+          643.0
+        ],
+        [
+          719.0,
+          643.0
+        ],
+        [
+          719.0,
+          641.0
+        ],
+        [
+          721.0,
+          639.0
+        ],
+        [
+          721.0,
+          636.0
+        ],
+        [
+          722.0,
+          635.0
+        ],
+        [
+          722.0,
+          628.0
+        ],
+        [
+          723.0,
+          627.0
+        ],
+        [
+          723.0,
+          614.0
+        ],
+        [
+          722.0,
+          613.0
+        ],
+        [
+          721.0,
+          600.0
+        ],
+        [
+          719.0,
+          598.0
+        ],
+        [
+          719.0,
+          592.0
+        ],
+        [
+          718.0,
+          590.0
+        ],
+        [
+          714.0,
+          586.0
+        ],
+        [
+          712.0,
+          586.0
+        ],
+        [
+          711.0,
+          587.0
+        ],
+        [
+          706.0,
+          587.0
+        ],
+        [
+          702.0,
+          590.0
+        ],
+        [
+          696.0,
+          590.0
+        ],
+        [
+          694.0,
+          592.0
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L07",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Visually reviewed source colour boundary; no tree symbols cross this island outline; minor 1px edge cleanup",
+      "source_pixels": [
+        [
+          771.0,
+          592.0
+        ],
+        [
+          768.0,
+          592.0
+        ],
+        [
+          765.0,
+          590.0
+        ],
+        [
+          760.0,
+          590.0
+        ],
+        [
+          757.0,
+          588.0
+        ],
+        [
+          744.0,
+          587.0
+        ],
+        [
+          744.0,
+          590.0
+        ],
+        [
+          740.0,
+          593.0
+        ],
+        [
+          737.0,
+          599.0
+        ],
+        [
+          736.0,
+          604.0
+        ],
+        [
+          733.0,
+          608.0
+        ],
+        [
+          732.0,
+          614.0
+        ],
+        [
+          730.0,
+          616.0
+        ],
+        [
+          729.0,
+          623.0
+        ],
+        [
+          728.0,
+          624.0
+        ],
+        [
+          728.0,
+          661.0
+        ],
+        [
+          735.0,
+          661.0
+        ],
+        [
+          741.0,
+          658.0
+        ],
+        [
+          750.0,
+          650.0
+        ],
+        [
+          751.0,
+          648.0
+        ],
+        [
+          751.0,
+          633.0
+        ],
+        [
+          754.0,
+          631.0
+        ],
+        [
+          755.0,
+          624.0
+        ],
+        [
+          757.0,
+          622.0
+        ],
+        [
+          757.0,
+          620.0
+        ],
+        [
+          759.0,
+          617.0
+        ],
+        [
+          759.0,
+          614.0
+        ],
+        [
+          763.0,
+          610.0
+        ],
+        [
+          764.0,
+          607.0
+        ],
+        [
+          767.0,
+          603.0
+        ],
+        [
+          767.0,
+          601.0
+        ],
+        [
+          771.0,
+          596.0
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L08",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          771,
+          602
+        ],
+        [
+          777,
+          596
+        ],
+        [
+          791,
+          604
+        ],
+        [
+          808,
+          618
+        ],
+        [
+          812,
+          624
+        ],
+        [
+          805,
+          631
+        ],
+        [
+          790,
+          633
+        ],
+        [
+          775,
+          636
+        ],
+        [
+          762,
+          640
+        ],
+        [
+          760,
+          637
+        ],
+        [
+          763,
+          622
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L09",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          798,
+          568
+        ],
+        [
+          810,
+          574
+        ],
+        [
+          825,
+          584
+        ],
+        [
+          837,
+          594
+        ],
+        [
+          848,
+          600
+        ],
+        [
+          840,
+          605
+        ],
+        [
+          827,
+          615
+        ],
+        [
+          815,
+          606
+        ],
+        [
+          802,
+          597
+        ],
+        [
+          785,
+          589
+        ],
+        [
+          786,
+          584
+        ],
+        [
+          791,
+          574
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L10",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          821,
+          621
+        ],
+        [
+          825,
+          617
+        ],
+        [
+          834,
+          625
+        ],
+        [
+          845,
+          639
+        ],
+        [
+          851,
+          651
+        ],
+        [
+          858,
+          672
+        ],
+        [
+          861,
+          684
+        ],
+        [
+          853,
+          685
+        ],
+        [
+          839,
+          677
+        ],
+        [
+          833,
+          670
+        ],
+        [
+          829,
+          657
+        ],
+        [
+          822,
+          645
+        ],
+        [
+          815,
+          634
+        ],
+        [
+          816,
+          629
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L11",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          656,
+          610
+        ],
+        [
+          673,
+          604
+        ],
+        [
+          679,
+          608
+        ],
+        [
+          688,
+          625
+        ],
+        [
+          699,
+          646
+        ],
+        [
+          708,
+          657
+        ],
+        [
+          712,
+          667
+        ],
+        [
+          711,
+          676
+        ],
+        [
+          706,
+          678
+        ],
+        [
+          695,
+          672
+        ],
+        [
+          684,
+          660
+        ],
+        [
+          674,
+          646
+        ],
+        [
+          663,
+          636
+        ],
+        [
+          653,
+          622
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L12",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          632,
+          630
+        ],
+        [
+          638,
+          629
+        ],
+        [
+          650,
+          637
+        ],
+        [
+          669,
+          655
+        ],
+        [
+          686,
+          674
+        ],
+        [
+          701,
+          683
+        ],
+        [
+          703,
+          686
+        ],
+        [
+          699,
+          688
+        ],
+        [
+          673,
+          688
+        ],
+        [
+          648,
+          682
+        ],
+        [
+          635,
+          675
+        ],
+        [
+          628,
+          669
+        ],
+        [
+          626,
+          660
+        ],
+        [
+          626,
+          646
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L13",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          617,
+          671
+        ],
+        [
+          622,
+          670
+        ],
+        [
+          628,
+          673
+        ],
+        [
+          633,
+          681
+        ],
+        [
+          645,
+          684
+        ],
+        [
+          655,
+          690
+        ],
+        [
+          656,
+          694
+        ],
+        [
+          651,
+          696
+        ],
+        [
+          615,
+          703
+        ],
+        [
+          609,
+          700
+        ],
+        [
+          608,
+          696
+        ],
+        [
+          611,
+          683
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L14",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          612,
+          711
+        ],
+        [
+          634,
+          702
+        ],
+        [
+          660,
+          696
+        ],
+        [
+          699,
+          690
+        ],
+        [
+          704,
+          691
+        ],
+        [
+          704,
+          696
+        ],
+        [
+          690,
+          710
+        ],
+        [
+          670,
+          728
+        ],
+        [
+          648,
+          745
+        ],
+        [
+          627,
+          755
+        ],
+        [
+          617,
+          759
+        ],
+        [
+          612,
+          755
+        ],
+        [
+          608,
+          742
+        ],
+        [
+          606,
+          724
+        ],
+        [
+          607,
+          716
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L15",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          711,
+          704
+        ],
+        [
+          706,
+          701
+        ],
+        [
+          690,
+          720
+        ],
+        [
+          673,
+          732
+        ],
+        [
+          664,
+          739
+        ],
+        [
+          655,
+          748
+        ],
+        [
+          634,
+          756
+        ],
+        [
+          622,
+          761
+        ],
+        [
+          618,
+          765
+        ],
+        [
+          620,
+          775
+        ],
+        [
+          625,
+          779
+        ],
+        [
+          639,
+          779
+        ],
+        [
+          663,
+          772
+        ],
+        [
+          679,
+          766
+        ],
+        [
+          692,
+          759
+        ],
+        [
+          702,
+          744
+        ],
+        [
+          703,
+          736
+        ],
+        [
+          708,
+          727
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L16",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Visually reviewed source colour boundary; no tree symbols cross this island outline; minor 1px edge cleanup",
+      "source_pixels": [
+        [
+          731.0,
+          688.0
+        ],
+        [
+          722.0,
+          688.0
+        ],
+        [
+          717.0,
+          694.0
+        ],
+        [
+          717.0,
+          697.0
+        ],
+        [
+          716.0,
+          698.0
+        ],
+        [
+          716.0,
+          711.0
+        ],
+        [
+          715.0,
+          712.0
+        ],
+        [
+          715.0,
+          719.0
+        ],
+        [
+          714.0,
+          720.0
+        ],
+        [
+          714.0,
+          723.0
+        ],
+        [
+          712.0,
+          728.0
+        ],
+        [
+          712.0,
+          734.0
+        ],
+        [
+          709.0,
+          736.0
+        ],
+        [
+          709.0,
+          741.0
+        ],
+        [
+          711.0,
+          743.0
+        ],
+        [
+          713.0,
+          743.0
+        ],
+        [
+          717.0,
+          739.0
+        ],
+        [
+          720.0,
+          738.0
+        ],
+        [
+          723.0,
+          735.0
+        ],
+        [
+          725.0,
+          735.0
+        ],
+        [
+          729.0,
+          731.0
+        ],
+        [
+          736.0,
+          727.0
+        ],
+        [
+          738.0,
+          724.0
+        ],
+        [
+          738.0,
+          718.0
+        ],
+        [
+          735.0,
+          712.0
+        ],
+        [
+          733.0,
+          710.0
+        ],
+        [
+          733.0,
+          704.0
+        ],
+        [
+          731.0,
+          702.0
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L17",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Visually reviewed source colour boundary; no tree symbols cross this island outline; minor 1px edge cleanup",
+      "source_pixels": [
+        [
+          758.0,
+          740.0
+        ],
+        [
+          757.0,
+          740.0
+        ],
+        [
+          746.0,
+          730.0
+        ],
+        [
+          744.0,
+          729.0
+        ],
+        [
+          743.0,
+          730.0
+        ],
+        [
+          739.0,
+          730.0
+        ],
+        [
+          732.0,
+          736.0
+        ],
+        [
+          729.0,
+          737.0
+        ],
+        [
+          726.0,
+          740.0
+        ],
+        [
+          712.0,
+          749.0
+        ],
+        [
+          710.0,
+          752.0
+        ],
+        [
+          708.0,
+          752.0
+        ],
+        [
+          699.0,
+          760.0
+        ],
+        [
+          698.0,
+          760.0
+        ],
+        [
+          691.0,
+          768.0
+        ],
+        [
+          690.0,
+          770.0
+        ],
+        [
+          690.0,
+          774.0
+        ],
+        [
+          687.0,
+          776.0
+        ],
+        [
+          686.0,
+          781.0
+        ],
+        [
+          683.0,
+          786.0
+        ],
+        [
+          682.0,
+          791.0
+        ],
+        [
+          677.0,
+          802.0
+        ],
+        [
+          677.0,
+          807.0
+        ],
+        [
+          679.0,
+          807.0
+        ],
+        [
+          680.0,
+          808.0
+        ],
+        [
+          681.0,
+          807.0
+        ],
+        [
+          683.0,
+          807.0
+        ],
+        [
+          687.0,
+          803.0
+        ],
+        [
+          687.0,
+          801.0
+        ],
+        [
+          689.0,
+          799.0
+        ],
+        [
+          691.0,
+          799.0
+        ],
+        [
+          699.0,
+          791.0
+        ],
+        [
+          700.0,
+          791.0
+        ],
+        [
+          709.0,
+          783.0
+        ],
+        [
+          711.0,
+          783.0
+        ],
+        [
+          721.0,
+          775.0
+        ],
+        [
+          724.0,
+          775.0
+        ],
+        [
+          729.0,
+          771.0
+        ],
+        [
+          732.0,
+          771.0
+        ],
+        [
+          737.0,
+          767.0
+        ],
+        [
+          739.0,
+          767.0
+        ],
+        [
+          742.0,
+          764.0
+        ],
+        [
+          745.0,
+          763.0
+        ],
+        [
+          754.0,
+          753.0
+        ],
+        [
+          755.0,
+          749.0
+        ],
+        [
+          758.0,
+          747.0
+        ],
+        [
+          759.0,
+          745.0
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L18",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          636,
+          786
+        ],
+        [
+          646,
+          784
+        ],
+        [
+          655,
+          784
+        ],
+        [
+          659,
+          788
+        ],
+        [
+          655,
+          793
+        ],
+        [
+          642,
+          803
+        ],
+        [
+          636,
+          802
+        ],
+        [
+          632,
+          795
+        ],
+        [
+          632,
+          790
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L19",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          673,
+          785
+        ],
+        [
+          678,
+          785
+        ],
+        [
+          677,
+          793
+        ],
+        [
+          672,
+          808
+        ],
+        [
+          668,
+          813
+        ],
+        [
+          662,
+          812
+        ],
+        [
+          655,
+          808
+        ],
+        [
+          654,
+          803
+        ],
+        [
+          658,
+          796
+        ],
+        [
+          667,
+          788
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L20",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          733,
+          777
+        ],
+        [
+          737,
+          776
+        ],
+        [
+          739,
+          780
+        ],
+        [
+          735,
+          792
+        ],
+        [
+          731,
+          808
+        ],
+        [
+          727,
+          826
+        ],
+        [
+          722,
+          836
+        ],
+        [
+          716,
+          839
+        ],
+        [
+          705,
+          837
+        ],
+        [
+          688,
+          831
+        ],
+        [
+          679,
+          826
+        ],
+        [
+          676,
+          821
+        ],
+        [
+          678,
+          815
+        ],
+        [
+          690,
+          804
+        ],
+        [
+          713,
+          788
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L21",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          758,
+          749
+        ],
+        [
+          764,
+          746
+        ],
+        [
+          782,
+          749
+        ],
+        [
+          799,
+          750
+        ],
+        [
+          796,
+          765
+        ],
+        [
+          791,
+          785
+        ],
+        [
+          785,
+          808
+        ],
+        [
+          781,
+          829
+        ],
+        [
+          774,
+          834
+        ],
+        [
+          753,
+          838
+        ],
+        [
+          736,
+          840
+        ],
+        [
+          730,
+          838
+        ],
+        [
+          728,
+          833
+        ],
+        [
+          731,
+          815
+        ],
+        [
+          737,
+          792
+        ],
+        [
+          744,
+          772
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L22",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          801,
+          779
+        ],
+        [
+          805,
+          780
+        ],
+        [
+          808,
+          795
+        ],
+        [
+          806,
+          803
+        ],
+        [
+          797,
+          812
+        ],
+        [
+          792,
+          812
+        ],
+        [
+          793,
+          805
+        ],
+        [
+          795,
+          791
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L23",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          806,
+          768
+        ],
+        [
+          811,
+          768
+        ],
+        [
+          821,
+          778
+        ],
+        [
+          826,
+          787
+        ],
+        [
+          824,
+          795
+        ],
+        [
+          820,
+          801
+        ],
+        [
+          817,
+          803
+        ],
+        [
+          814,
+          800
+        ],
+        [
+          811,
+          785
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L24",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          851,
+          710
+        ],
+        [
+          854,
+          713
+        ],
+        [
+          853,
+          729
+        ],
+        [
+          850,
+          742
+        ],
+        [
+          846,
+          758
+        ],
+        [
+          839,
+          775
+        ],
+        [
+          833,
+          780
+        ],
+        [
+          829,
+          778
+        ],
+        [
+          821,
+          770
+        ],
+        [
+          814,
+          761
+        ],
+        [
+          813,
+          754
+        ],
+        [
+          817,
+          751
+        ],
+        [
+          829,
+          744
+        ],
+        [
+          839,
+          733
+        ],
+        [
+          845,
+          718
+        ],
+        [
+          848,
+          711
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L25",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          859,
+          617
+        ],
+        [
+          864,
+          620
+        ],
+        [
+          875,
+          638
+        ],
+        [
+          886,
+          661
+        ],
+        [
+          892,
+          683
+        ],
+        [
+          889,
+          686
+        ],
+        [
+          872,
+          686
+        ],
+        [
+          869,
+          679
+        ],
+        [
+          864,
+          661
+        ],
+        [
+          857,
+          645
+        ],
+        [
+          848,
+          630
+        ],
+        [
+          848,
+          625
+        ],
+        [
+          852,
+          622
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    },
+    {
+      "id": "L26",
+      "kind": "lawn",
+      "source_id": "henn_masterplan_2000",
+      "trace_method": "Manual outline in original masterplan pixels; tree-obscured edges interpolated using adjacent visible edges and ground-floor topology",
+      "source_pixels": [
+        [
+          758,
+          537
+        ],
+        [
+          785,
+          537
+        ],
+        [
+          790,
+          538
+        ],
+        [
+          791,
+          552
+        ],
+        [
+          785,
+          548
+        ],
+        [
+          773,
+          545
+        ],
+        [
+          755,
+          544
+        ],
+        [
+          755,
+          540
+        ]
+      ],
+      "plan_boundary_uncertainty_px": "approximately 1-3 source pixels on visible edges; up to 5 where tree graphics obscure the edge",
+      "world_footprint": "Multiply source pixel by 0.944, then call builder.xy; do not independently re-scale or re-register"
+    }
+  ],
+  "trees": [
+    {
+      "id": "T01",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        664,
+        557
+      ],
+      "source_candidate_id": 1,
+      "drawn_crown_radius_px": 5.79,
+      "model_size": 1.35,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T02",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        646,
+        565
+      ],
+      "source_candidate_id": 2,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T03",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        653,
+        568
+      ],
+      "source_candidate_id": 3,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T04",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        665,
+        571
+      ],
+      "source_candidate_id": 5,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T05",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        654,
+        575
+      ],
+      "source_candidate_id": 7,
+      "drawn_crown_radius_px": 4.0,
+      "model_size": 1.015,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T06",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        790,
+        577
+      ],
+      "source_candidate_id": 8,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T07",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        800,
+        578
+      ],
+      "source_candidate_id": 9,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T08",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        615,
+        582
+      ],
+      "source_candidate_id": 10,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T09",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        649,
+        583
+      ],
+      "source_candidate_id": 11,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T10",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        627,
+        587
+      ],
+      "source_candidate_id": 13,
+      "drawn_crown_radius_px": 6.4,
+      "model_size": 1.35,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T11",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        661,
+        601
+      ],
+      "source_candidate_id": 14,
+      "drawn_crown_radius_px": 4.39,
+      "model_size": 1.114,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T12",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        831,
+        605
+      ],
+      "source_candidate_id": 15,
+      "drawn_crown_radius_px": 4.39,
+      "model_size": 1.114,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T13",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        781,
+        606
+      ],
+      "source_candidate_id": 16,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T14",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        656,
+        607
+      ],
+      "source_candidate_id": 17,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T15",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        664,
+        608
+      ],
+      "source_candidate_id": 18,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T16",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        774,
+        614
+      ],
+      "source_candidate_id": 19,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T17",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        768,
+        617
+      ],
+      "source_candidate_id": 20,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T18",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        785,
+        617
+      ],
+      "source_candidate_id": 21,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T19",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        779,
+        621
+      ],
+      "source_candidate_id": 22,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T20",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        804,
+        621
+      ],
+      "source_candidate_id": 23,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T21",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        797,
+        623
+      ],
+      "source_candidate_id": 25,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T22",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        669,
+        624
+      ],
+      "source_candidate_id": 26,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T23",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        681,
+        628
+      ],
+      "source_candidate_id": 28,
+      "drawn_crown_radius_px": 6.39,
+      "model_size": 1.35,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T24",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        851,
+        628
+      ],
+      "source_candidate_id": 29,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T25",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        636,
+        639
+      ],
+      "source_candidate_id": 30,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T26",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        691,
+        640
+      ],
+      "source_candidate_id": 31,
+      "drawn_crown_radius_px": 5.6,
+      "model_size": 1.35,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T27",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        842,
+        641
+      ],
+      "source_candidate_id": 32,
+      "drawn_crown_radius_px": 4.39,
+      "model_size": 1.114,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T28",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        862,
+        648
+      ],
+      "source_candidate_id": 33,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T29",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        654,
+        654
+      ],
+      "source_candidate_id": 35,
+      "drawn_crown_radius_px": 6.0,
+      "model_size": 1.35,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T30",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        644,
+        655
+      ],
+      "source_candidate_id": 36,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T31",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        875,
+        673
+      ],
+      "source_candidate_id": 38,
+      "drawn_crown_radius_px": 4.0,
+      "model_size": 1.015,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T32",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        839,
+        675
+      ],
+      "source_candidate_id": 39,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T33",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        631,
+        682
+      ],
+      "source_candidate_id": 40,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T34",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        644,
+        686
+      ],
+      "source_candidate_id": 42,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T35",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        625,
+        689
+      ],
+      "source_candidate_id": 43,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T36",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        621,
+        722
+      ],
+      "source_candidate_id": 45,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T37",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        852,
+        728
+      ],
+      "source_candidate_id": 46,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T38",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        843,
+        730
+      ],
+      "source_candidate_id": 47,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T39",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        625,
+        733
+      ],
+      "source_candidate_id": 48,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T40",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        841,
+        737
+      ],
+      "source_candidate_id": 49,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T41",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        631,
+        740
+      ],
+      "source_candidate_id": 50,
+      "drawn_crown_radius_px": 4.39,
+      "model_size": 1.114,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T42",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        833,
+        745
+      ],
+      "source_candidate_id": 51,
+      "drawn_crown_radius_px": 4.39,
+      "model_size": 1.114,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T43",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        624,
+        752
+      ],
+      "source_candidate_id": 53,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T44",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        647,
+        754
+      ],
+      "source_candidate_id": 54,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T45",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        638,
+        757
+      ],
+      "source_candidate_id": 55,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T46",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        824,
+        762
+      ],
+      "source_candidate_id": 57,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T47",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        650,
+        764
+      ],
+      "source_candidate_id": 59,
+      "drawn_crown_radius_px": 4.39,
+      "model_size": 1.114,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T48",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        631,
+        767
+      ],
+      "source_candidate_id": 60,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T49",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        650,
+        784
+      ],
+      "source_candidate_id": 62,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T50",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        815,
+        787
+      ],
+      "source_candidate_id": 63,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T51",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        796,
+        790
+      ],
+      "source_candidate_id": 64,
+      "drawn_crown_radius_px": 5.2,
+      "model_size": 1.32,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T52",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        670,
+        798
+      ],
+      "source_candidate_id": 65,
+      "drawn_crown_radius_px": 4.39,
+      "model_size": 1.114,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T53",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        795,
+        799
+      ],
+      "source_candidate_id": 66,
+      "drawn_crown_radius_px": 4.39,
+      "model_size": 1.114,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T54",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        742,
+        802
+      ],
+      "source_candidate_id": 67,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T55",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        709,
+        807
+      ],
+      "source_candidate_id": 68,
+      "drawn_crown_radius_px": 7.8,
+      "model_size": 1.35,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T56",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        770,
+        809
+      ],
+      "source_candidate_id": 69,
+      "drawn_crown_radius_px": 4.2,
+      "model_size": 1.066,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T57",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        739,
+        815
+      ],
+      "source_candidate_id": 70,
+      "drawn_crown_radius_px": 5.0,
+      "model_size": 1.269,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T58",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        754,
+        817
+      ],
+      "source_candidate_id": 71,
+      "drawn_crown_radius_px": 5.79,
+      "model_size": 1.35,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T59",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        701,
+        820
+      ],
+      "source_candidate_id": 72,
+      "drawn_crown_radius_px": 4.0,
+      "model_size": 1.015,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    },
+    {
+      "id": "T60",
+      "source_id": "henn_masterplan_2000",
+      "source_pixel": [
+        710,
+        824
+      ],
+      "source_candidate_id": 74,
+      "drawn_crown_radius_px": 3.7,
+      "model_size": 0.939,
+      "origin": "White canopy symbol centre, reviewed against original masterplan; overlapping canopies can conceal the true trunk",
+      "confidence": "drawing-position medium; actual trunk/height/species unverified"
+    }
+  ],
+  "ring_alignment": {
+    "source_pixel_center": [
+      729,
+      717
+    ],
+    "source_inner_edge_radius_px": 136.5,
+    "source_outer_edge_radius_px": 174.5,
+    "builder_pixel_center": [
+      688.176,
+      676.848
+    ],
+    "builder_pixel_inner_radius": 128.856,
+    "builder_pixel_outer_radius": 164.728,
+    "method": "Visual circle fit to visible masterplan black edges, checked in ring_fit_review.png",
+    "limitation": "Envelope fit only; inner facade / stepped roof edges must be distinguished in the building model"
+  },
+  "review_notes": [
+    "HENN ground-floor and masterplan planting symbols differ locally. All final positions consistently follow the masterplan instead of mixing alternative plan stages.",
+    "WES coloured plan has denser peripheral garden planting than the HENN masterplan. Its tree rows were deliberately not copied into the measured trace.",
+    "Trees are committed individually and never regenerated from a random seed. Crown appearance may vary; coordinates may not.",
+    "The narrow garden paths are visual pedestrian paving; the race route is a separately designed fictional surface.",
+    "No benches, lamps or drainage features are placed from unobserved plan positions."
+  ],
+  "tree_candidate_review": {
+    "detected_candidates": 74,
+    "retained_symbol_centres": 60,
+    "rejected_candidate_ids": [
+      4,
+      6,
+      12,
+      24,
+      27,
+      34,
+      37,
+      41,
+      44,
+      52,
+      56,
+      58,
+      61,
+      73
+    ],
+    "rejection_reason": "Thin white path highlights, duplicate canopy-lobe peaks, or no visible tree symbol at candidate centre"
+  }
+}
