@@ -1,0 +1,154 @@
+{
+  "schema": "V41-waters41-bridge-spec-v1",
+  "coordinate_unit": "m",
+  "axis_rule": "All axes, widths and endpoint elevations come from V41/master/bridges.json and the current Z geometry. This file only holds bridge-local cross-section and finish parameters.",
+  "material_keys_existing_in_V41_blender": [
+    "limestone",
+    "concrete",
+    "path",
+    "plaza",
+    "dark",
+    "steel",
+    "stone"
+  ],
+  "bridges": {
+    "HY-BR-10": {
+      "style": "curved_pedestrian_viaduct",
+      "layer": "22 桥梁估计",
+      "sample_step_m": 0.52,
+      "slab_thickness_m": 0.835,
+      "slab_thickness_status": "V38 prior depth retained; underside not independently measured",
+      "slab_material": "concrete",
+      "fascia_reveal_height_m": 0.105,
+      "fascia_reveal_material": "steel",
+      "deck_bands_minus_lateral_to_plus_lateral": [
+        {"fraction": 0.18, "material": "limestone", "role": "43b左护墙侧浅色骨料带"},
+        {"fraction": 0.21, "material": "path", "role": "暖灰米色铺装带"},
+        {"fraction": 0.20, "material": "dark", "role": "深灰骨料铺装带"},
+        {"fraction": 0.41, "material": "limestone", "role": "43b右侧宽浅色骨料带"}
+      ],
+      "parapet": {
+        "thickness_m": 0.26,
+        "height_m": 1.13,
+        "material": "limestone",
+        "cap_thickness_m": 0.065,
+        "cap_overhang_m": 0.035,
+        "cap_material": "limestone",
+        "base_height_m": 0.115,
+        "base_material": "steel",
+        "base_shelf_m": 0.035,
+        "seam_spacing_m": 3.15,
+        "seam_width_m": 0.024,
+        "seam_material": "steel"
+      },
+      "expansion_joints": {
+        "spacing_m": 18.4,
+        "width_m": 0.034,
+        "material": "steel"
+      },
+      "confidence": {
+        "plan_axis": "V41 master Z geometry; apparent width 11.45 +/- 1.9 m",
+        "vertical": "rise 2.34 +/- 0.65 m inferred from V38 27/37/43 fit, not measured",
+        "wall_and_deck_finish": "directly visible in station 43b / curve43 crop",
+        "parapet_height_panel_width_slab_depth": "visual/Prior estimates, not surveyed"
+      },
+      "evidence": [
+        "云谷双片读图_20261216/读片/43b.jpg (station 43; inner parapet, curve, panel joints, deck bands)",
+        "云谷双片读图_20261216/读片/curve43.jpg (same station, tighter curve/parapet view; not an independent station)",
+        "云谷校区-V38/ref/27.jpg (bridge context only; no dimension transfer)",
+        "云谷校区-V40/master/bridges.json HY-BR-10",
+        "云谷校区-V41/master/campus.json HY-BR-10 geometry"
+      ]
+    },
+    "HY-BR-03": {
+      "style": "pale_pedestrian_bridge",
+      "layer": "22 桥梁估计",
+      "sample_step_m": 0.46,
+      "slab_thickness_m": 0.42,
+      "slab_thickness_status": "section estimate; underside and girder depth unverified",
+      "slab_material": "concrete",
+      "fascia_reveal_height_m": 0.065,
+      "fascia_reveal_material": "stone",
+      "deck_bands_minus_lateral_to_plus_lateral": [
+        {"fraction": 0.04, "material": "stone", "role": "靠护墙收边带"},
+        {"fraction": 0.92, "material": "limestone", "role": "浅色桥面"},
+        {"fraction": 0.04, "material": "stone", "role": "靠护墙收边带"}
+      ],
+      "parapet": {
+        "thickness_m": 0.22,
+        "height_m": 0.98,
+        "material": "limestone",
+        "cap_thickness_m": 0.055,
+        "cap_overhang_m": 0.03,
+        "cap_material": "limestone",
+        "base_height_m": 0.07,
+        "base_material": "stone",
+        "base_shelf_m": 0.025,
+        "seam_spacing_m": 3.0,
+        "seam_width_m": 0.02,
+        "seam_material": "stone"
+      },
+      "expansion_joints": {
+        "spacing_m": 9.8,
+        "width_m": 0.026,
+        "material": "stone"
+      },
+      "confidence": {
+        "plan_axis": "retained from V41 master Z straight axis to match shared ground/water preparation",
+        "vertical": "rise 0.37 m is V38 local fit; V38 alternate 0.58 m, not measured",
+        "appearance": "pale narrow deck with light side parapet read from raw aerial N.jpg / V39 raw crop"
+      },
+      "evidence": [
+        "云谷双片读图_20261216/读片/N.jpg (raw aerial, northwest point-building river zone)",
+        "云谷校区-V39/raw/campus.png (source crop referenced by bridge registration)",
+        "云谷校区-V40/master/bridges.json HY-BR-03",
+        "云谷校区-V41/master/campus.json HY-BR-03 geometry"
+      ]
+    },
+    "HY-BR-04": {
+      "style": "pale_pedestrian_bridge",
+      "layer": "22 桥梁估计",
+      "sample_step_m": 0.46,
+      "slab_thickness_m": 0.42,
+      "slab_thickness_status": "section estimate; underside and girder depth unverified",
+      "slab_material": "concrete",
+      "fascia_reveal_height_m": 0.065,
+      "fascia_reveal_material": "stone",
+      "deck_bands_minus_lateral_to_plus_lateral": [
+        {"fraction": 0.04, "material": "stone", "role": "靠护墙收边带"},
+        {"fraction": 0.92, "material": "limestone", "role": "浅色桥面"},
+        {"fraction": 0.04, "material": "stone", "role": "靠护墙收边带"}
+      ],
+      "parapet": {
+        "thickness_m": 0.22,
+        "height_m": 0.98,
+        "material": "limestone",
+        "cap_thickness_m": 0.055,
+        "cap_overhang_m": 0.03,
+        "cap_material": "limestone",
+        "base_height_m": 0.07,
+        "base_material": "stone",
+        "base_shelf_m": 0.025,
+        "seam_spacing_m": 3.0,
+        "seam_width_m": 0.02,
+        "seam_material": "stone"
+      },
+      "expansion_joints": {
+        "spacing_m": 8.8,
+        "width_m": 0.026,
+        "material": "stone"
+      },
+      "confidence": {
+        "plan_axis": "retained from V41 master Z straight axis to match shared ground/water preparation",
+        "vertical": "rise 0.34 m is V38 local fit; V38 alternate 0.47 m, not measured",
+        "appearance": "pale narrow deck with light side parapet read from raw aerial N.jpg / V39 raw crop"
+      },
+      "evidence": [
+        "云谷双片读图_20261216/读片/N.jpg (raw aerial, northwest point-building river zone)",
+        "云谷校区-V39/raw/campus.png (source crop referenced by bridge registration)",
+        "云谷校区-V40/master/bridges.json HY-BR-04",
+        "云谷校区-V41/master/campus.json HY-BR-04 geometry"
+      ]
+    }
+  }
+}

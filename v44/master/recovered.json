@@ -1,0 +1,471 @@
+{
+  "source_library":"V37.1 / Studio named datablocks only",
+  "model_rights":"校区项目自制构件，原件本地保存。设备、车棚和字牌仅作该项目外景复原。未核实的校名、字体和现场照片公开传播权不随本工程授予。没有复制全景影像。",
+  "components":{
+    "truss":{
+      "source_object":"V25 · 理学楼 · W 形斜撑与立柱",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"V25 · 理学楼 · W 形斜撑与立柱",
+      "walk_triangles":408,
+      "studio_triangles":408,
+      "file":"assets\\recovered\\truss.npz",
+      "sha256":"052124ec2e83348651c811d01519444f45646576dfe993419ab1bdbb49d33854",
+      "unit":"m",
+      "basis":"Z",
+      "material_keys":[
+        "alloyLight"
+      ],
+      "triangles":408,
+      "size_m":[
+        38.33951377868652,
+        11.0570068359375,
+        14.414000511169434
+      ],
+      "removed_origin":[
+        -15.988,
+        -232.368,
+        6.102
+      ],
+      "rule":"保留同一构件原点，轴线及标高由 AC-C00 重新定位。原宽多出的部分作为两端嵌入，不作缩放。"
+    },
+    "gallery":{
+      "source_object":"V25 · 理学楼 · 三层分片玻璃和楼板",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"V25 · 理学楼 · 三层分片玻璃和楼板",
+      "walk_triangles":912,
+      "studio_triangles":912,
+      "file":"assets\\recovered\\gallery.npz",
+      "sha256":"40eba675827dd15dd865d2c5ff472f6729bf1b79519b4f158f3ae4b0d82afa28",
+      "unit":"m",
+      "basis":"Z",
+      "material_keys":[
+        "cement",
+        "vision"
+      ],
+      "triangles":912,
+      "size_m":[
+        37.71999979019165,
+        12.5780029296875,
+        14.113999366760254
+      ],
+      "removed_origin":[
+        -15.988,
+        -232.368,
+        6.102
+      ],
+      "rule":"保留同一构件原点，轴线及标高由 AC-C00 重新定位。原宽多出的部分作为两端嵌入，不作缩放。"
+    },
+    "sunrails":{
+      "source_object":"V25 · 理学楼 · 细框遮阳与白色层带",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"V25 · 理学楼 · 细框遮阳与白色层带",
+      "walk_triangles":5760,
+      "studio_triangles":5760,
+      "file":"assets\\recovered\\sunrails.npz",
+      "sha256":"827d132189fe64812772c5193924bf0d43b32a7a49d4bf892e3f649185cb3469",
+      "unit":"m",
+      "basis":"Z",
+      "material_keys":[
+        "steel",
+        "limestone",
+        "zinc"
+      ],
+      "triangles":5760,
+      "size_m":[
+        37.8550009727478,
+        13.203994750976562,
+        14.973999977111816
+      ],
+      "removed_origin":[
+        -15.988,
+        -232.368,
+        6.102
+      ],
+      "rule":"保留同一构件原点，轴线及标高由 AC-C00 重新定位。原宽多出的部分作为两端嵌入，不作缩放。"
+    },
+    "lantern":{
+      "source_object":"V27 · 科研岛 · 倒锥路灯与低灯",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"V27 · 科研岛 · 倒锥路灯与低灯",
+      "walk_triangles":11352,
+      "studio_triangles":11352,
+      "file":"assets\\recovered\\lantern.npz",
+      "sha256":"6048f583e9d6ee26ff8cde4e8a950249232a0b1ca726310a194ce0adf71fc616",
+      "unit":"m",
+      "basis":"Z",
+      "material_keys":[
+        "concrete",
+        "zinc",
+        "opal",
+        "metal"
+      ],
+      "triangles":368,
+      "size_m":[
+        0.4728851318359375,
+        0.4728660583496094,
+        4.256000101566315
+      ],
+      "removed_origin":[
+        151.8084945678711,
+        23.900592803955078,
+        0.06499999761581421
+      ],
+      "rule":"仅提取一盏倒锥高灯，底座下缘归零。"
+    },
+    "rack":{
+      "source_object":"V27 · 工学楼东 · 肋架与分格雨篷",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"V27 · 工学楼东 · 肋架与分格雨篷",
+      "walk_triangles":2880,
+      "studio_triangles":2880,
+      "file":"assets\\recovered\\rack.npz",
+      "sha256":"9f8d9c5ff7884fb913f07439bfdd8097a44f4f011c11c05418ed0a61b61c5f12",
+      "unit":"m",
+      "basis":"Z",
+      "material_keys":[
+        "",
+        "",
+        "steel",
+        "zinc",
+        "shelterGlass",
+        "silver",
+        "metal"
+      ],
+      "triangles":2844,
+      "size_m":[
+        3.2060089111328125,
+        12.6719970703125,
+        2.4057788625359535
+      ],
+      "removed_origin":[
+        200.68000030517578,
+        -93.33000183105469,
+        0.11622121185064316
+      ],
+      "rule":"去掉蓝灰路面及石条地基，保留棚体与肋架。"
+    },
+    "cycles":{
+      "source_object":"V27 · 工学楼东 · 单车与轮辐",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"V27 · 工学楼东 · 单车与轮辐",
+      "walk_triangles":11264,
+      "studio_triangles":11264,
+      "file":"assets\\recovered\\cycles.npz",
+      "sha256":"a84c6c4b22548970f634513dc536ceb888736ec131e7acd844e446d61bca5447",
+      "unit":"m",
+      "basis":"Z",
+      "material_keys":[
+        "black",
+        "zinc",
+        "metal",
+        "frame",
+        "teal"
+      ],
+      "triangles":11264,
+      "size_m":[
+        1.681732177734375,
+        12.119392395019531,
+        1.0116918981075287
+      ],
+      "removed_origin":[
+        200.78700256347656,
+        -93.34492111206055,
+        0.13824132084846497
+      ],
+      "rule":"整组棚下车型仅作可关闭实景占位，数量和车辆身份未知。"
+    },
+    "engr_cn":{
+      "source_object":"V27 · 工学楼 · 铭牌",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"工学楼 · 铭牌",
+      "walk_triangles":4220,
+      "studio_triangles":4220,
+      "file":"assets\\recovered\\engr_cn.npz",
+      "sha256":"95523367f2165bc22b34e6d2ae2ed4dc29b76c4d9e48ea8ce2dca20f6eefef6a",
+      "unit":"m",
+      "basis":"local XY, +Z is front",
+      "material_keys":[
+        "ink"
+      ],
+      "triangles":4220,
+      "size_m":[
+        0.7080000042915344,
+        0.2160000056028366,
+        0.012000000104308128
+      ],
+      "removed_origin":[
+        0,
+        0,
+        0
+      ],
+      "rule":"立体文字轮廓，按09照片相对布局置于独立牌面。"
+    },
+    "engr_en":{
+      "source_object":"V27 · 工学楼 · 英名",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"工学楼 · 英名",
+      "walk_triangles":11268,
+      "studio_triangles":11268,
+      "file":"assets\\recovered\\engr_en.npz",
+      "sha256":"e4aa4809c09d2662b8da3eee1d706cf718f05cc6371f4539aedb3bcdaca9e6f0",
+      "unit":"m",
+      "basis":"local XY, +Z is front",
+      "material_keys":[
+        "ink"
+      ],
+      "triangles":11268,
+      "size_m":[
+        0.9789999723434448,
+        0.11699999868869781,
+        0.012000000104308128
+      ],
+      "removed_origin":[
+        0,
+        0,
+        0
+      ],
+      "rule":"立体文字轮廓，按09照片相对布局置于独立牌面。"
+    },
+    "engr_cap":{
+      "source_object":"V27 · 工学楼 · 落款",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"工学楼 · 落款",
+      "walk_triangles":4992,
+      "studio_triangles":4992,
+      "file":"assets\\recovered\\engr_cap.npz",
+      "sha256":"3d65d91981eb055954abb649d885d35397aea3950740eb240f747995365fb626",
+      "unit":"m",
+      "basis":"local XY, +Z is front",
+      "material_keys":[
+        "ink"
+      ],
+      "triangles":4992,
+      "size_m":[
+        0.4050000011920929,
+        0.09200000017881393,
+        0.012000000104308128
+      ],
+      "removed_origin":[
+        0,
+        0,
+        0
+      ],
+      "rule":"立体文字轮廓，按09照片相对布局置于独立牌面。"
+    },
+    "hall_doors":{
+      "source_object":"V25 · 会堂 · 三对门扇、长拉手及水平绢印",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"V25 · 会堂 · 三对门扇、长拉手及水平绢印",
+      "walk_triangles":4068,
+      "studio_triangles":4068,
+      "file":"assets\\recovered\\hall_doors.npz",
+      "sha256":"6e324f9001b341df985373e2e9583fa025fccb7e8e16bd931b6ccdfd841cb9c3",
+      "unit":"m",
+      "basis":"Z",
+      "material_keys":[
+        "zinc",
+        "doorBlue",
+        "alloyLight"
+      ],
+      "triangles":1192,
+      "size_m":[
+        0.47478723526000977,
+        5.76861572265625,
+        3.475000113248825
+      ],
+      "removed_origin":[
+        5.105,
+        12.626,
+        0.201
+      ],
+      "rule":"剔除全周踢脚。保留三对门扇及把手，西向门组角位按12站和UAD一层估计。"
+    },
+    "case":{
+      "source_object":"29 | 设备庭 · 开洞和二十组机柜",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"29 | 设备庭 · 开洞和二十组机柜",
+      "walk_triangles":588,
+      "studio_triangles":588,
+      "file":"assets\\recovered\\case.npz",
+      "sha256":"19cf061df2d7deaeddcec0928640dfff7891ac12e3a4ae49ceb53bfccbb543ae",
+      "unit":"m",
+      "basis":"Z",
+      "material_keys":[
+        "stone",
+        "pearl",
+        "silver",
+        "zinc"
+      ],
+      "triangles":24,
+      "size_m":[
+        2.52099609375,
+        2.4029998779296875,
+        1.9729995727539062
+      ],
+      "removed_origin":[
+        399.82,
+        -70.53,
+        17.53
+      ],
+      "rule":"独立机柜示意构件，仅在卫片可见风机列位置布置。非设备型号复原。"
+    },
+    "fan":{
+      "source_object":"29 | 设备庭 · 风机格栅及回水管",
+      "source":"V37.1/Yungu_Studio.blend",
+      "mesh":"29 | 设备庭 · 风机格栅及回水管",
+      "walk_triangles":9092,
+      "studio_triangles":9092,
+      "file":"assets\\recovered\\fan.npz",
+      "sha256":"8e1b348fd274839c69161a6b7dfce44db0138c7815e89ac320b99331d1871684",
+      "unit":"m",
+      "basis":"Z",
+      "material_keys":[
+        "metal",
+        "silver"
+      ],
+      "triangles":448,
+      "size_m":[
+        2.170013427734375,
+        2.0409927368164062,
+        1.8777809143066406
+      ],
+      "removed_origin":[
+        399.82,
+        -70.53,
+        17.53
+      ],
+      "rule":"独立机柜示意构件，仅在卫片可见风机列位置布置。非设备型号复原。"
+    },
+    "gate":{
+      "source":"V37.1 Studio / V32 · 南门题字 · 影像alpha",
+      "source_object":"gate_inscription_rgba.png",
+      "unit":"normalized by 1203 px width",
+      "file":"assets\\recovered\\gate.json",
+      "sha256":"92d346283d2758e4b66f23a840b80ddbb794d5d5a8f3e93cdf06e45f46f9b655",
+      "original_sha":"f825945678537994b43248309077b17b529a8a5d154edc4a700cf930ec398535",
+      "rule":"只用 V32 既有笔画的轮廓。02站原字面核对，禁用V33门构造。字宽和位置估计，校名标识仅供当前校区复原，不含商标及公开发行授权。"
+    }
+  },
+  "textures":{
+    "grass_lawn/albedo":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · grass_lawn_diff_2k",
+      "v33_source":"https://polyhaven.com/a/grass_ground",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/grass_lawn_diff_2k.jpg",
+      "sha256":"0a1cb5614b8134fa89f313f65489fe846699d9052859282ff6d9454aa5baa6ae",
+      "role":"albedo",
+      "color":"sRGB"
+    },
+    "grass_lawn/roughness":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · grass_lawn_rough_1k",
+      "v33_source":"https://polyhaven.com/a/grass_ground",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/grass_lawn_rough_1k.jpg",
+      "sha256":"724962abfa4fbc6c72cb5fa1ea5f10ebb3df14da4e1799d7a3c54bb608e56d3e",
+      "role":"roughness",
+      "color":"Non-Color"
+    },
+    "asphalt/albedo":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · asphalt_diff_2k",
+      "v33_source":"https://polyhaven.com/a/asphalt_05",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/asphalt_diff_2k.jpg",
+      "sha256":"333295ac2cf781901da2880d73f62ea40d5f5047b59db26c5521277f59b1c065",
+      "role":"albedo",
+      "color":"sRGB"
+    },
+    "asphalt/roughness":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · asphalt_rough_1k",
+      "v33_source":"https://polyhaven.com/a/asphalt_05",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/asphalt_rough_1k.jpg",
+      "sha256":"a6bb33f42f443a2ad73ce6688c45d22a1e0403b48ccb275aac1a70533f12c314",
+      "role":"roughness",
+      "color":"Non-Color"
+    },
+    "paving_granite/albedo":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · paving_granite_diff_2k",
+      "v33_source":"https://polyhaven.com/a/granite_tile_03",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/paving_granite_diff_2k.jpg",
+      "sha256":"66efc3ca750a9f01382066d21bfecf12f65c8d9239e00babe0c60e425ee8e03c",
+      "role":"albedo",
+      "color":"sRGB"
+    },
+    "paving_granite/roughness":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · paving_granite_rough_1k",
+      "v33_source":"https://polyhaven.com/a/granite_tile_03",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/paving_granite_rough_1k.jpg",
+      "sha256":"5b5aecb7ba96c64c8dcc710fc8c6daa555d01f0c6483a95abbefda32ec5b85a8",
+      "role":"roughness",
+      "color":"Non-Color"
+    },
+    "wall_panel/albedo":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · wall_panel_diff_1k",
+      "v33_source":"https://polyhaven.com/a/concrete_panels",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/wall_panel_diff_1k.jpg",
+      "sha256":"3df0aa74aca87e73aca5ff32b198de39ab3b1a588c02b9e8bfb44f5446a2fdb7",
+      "role":"albedo",
+      "color":"sRGB"
+    },
+    "wall_panel/roughness":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · wall_panel_rough_1k",
+      "v33_source":"https://polyhaven.com/a/concrete_panels",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/wall_panel_rough_1k.jpg",
+      "sha256":"8f0784d5daabeb1a5ff1af4989ec4cd2feaa2407473287662b5edaaea05e1bc3",
+      "role":"roughness",
+      "color":"Non-Color"
+    },
+    "roof_gravel/albedo":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · roof_gravel_diff_1k",
+      "v33_source":"https://polyhaven.com/a/gravel_floor_02",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/roof_gravel_diff_1k.jpg",
+      "sha256":"c4f5dd16a8f5417aa63e95cda48c49a93a175e97f45d4e8c1b237ab862ca01ac",
+      "role":"albedo",
+      "color":"sRGB"
+    },
+    "roof_gravel/roughness":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · roof_gravel_rough_1k",
+      "v33_source":"https://polyhaven.com/a/gravel_floor_02",
+      "licence":"CC0 1.0",
+      "file":"assets/recovered/roof_gravel_rough_1k.jpg",
+      "sha256":"aaf10ee364d61db226cb7b60d722338cfd4e5a7369b580bf466284b39ff637d4",
+      "role":"roughness",
+      "color":"Non-Color"
+    },
+    "metal_brushed/albedo":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · metal_brushed_diff_1k",
+      "v33_source":"generated by tools/build_textures.py (numpy, no external asset)",
+      "licence":"project-owned",
+      "file":"assets/recovered/metal_brushed_diff_1k.jpg",
+      "sha256":"fde58b173a8234450498d001a20f5b2990a0243ad1fb2c540e0da768d8fb2b28",
+      "role":"albedo",
+      "color":"sRGB"
+    },
+    "metal_brushed/roughness":{
+      "source":"V37.1 Studio / V33",
+      "id":"V33 · metal_brushed_rough_1k",
+      "v33_source":"generated by tools/build_textures.py (numpy, no external asset)",
+      "licence":"project-owned",
+      "file":"assets/recovered/metal_brushed_rough_1k.jpg",
+      "sha256":"4bf9b01d22c3dd26605b957436fc5988c26c83560cbee5334daaf1bd194193a6",
+      "role":"roughness",
+      "color":"Non-Color"
+    }
+  }
+}

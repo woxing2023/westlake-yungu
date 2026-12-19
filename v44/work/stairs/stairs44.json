@@ -1,0 +1,6 @@
+{
+  "source":"master/steps.json#library44",
+  "donors":"donors/*.npz",
+  "assumptions":"三层以后只保留内折梯边跨和承托，不推断完整室内、净空法定值或开放时段。",
+  "task":"迁入之前用塔脚控制定位，再做入口及楼层约束。最终接面以 checks/V44/library.json 为准"
+}

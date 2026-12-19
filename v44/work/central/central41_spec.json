@@ -1,0 +1,149 @@
+{
+  "schema": "central41.exterior.v1",
+  "scope": ["E0", "E10", "E12"],
+  "units": "metres; X east, Y north, Z up",
+  "evidence": {
+    "E0": {
+      "identity": "学术会堂",
+      "observations": [
+        "60-period white outer colonnade; glass drum recessed behind columns; shallow overhanging saucer roof; offset high solid drum",
+        "ground panorama 11f/11_detail and 12_core show warm upper curtain panels, slim vertical mullions and glazed lower bays"
+      ],
+      "drawings": [
+        "云谷校区-V38/source/raw/henn/henn_20.jpg",
+        "_work/v26/uad/43.jpg"
+      ],
+      "photographs": [
+        "云谷校区-V39/ref/stands/11.jpg",
+        "云谷校区-V39/ref/stands/12.jpg",
+        "云谷校区-V39/ref/stands/06.jpg",
+        "_work/v25/720yun/camera/11_detail.jpg",
+        "_work/v25/720yun/camera/12_core.jpg"
+      ],
+      "storm_caveat": "柱廊周期来自设计图与全景；逐根柱子相位及鼓筒偏心量不是竣工测量。"
+    },
+    "E10": {
+      "identity": "学术环",
+      "observations": [
+        "five stepped annular level polygons; four inward-stepping glazed bands under a white ribbed outer roof belt",
+        "inner ground colonnade with pale cylindrical columns and deep terrace overhangs",
+        "sloping pale wedges project inward at each setback; upper exposed terraces carry transparent guardrails"
+      ],
+      "drawings": [
+        "云谷校区-V38/source/raw/henn/henn_16.jpg",
+        "云谷校区-V40/master/building_profiles.json#E10.level_geometry"
+      ],
+      "photographs": [
+        "云谷校区-V39/ref/stands/06.jpg",
+        "云谷校区-V39/ref/stands/11.jpg",
+        "云谷校区-V39/ref/stands/59.jpg"
+      ],
+      "caveat": "分弧度~2-4 deg、径向~2m仍属图纸估计；屋面格构只复现可辨的密排肋与环带，不宣称逐梁实测。"
+    },
+    "E12": {
+      "identity": "图书中心",
+      "observations": [
+        "eight stepped floor plates around a central atrium; low glazed podium, planted roof deck, three/four-storey middle block and two-storey upper setback",
+        "dense vertical silver fins over blue-grey glass with projecting pale floor slabs",
+        "broad exterior stairs from ground to deck; glass guardrails; central skylight and roof guard at top"
+      ],
+      "drawings": [
+        "云谷校区-V38/source/raw/henn/henn_18.jpg",
+        "云谷校区-V40/master/building_profiles.json#E12.level_geometry",
+        "云谷校区-V39/ref/lib002.png",
+        "云谷校区-V39/ref/lib004.png",
+        "云谷校区-V39/ref/l8.jpg",
+        "云谷校区-V39/ref/l16.jpg"
+      ],
+      "photographs": [
+        "_work/v26/uad/005.jpg",
+        "_work/v26/uad/007.jpg",
+        "_work/v26/uad/018.jpg",
+        "_work/v26/uad/020.jpg",
+        "_work/v25/720yun/camera/46_detail.jpg",
+        "_work/v25/720yun/camera/47_core.jpg"
+      ],
+      "caveat": "密竖肋间距沿用2.16m节奏推断；屋顶栏板与格栅尺度按原片目估；S3上段仍不建。"
+    }
+  },
+  "materials": {
+    "limestone": [0.82, 0.814, 0.76],
+    "stone": [0.554, 0.584, 0.574],
+    "concrete": [0.68, 0.69, 0.67],
+    "silver": [0.586, 0.64, 0.644],
+    "metal": [0.176, 0.21, 0.223],
+    "glazing": [0.223, 0.326, 0.355],
+    "skylight": [0.36, 0.558, 0.61],
+    "warm": [0.595, 0.483, 0.376],
+    "clay": [0.654, 0.368, 0.226],
+    "top": [0.518, 0.59, 0.603],
+    "plaza": [0.654, 0.634, 0.592],
+    "planting": [0.381, 0.51, 0.345]
+  },
+  "E0": {
+    "segments": 120,
+    "drum_segments": 96,
+    "columns": 60,
+    "outer_post_width": 1.06,
+    "outer_post_depth": 0.92,
+    "upper_glass_start_m": 3.72,
+    "mullion_step_deg": 3.0,
+    "plinth_outer_m": 43.75,
+    "plinth_inner_m": 34.85,
+    "apron_outer_m": 44.65,
+    "soffit_profile_inner_to_outer_m": [
+      [35.0, 11.08],
+      [38.8, 10.96],
+      [43.30, 10.78]
+    ],
+    "fascia_roof_profile_outer_to_inner_m": [
+      [44.18, 10.82],
+      [44.34, 11.08],
+      [44.22, 11.36],
+      [43.75, 11.50],
+      [42.0, 11.59],
+      [36.0, 11.82],
+      [30.0, 12.04],
+      [24.0, 12.22],
+      [22.10, 12.24]
+    ],
+    "drum_base_z_m": 12.06,
+    "drum_wall_top_z_m": 19.30,
+    "drum_cornice_r_m": 22.32,
+    "drum_cap_top_z_m": 20.90
+  },
+  "E10": {
+    "inner_rib_step_deg": 1.45,
+    "outer_rib_step_deg": 1.85,
+    "roof_rib_step_deg": 1.6,
+    "roof_inner_rib_step_deg": 3.2,
+    "column_count": 81,
+    "column_radius_m": 0.20,
+    "column_edge_offset_m": 0.50,
+    "slab_depth_m": 1.06,
+    "sill_height_m": 0.50,
+    "glass_inset_m": 0.14,
+    "roof_outer_band_m": 8.0,
+    "roof_mid_light_z_m": 26.76,
+    "roof_outer_base_drop_m": 0.20,
+    "roof_beam_height_m": 0.42,
+    "visor_rise_m": 1.15,
+    "visor_thickness_m": 0.24
+  },
+  "E12": {
+    "rib_pitch_m": 2.16,
+    "ground_mullion_pitch_m": 2.40,
+    "glass_inset_m": 0.18,
+    "slab_overhang_m": 0.24,
+    "roof_grid_pitch_m": 3.20,
+    "top_rail_height_m": 1.00,
+    "deck_rail_height_m": 1.12,
+    "planter_width_m": 2.10,
+    "stair_S1_risers": 36,
+    "stair_S1_flights": 3,
+    "stair_S1_landing_m": 2.40,
+    "stair_S2_risers": 30,
+    "stair_S2_flights": 2,
+    "stair_S2_landing_m": 2.20
+  }
+}

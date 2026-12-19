@@ -1,0 +1,128 @@
+{
+  "schema": "V42-land42-1",
+  "module": "land42.py",
+  "entry": "add(book,G,Z,O,params)",
+  "integration": "Run after all V41 ground surfaces and before book.save; do not import derive.",
+  "coordinate_frame": "V41/V42 shared local metres, X east, Y north, Z up; relative road datum as in master/datum.json.",
+  "new_finish_material_keys": [],
+  "used_existing_finish_keys": ["stone", "limestone", "mulch", "planting", "nosings"],
+  "planters": [
+    {
+      "kind": "stone_shrub_planter",
+      "group": "19 公共场地细部 · H3前场石花箱",
+      "id": "GR-path",
+      "part": "H3前场石花箱",
+      "status": "observed_box_estimate_position_and_size",
+      "evidence": [
+        {
+          "file": "云谷双片读图_20261216/读片/43r.jpg",
+          "local": "原图5760²，H3西门前，约 x1640–1745,y2890–3000 及 x2110–2480,y2880–3000：四只低矮浅灰矩形石箱，内植修剪灌丛。"
+        },
+        {
+          "file": "云谷校区-V38/ref/43.jpg",
+          "local": "1320×792，前场横排四只灰石花箱，中心约 (498,496)、(542,495)、(644,494)、(690,494)；与V41 E43标定相机交叉核对地面线。"
+        }
+      ],
+      "centers_m": [[73.0, 11.8], [73.0, 7.8], [73.0, 0.0], [73.0, -3.9]],
+      "depth_m": 0.62,
+      "width_m": 1.72,
+      "height_m": 0.46,
+      "rim_m": 0.085,
+      "wall_m": 0.16,
+      "soil_drop_m": 0.055,
+      "embed_m": 0.018,
+      "rim_relief_m": 0.034,
+      "rim_embed_m": 0.015,
+      "hedge_rule": "每个花箱三团低矮、非球形等大的重叠灌丛；仅表达可见修剪体量，不代表树种或精确枝叶。",
+      "hedge": [
+        [-0.025, -0.49, 0.172, 0.255, 0.25, 0.12],
+        [0.018, 0.0, 0.19, 0.30, 0.34, 0.51],
+        [-0.016, 0.49, 0.17, 0.26, 0.28, 0.84]
+      ],
+      "estimate_bounds": {
+        "existence": "directly visible in 43r/ref43; four boxes along the H3 west pedestrian apron.",
+        "plan_center_m": "about ±1.5m along frontage, constrained to GR-path; depth/width center estimate from ref43 pixels and V41 E43 pose.",
+        "depth_m": "0.62 ±0.18",
+        "width_m": "1.72 ±0.28",
+        "height_m": "0.46 ±0.14",
+        "shrub_form": "size and species unknown; removable low-poly proxy only."
+      },
+      "reuse": {
+        "historical_asset_or_script": "云谷校区-V38/src/front.py · apply() 段『07 两院 / 界面』只作旧前场凸起小构件尺度参照；未迁入旧网格。",
+        "grade": "C",
+        "handling": "旧脚本仅佐证前场低矮构件存在和相对比例；石箱轮廓、四只数量和位置由43r重新判读，作为可替换新构件生成。"
+      },
+      "unhandled_faces": [
+        "石箱正面可能存在浅刻图案或字样，原片不足以辨读，未制作。",
+        "箱内真实植物品种、种植密度与容器内衬未知，仅作低矮灌丛代理。",
+        "不生成新的路面或树池；箱体全部落在现有 GR-path 人行带内。"
+      ]
+    }
+  ],
+  "terrace_nosings": [
+    {
+      "kind": "stone_seat_terrace_nosing",
+      "group": "23 亲水台地 · 座阶收口",
+      "keys": ["DOCBANK-D", "DOCBANK-D2"],
+      "status": "position_tied_to_current_terrace_bands_detail_inferred",
+      "evidence": [
+        {
+          "file": "云谷校区-V41/master/steps.json",
+          "local": "controls STEP-a…STEP-g 与 STEP-h…STEP-l；南轴池岸可辨台地折线，原文明确 risers unknown，diagnostic_levels_m=[0,-2.9] 仅诊断高。"
+        },
+        {
+          "file": "云谷校区-V41/master/campus.json",
+          "local": "DOCBANK-D / DOCBANK-D2 及 STEP-a…STEP-l；现行台地由 meshes.py terrace_bands 生成，本模块只叠加其前缘压顶和鼻口。"
+        },
+        {
+          "file": "_work/v37/revision/final/objects.json",
+          "local": "旧对象『36 | 复核 · 座阶鼻口』『36 | 复核 · 座阶缝线』『28 | 台地、六层座阶和水下回墙』；仅参考石鼻口与座面分材做法，不复制旧包围盒或全局位置。"
+        }
+      ],
+      "end_trim_m": 0.20,
+      "nose_width_m": 0.075,
+      "cap_width_m": 0.42,
+      "cap_material": "stone",
+      "nose_material": "nosings",
+      "cap_relief_m": 0.026,
+      "cap_embed_m": 0.006,
+      "nose_relief_m": 0.034,
+      "nose_embed_m": 0.065,
+      "rule": "Each reach keeps its V41 estimated level. Only bands with a lower following terrace receive a 0.42m stone seat cap and 0.075m contrasting front nosing on the edge adjacent to the next lower band; skip the lowest waterline band. DOCBANK-D descends toward existing min-Y front, DOCBANK-D2 descends toward existing max-Y front.",
+      "estimate_bounds": {
+        "plan_edge": "water-facing edge is selected independently for each reach from the centreline of the next lower terrace_bands(Z) reach; strip offset is tied to the current V41 control edge, not a new measured outline.",
+        "band_levels_m": "unchanged V41 diagnostic interpolation 0 to -2.9m; not surveyed riser heights; possible error at lower bands remains that of base data.",
+        "nose_width_m": "0.075 ±0.025; seat cap width 0.42 ±0.14; both are finish-detail estimates.",
+        "material": "grey stone and warmer nosing inferred from historical named materials/render reference, not sampled."
+      },
+      "reuse": {
+        "historical_asset_or_script": "云谷校区-V37.1/Yungu_Studio.blend 中『36 | 复核 · 座阶鼻口』『36 | 复核 · 座阶缝线』（索引见 _work/v37/revision/final/objects.json）及『28 | 台地、六层座阶和水下回墙』。",
+        "grade": "B",
+        "handling": "旧资产整体位置和尺度绑定旧V37框架，不整件迁入；只解耦其石座面、前沿鼻口的构造规则，在现行 V41 DOCBANK-D/D2 各级带上重新定位和多边形生成。"
+      },
+      "unhandled_faces": [
+        "不重做原台地顶面、立面、水下回墙、岸坡或水面；主控负责岸坡、道路接地、水面和材料。",
+        "不补造缺失的侧帮、基础、排水槽或不可见背面。",
+        "未添加独立砌块分缝网格，沿用现有 stone 材质尺度；鼻口材质键为已有 nosings，未新增 finish.py 键。"
+      ]
+    }
+  ],
+  "checked_not_generated": [
+    {
+      "target": "FAC-L1 / FAC-L2 及道路黄边、中心虚线、停车线、球场标线",
+      "reason": "V41 grounds.py、eastworks.py、courts.py 已生成；本模块不重复叠加。"
+    },
+    {
+      "target": "FAC-L0 / FAC-L3 / FAC-L4",
+      "reason": "master/campus.json 仅给出现带、未逐灯定点；FAC-L3 现带中心点落在既有 road 上，不能直接把灯放在路中。缺少无争议灯脚，本轮不由本模块编造。"
+    },
+    {
+      "target": "V27 · 科研岛 · 倒锥路灯与低灯",
+      "reason": "主控回收并仅放 E-W 长翼贴近端墙处；本模块不含科研翼灯位，避免重叠。"
+    },
+    {
+      "target": "29 | 弧座 · 步灯与岸椅",
+      "reason": "旧V37资产包围盒与V42现行坐标不一致，27l看台进深和落点未可靠量定；保留索引，不从旧布局填空。"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "samples":[
+    {
+      "key":"plaza",
+      "detail":"浅灰细粒铺装，深浅分区",
+      "applies_to":"H3 H5",
+      "source":"ref/stands/43.jpg",
+      "station":"43f",
+      "sample_xy_px":[
+        115,
+        253
+      ],
+      "pixel_median_srgb_7x7":[
+        192,
+        198,
+        191
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"dark",
+      "detail":"草坪外沿深灰弧形镶带",
+      "applies_to":"H3 H5",
+      "source":"ref/stands/43.jpg",
+      "station":"43r",
+      "sample_xy_px":[
+        702,
+        250
+      ],
+      "pixel_median_srgb_7x7":[
+        159,
+        170,
+        173
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"lawn",
+      "detail":"短草坡地，种植树木",
+      "applies_to":"H5",
+      "source":"ref/stands/43.jpg",
+      "station":"43f",
+      "sample_xy_px":[
+        189,
+        193
+      ],
+      "pixel_median_srgb_7x7":[
+        102,
+        127,
+        6
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"road",
+      "detail":"深灰粒面，黄线与白箭头",
+      "applies_to":"书院东口",
+      "source":"ref/stands/38.jpg",
+      "station":"38l",
+      "sample_xy_px":[
+        1393,
+        252
+      ],
+      "pixel_median_srgb_7x7":[
+        81,
+        96,
+        111
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"red",
+      "detail":"暖红滨河步道，避开车行口",
+      "applies_to":"D东岸",
+      "source":"raw/campus.png",
+      "station":"SAT25",
+      "sample_xy_px":[
+        1085,
+        2539
+      ],
+      "pixel_median_srgb_7x7":[
+        130,
+        87,
+        66
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"stone",
+      "detail":"浅灰长方石材错缝，分段深色条带",
+      "applies_to":"食堂",
+      "source":"ref/stands/19.jpg",
+      "station":"19f",
+      "sample_xy_px":[
+        170,
+        247
+      ],
+      "pixel_median_srgb_7x7":[
+        221,
+        226,
+        234
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"tower",
+      "detail":"竖肋银灰外皮与环向暗带",
+      "applies_to":"图书中心",
+      "source":"ref/stands/53.jpg",
+      "station":"53l",
+      "sample_xy_px":[
+        1466,
+        113
+      ],
+      "pixel_median_srgb_7x7":[
+        150,
+        157,
+        152
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"glass",
+      "detail":"蓝灰透玻，深浅受天空影响",
+      "applies_to":"H5",
+      "source":"ref/stands/43.jpg",
+      "station":"43f",
+      "sample_xy_px":[
+        304,
+        111
+      ],
+      "pixel_median_srgb_7x7":[
+        61,
+        76,
+        86
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"orange",
+      "detail":"陶橙色框与挑檐，不混用黄白院墙",
+      "applies_to":"H3",
+      "source":"ref/stands/43.jpg",
+      "station":"43r",
+      "sample_xy_px":[
+        540,
+        141
+      ],
+      "pixel_median_srgb_7x7":[
+        122,
+        98,
+        85
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"court",
+      "detail":"直铺浅灰长条面，弧线收边",
+      "applies_to":"公寓亭前",
+      "source":"ref/stands/23.jpg",
+      "station":"23f",
+      "sample_xy_px":[
+        157,
+        243
+      ],
+      "pixel_median_srgb_7x7":[
+        196,
+        200,
+        203
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"porch",
+      "detail":"暖色细肋檐底和柱列",
+      "applies_to":"C17 C18",
+      "source":"ref/stands/19.jpg",
+      "station":"19f",
+      "sample_xy_px":[
+        81,
+        47
+      ],
+      "pixel_median_srgb_7x7":[
+        104,
+        55,
+        12
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    },
+    {
+      "key":"path",
+      "detail":"暖白步径，放射式异形口",
+      "applies_to":"E10",
+      "source":"raw/campus.png",
+      "station":"SAT25",
+      "sample_xy_px":[
+        2246,
+        2456
+      ],
+      "pixel_median_srgb_7x7":[
+        216,
+        217,
+        199
+      ],
+      "lighting":"uncontrolled",
+      "repeat_size_m":null,
+      "texture_status":"surface example only; no albedo reconstruction or measured tile repeat"
+    }
+  ],
+  "construction_limits":"平面材料按独立实景片段和场地用途记录。伸缩缝间距、砖纹周期、材质反照率、屋面反光均未实测。",
+  "repeat_m_known":null,
+  "known_scale_pointers":[
+    "buildings.json H3 facade_v38.bays_S_to_N",
+    "FAC-H5-P1…5 树池中心和外缘",
+    "SP* 场地实绘尺寸",
+    "network.json / RN-*.properties.profile_m"
+  ],
+  "mapping":{
+    "turf":"lawn",
+    "canopy_cluster":"unknown species",
+    "vegetated":"never lawn by default",
+    "hard_candidate":"review before assignment",
+    "stone":"source-specific"
+  }
+}

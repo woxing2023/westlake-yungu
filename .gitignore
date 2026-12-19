@@ -1,15 +1,30 @@
-# 大模型文件（Release 附件提供，仓库不含）
-model/*.blend
-model/*.blend1
-model/*.fbx
+# 大模型与二进制资产（Release 附件提供，仓库不含）
+*.blend
+*.blend1
+*.fbx
+*.kn5
+*.zip
+*.mp4
 model/westlake_yungu.glb
 model/westlake_yungu_scene.glb
+v44/assets/
+v44/model/
+v44/images/
+v44/evidence/
+v44/logs/
+v44/work/stairs/donors/
+v44/work/optix/
+v44/checks/*.bin
+v44/checks/*.npz
+v44/checks/V44/*.bin
+v44/checks/V44/read.json
 dist/
 
-# 工作目录
+# 工作目录与缓存
 .venv/
 .blender-deps/
 .blender-export-textures/
 .blender-export-text/
 __pycache__/
 *.pyc
+*.dll

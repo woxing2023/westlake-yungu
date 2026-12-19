@@ -1,0 +1,2290 @@
+{
+  "buildings":{
+    "A1":{
+      "name":"行政办公楼",
+      "profile":"arch",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"E",
+          "status":"observed",
+          "source":"05f"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#A1",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"拱壳、檐面及顶面",
+      "needs":"分层真实开间、后侧与真实门位。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/public/public42.json",
+      "V43":{
+        "assignment":"整栋 · 入口轴刚性平移",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · A1",
+        "limits":"西缘较楼脚外伸约2米，背面需再核，屋顶最高点约24.2米与报告23.2米口径不同"
+      }
+    },
+    "A2":{
+      "name":"师生服务中心",
+      "profile":"arch",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"W",
+          "status":"observed",
+          "source":"04f"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#A2",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"拱壳、檐面及顶面",
+      "needs":"分层真实开间、后侧与真实门位。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/public/public42.json",
+      "V43":{
+        "assignment":"整栋 · 入口轴刚性平移",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · A2",
+        "limits":"东侧凸台和后廊支承未确认，背部轮廓相差约4米，屋顶最高点约24.2米与报告23.2米口径不同"
+      }
+    },
+    "S-GATE":{
+      "name":"南门主框",
+      "profile":"gate",
+      "height":"inferred",
+      "evidence":[
+        {
+          "side":"S",
+          "status":"observed",
+          "source":"02f / 03b"
+        }
+      ],
+      "entry":"实体脚分开",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#S-GATE",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"inferred",
+      "active_parts":"折面门廊、题名石与原字廓",
+      "needs":"单体对应和后侧界面、构件规格。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/commons/commons42.json"
+    },
+    "EX-tower":{
+      "name":"学术交流中心 / 万怡酒店识别区",
+      "profile":"hotel",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/06r.jpg 最右下缘（完整塔身及椭圆顶，右侧略出画）；原始像素裁图 work/facade/crops/06r_EX_tower_right_zoom.jpg；身份暂按 V39 buildings.json EX-tower（椭圆/圆弧玻璃塔、Westlake标识）"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#EX-tower",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"椭圆轮廓竖肋和横带",
+      "needs":"塔冠、真实开间与层级",
+      "binding":"实拍外形或单体特征，未见面不作实测",
+      "V43":{
+        "assignment":"整栋 · 位置重定",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · EX-tower",
+        "limits":"旧外径较楼脚宽约6米，底层入裙房。总高按75.7米报告，斜冠斜率待核"
+      }
+    },
+    "EX-podium":{
+      "name":"交流中心裙房",
+      "profile":"hotelbase",
+      "height":"inferred",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷双片读图_20261216/读片/06r.jpg 右缘塔脚下方（浅色低翼、暖橙檐边、绿化屋面）；与塔共用裁图 work/facade/crops/06r_EX_tower_right_zoom.jpg 的下部；V39 buildings.json EX-podium"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#EX-podium",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"inferred",
+      "active_parts":"临街低体外框和屋面",
+      "needs":"功能归属、屋面分级",
+      "binding":"外观候选，禁止作为正式构件。单独集合。",
+      "V43":{
+        "assignment":"整栋 · 位置重定",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · EX-podium",
+        "limits":"背侧按旧暂定构造，门外道路不相连"
+      }
+    },
+    "EXT-KG":{
+      "name":"相邻幼儿园（用地外）",
+      "profile":"marker",
+      "height":"unknown",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[
+        "本体高度或组团归属未可靠确认，仅留平面标记"
+      ],
+      "model_stage":"无可生成实体",
+      "photos":"",
+      "source_path":"building_profiles.json#EXT-KG",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"unknown",
+      "active_parts":"仅保留定位",
+      "needs":"几何或身份/可靠高度",
+      "binding":"未投入生产"
+    },
+    "EXT-SCH":{
+      "name":"东南小学（用地外）",
+      "profile":"marker",
+      "height":"unknown",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[
+        "本体高度或组团归属未可靠确认，仅留平面标记"
+      ],
+      "model_stage":"无可生成实体",
+      "photos":"",
+      "source_path":"building_profiles.json#EXT-SCH",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"unknown",
+      "active_parts":"仅保留定位",
+      "needs":"几何或身份/可靠高度",
+      "binding":"未投入生产"
+    },
+    "C1":{
+      "name":"教师周转公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/23b.jpg 左下（楼牌C1与其后塔楼）；放大裁图 work/facade/crops/23b_left_lowrise_zoom.jpg；身份对照 云谷校区-V39/master/buildings.json C1"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#C1",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"23站端墙、分层阳台及近侧门廊",
+      "needs":"核实分栋转角、可见后立面与门厅。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/residence23.json",
+      "V43":{
+        "assignment":"成组屋面构件",
+        "library":"assets/library/Architecture_CampusEdges.blend",
+        "source":"LIB43 · C1",
+        "limits":"旧楼约短10米，整楼不匹配。设备数量暂定，23b外立面仍用当前分组"
+      }
+    },
+    "C2":{
+      "name":"教师周转公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[
+        {
+          "status":"inferred",
+          "source":"23b C1西端牌、左侧暖白板/铜橙竖框与中间白色折廊，23l/r 同站。SAT25 C1/C2 相邻错台。23f 反看低厅。",
+          "side":"N/W"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#C2",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"朝向C1的长面、近端分层及转角橙框",
+      "needs":"C2牌号及另一面实景",
+      "binding":"23b 中右，楼牌未直接读出。北面为推定，背面仍是体量。",
+      "rule_source":"master/residence23.json",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C2",
+        "limits":"旧阳台较楼脚深，23站及背面仍待核，组团内楼号有推断。"
+      }
+    },
+    "C3":{
+      "name":"教师周转公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C3",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C3",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。"
+      }
+    },
+    "C4":{
+      "name":"教师周转公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C4",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C4",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。 旧外包约64.0×15.2m较V42楼脚63.6×12.1m偏大，超出部分应重点查楼脚是否外露。"
+      }
+    },
+    "C5":{
+      "name":"教师周转公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C5",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C5",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。 旧外包约60.3×19.0m较V42楼脚56.9×14.7m偏大，超出部分应重点查楼脚是否外露。"
+      }
+    },
+    "C6":{
+      "name":"教师周转公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C6",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C6",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。 旧外包约55.2×17.0m较V42楼脚54.6×13.7m偏大，超出部分应重点查楼脚是否外露。"
+      }
+    },
+    "C7":{
+      "name":"博士后公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C7",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C7",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。 旧外包约62.6×15.5m较V42楼脚62.1×13.4m偏大，超出部分应重点查楼脚是否外露。"
+      }
+    },
+    "C8":{
+      "name":"博士后公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C8",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C8",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。"
+      }
+    },
+    "C9":{
+      "name":"博士后公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C9",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C9",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。"
+      }
+    },
+    "C10":{
+      "name":"博士后公寓",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C10",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C10",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。"
+      }
+    },
+    "C11":{
+      "name":"研究生公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C11",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C11",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。 旧外包约51.8×16.4m较V42楼脚48.4×14.3m偏大，超出部分应重点查楼脚是否外露。"
+      }
+    },
+    "C12":{
+      "name":"研究生公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C12",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C12",
+        "limits":"旧阳台较楼脚深，23站及背面仍待核，组团内楼号有推断。"
+      }
+    },
+    "C13":{
+      "name":"研究生公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C13",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C13",
+        "limits":"旧阳台较楼脚深，23站及背面仍待核，组团内楼号有推断。"
+      }
+    },
+    "C14":{
+      "name":"研究生公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C14",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C14",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。 旧外包约51.8×16.4m较V42楼脚48.4×14.3m偏大，超出部分应重点查楼脚是否外露。"
+      }
+    },
+    "C15":{
+      "name":"研究生公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C15",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · C15",
+        "limits":"旧V10通用整套较V28四栋简略，但远多于V42当前楼脚/层带/顶面三件；开间、入口和背面真实分配待原片逐栋绑定。 旧外包约50.9×15.5m较V42楼脚48.4×14.3m偏大，超出部分应重点查楼脚是否外露。"
+      }
+    },
+    "C16":{
+      "name":"师生活动中心",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷双片读图_20261216/读片/19f.jpg（正对玻璃入口及木色竖廊）；局部 19f_sign_tight_originalpixels.jpg；身份仅据 云谷校区-V39/master/buildings.json 的C16来源组暂联"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C16",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按23站反向复核的临场玻璃门与橙色肋。仍是候选。",
+      "needs":"单体对应和后侧界面、构件规格。",
+      "binding":"候选外观，个体身份或分向未证实。",
+      "rule_source":"work/commons/commons42.json"
+    },
+    "C19":{
+      "name":"食堂",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷双片读图_20261216/读片/23f.jpg（正对低亭）、23r.jpg（右前侧斜视）；放大 work/facade/crops/23f_pavilion_zoom.jpg；来源组对照 V39 buildings.json C19"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#C19",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按23站反向复核的临场玻璃门与橙色肋。仍是候选。",
+      "needs":"单体对应和后侧界面、构件规格。",
+      "binding":"候选外观，个体身份或分向未证实。",
+      "rule_source":"work/commons/commons42.json"
+    },
+    "C17":{
+      "name":"学生食堂",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#C17",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"四坡金属屋面与檐下",
+      "needs":"单体对应和后侧界面、构件规格。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/commons/commons42.json",
+      "V43":{
+        "assignment":"整栋 · 分层修檐",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · C17",
+        "limits":"檐外缘相对影像量读有约1米差异，12.1m报告口径与设备最高点有别。背面未测"
+      }
+    },
+    "C18":{
+      "name":"教工餐厅",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷双片读图_20261216/读片/19l.jpg、19r.jpg（左右橙棕大挑檐、格栅与圆柱）；站名/来源组对照 云谷校区-V39/master/buildings.json C18"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#C18",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"多坡屋顶和橙色檐面",
+      "needs":"单体对应和后侧界面、构件规格。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/commons/commons42.json",
+      "V43":{
+        "assignment":"整栋 · 分层修檐",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · C18",
+        "limits":"檐外缘相对影像量读有约1米差异，12.1m报告口径与设备最高点有别。背面未测"
+      }
+    },
+    "D-P01":{
+      "name":"讲席住宅 / 独院",
+      "profile":"marker",
+      "height":"unknown",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[
+        "本体高度或组团归属未可靠确认，仅留平面标记"
+      ],
+      "model_stage":"无可生成实体",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P01",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"unknown",
+      "active_parts":"仅保留定位",
+      "needs":"几何或身份/可靠高度",
+      "binding":"未投入生产"
+    },
+    "D-P02":{
+      "name":"讲席住宅 / 独院",
+      "profile":"marker",
+      "height":"unknown",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[
+        "本体高度或组团归属未可靠确认，仅留平面标记"
+      ],
+      "model_stage":"无可生成实体",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P02",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"unknown",
+      "active_parts":"仅保留定位",
+      "needs":"几何或身份/可靠高度",
+      "binding":"未投入生产"
+    },
+    "D-P03":{
+      "name":"讲席住宅 / 折合双翼",
+      "profile":"villa",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P03",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · D-P03",
+        "limits":"旧外包29.2×14.8×10.5m，V42楼脚27.7×18.0m、报告高10.05m；旧模型进深少约3.2m、高度相近。旧细部可回收，但折翼平面偏窄，入口与底层院界未知。"
+      }
+    },
+    "D-P04":{
+      "name":"讲席住宅 / 折合双翼",
+      "profile":"villa",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P04",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · D-P04",
+        "limits":"旧外包29.2×14.8×10.5m，V42楼脚27.7×18.0m、报告高10.05m；旧模型进深少约3.2m、高度相近。旧细部可回收，但折翼平面偏窄，入口与底层院界未知。"
+      }
+    },
+    "D-P05":{
+      "name":"讲席住宅 / 折合双翼",
+      "profile":"villa",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P05",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · D-P05",
+        "limits":"旧外包28.9×14.8×10.5m，V42楼脚27.7×18.0m、报告高10.05m；旧模型进深少约3.2m、高度相近。旧细部可回收，但折翼平面偏窄，入口与底层院界未知。"
+      }
+    },
+    "D-P06":{
+      "name":"讲席住宅 / 折合双翼",
+      "profile":"villa",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P06",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · D-P06",
+        "limits":"旧外包29.2×15.2×10.5m，V42楼脚27.6×17.7m、报告高10.05m；旧模型进深少约2.5m、高度相近。旧细部可回收，但折翼平面偏窄，入口与底层院界未知。"
+      }
+    },
+    "D-P07":{
+      "name":"讲席住宅 / 折合双翼",
+      "profile":"villa",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P07",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · D-P07",
+        "limits":"旧外包29.2×14.8×10.5m，V42楼脚27.6×17.7m、报告高10.05m；旧模型进深少约2.9m、高度相近。旧细部可回收，但折翼平面偏窄，入口与底层院界未知。"
+      }
+    },
+    "D-P08":{
+      "name":"讲席住宅 / 折合双翼",
+      "profile":"villa",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P08",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · D-P08",
+        "limits":"旧外包29.8×14.7×10.5m，V42楼脚27.6×17.7m、报告高10.05m；旧模型进深少约3.0m、高度相近。旧细部可回收，但折翼平面偏窄，入口与底层院界未知。"
+      }
+    },
+    "D-P09":{
+      "name":"讲席住宅 / 折合双翼",
+      "profile":"villa",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P09",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · D-P09",
+        "limits":"旧外包30.2×14.7×10.5m，V42楼脚27.7×18.0m、报告高10.05m；旧模型进深少约3.3m、高度相近。旧细部可回收，但折翼平面偏窄，入口与底层院界未知。"
+      }
+    },
+    "D-P10":{
+      "name":"讲席住宅 / 折合双翼",
+      "profile":"villa",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P10",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · D-P10",
+        "limits":"旧外包29.3×14.6×10.5m，V42楼脚27.7×18.0m、报告高10.05m；旧模型进深少约3.4m、高度相近。旧细部可回收，但折翼平面偏窄，入口与底层院界未知。"
+      }
+    },
+    "D-P11":{
+      "name":"讲席住宅 / 折合双翼",
+      "profile":"villa",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#D-P11",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · D-P11",
+        "limits":"旧外包29.2×14.9×10.5m，V42楼脚27.6×17.7m、报告高10.05m；旧模型进深少约2.8m、高度相近。旧细部可回收，但折翼平面偏窄，入口与底层院界未知。"
+      }
+    },
+    "F1":{
+      "name":"教师周转公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"inferred",
+          "source":"V38/ref/66.jpg 1410x693 站位投影 / northroad.jpg 反向局部为同站 / SAT25"
+        }
+      ],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"02",
+      "source_path":"building_profiles.json#F1",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"ribbon_slab",
+      "needs":"核实分栋转角、可见后立面与门厅。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/housing/housing42.json",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F1",
+        "limits":"旧整套顶38.2m、外包约71.8×15.1m对V42报告38.7m/73.2×15.9m；尺寸接近，但入口、背面与首层真实架空范围未逐门核，旧通用立面不得当逐窗实测。"
+      }
+    },
+    "F2":{
+      "name":"教师周转公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"inferred",
+          "source":"V38/ref/66.jpg 1410x693 站位投影 / northroad.jpg 反向局部为同站 / SAT25"
+        }
+      ],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"02",
+      "source_path":"building_profiles.json#F2",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"ribbon_slab",
+      "needs":"核实分栋转角、可见后立面与门厅。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/housing/housing42.json",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F2",
+        "limits":"旧整套顶38.2m、外包约58.1×15.1m对V42报告38.0m/61.0×15.9m；尺寸接近，但入口、背面与首层真实架空范围未逐门核，旧通用立面不得当逐窗实测。V42现有对应参数化细部已较完整，合场前请以新旧同机位观感择优，避免质感倒退。"
+      }
+    },
+    "F3":{
+      "name":"教师周转公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#F3",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F3",
+        "limits":"报告11层，架空层计法及机房顶高度未核。分翼分配仍为估计。"
+      }
+    },
+    "F4":{
+      "name":"教师周转公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#F4",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F4",
+        "limits":"报告11层，架空层计法及机房顶高度未核。分翼分配仍为估计。"
+      }
+    },
+    "F5":{
+      "name":"教师周转公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#F5",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F5",
+        "limits":"报告11层，架空层计法及机房顶高度未核。分翼分配仍为估计。"
+      }
+    },
+    "F6":{
+      "name":"教师周转公寓",
+      "profile":"tower38",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"S/E candidate",
+          "status":"inferred",
+          "source":"V38 Northwest B15 / north66.jpg，66另一向复核"
+        },
+        {
+          "side":"S/E candidate",
+          "status":"inferred",
+          "source":"V38 Northwest B15 / north66.jpg，66另一向复核"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#F6",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"临河点楼悬板、架空层与角窗",
+      "needs":"各栋层位、背面服务核及地坪",
+      "binding":"实拍外形或单体特征，未见面不作实测"
+    },
+    "F7":{
+      "name":"教师周转公寓",
+      "profile":"tower38",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"S/E candidate",
+          "status":"inferred",
+          "source":"V38 Northwest B14 / north66.jpg，66另一向复核"
+        },
+        {
+          "side":"S/E candidate",
+          "status":"inferred",
+          "source":"V38 Northwest B14 / north66.jpg，66另一向复核"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#F7",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"临河点楼悬板、架空层与角窗",
+      "needs":"各栋层位、背面服务核及地坪",
+      "binding":"实拍外形或单体特征，未见面不作实测"
+    },
+    "F8":{
+      "name":"教师周转公寓",
+      "profile":"tower38",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"S/E candidate",
+          "status":"inferred",
+          "source":"V38 Northwest B13 / north66.jpg，66另一向复核"
+        },
+        {
+          "side":"S/E candidate",
+          "status":"inferred",
+          "source":"V38 Northwest B13 / north66.jpg，66另一向复核"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#F8",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"临河点楼悬板、架空层与角窗",
+      "needs":"各栋层位、背面服务核及地坪",
+      "binding":"实拍外形或单体特征，未见面不作实测"
+    },
+    "F9":{
+      "name":"博士后公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#F9",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F9",
+        "limits":"旧整套含屋面设备核顶50.4m，主体女儿墙/屋面低于此；V42报告高48.85m（差+1.6m主要来自设备核口径）。原片只锁定部分可见北向/风格，背立面、逐门逐窗与旧柱列位置非实测。"
+      }
+    },
+    "F10":{
+      "name":"博士后公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"inferred",
+          "source":"V38/ref/66.jpg 1410x693 站位投影 / northroad.jpg 反向局部为同站 / SAT25"
+        }
+      ],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#F10",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"postdoc_slab",
+      "needs":"核实分栋转角、可见后立面与门厅。",
+      "binding":"候选外观，个体身份或分向未证实。",
+      "rule_source":"work/housing/housing42.json",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F10",
+        "limits":"旧整套含屋面设备核顶50.4m，主体女儿墙/屋面低于此；V42报告高48.85m（差+1.6m主要来自设备核口径）。原片只锁定部分可见北向/风格，背立面、逐门逐窗与旧柱列位置非实测。V42现有对应参数化细部已较完整，合场前请以新旧同机位观感择优，避免质感倒退。"
+      }
+    },
+    "F11":{
+      "name":"博士后公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"inferred",
+          "source":"V38/ref/66.jpg 1410x693 站位投影 / northroad.jpg 反向局部为同站 / SAT25"
+        }
+      ],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#F11",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"北向双墙带、退窗分格及扶栏",
+      "needs":"东西端面与实际层高",
+      "binding":"实拍外形或单体特征，未见面不作实测",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F11",
+        "limits":"旧整套含屋面设备核顶50.4m，主体女儿墙/屋面低于此；V42报告高48.85m（差+1.6m主要来自设备核口径）。原片只锁定部分可见北向/风格，背立面、逐门逐窗与旧柱列位置非实测。"
+      }
+    },
+    "F12":{
+      "name":"研究生公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"inferred",
+          "source":"V38/ref/66.jpg 1410x693 站位投影 / northroad.jpg 反向局部为同站 / SAT25"
+        }
+      ],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#F12",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"orange_balcony_tower",
+      "needs":"核实分栋转角、可见后立面与门厅。",
+      "binding":"候选外观，个体身份或分向未证实。",
+      "rule_source":"work/housing/housing42.json",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F12",
+        "limits":"旧整套含屋面设备核顶54.1m，主体女儿墙/屋面低于此；V42报告高53.55m（差+0.5m主要来自设备核口径）。原片只锁定部分可见北向/风格，背立面、逐门逐窗与旧柱列位置非实测。V42现有对应参数化细部已较完整，合场前请以新旧同机位观感择优，避免质感倒退。"
+      }
+    },
+    "F13":{
+      "name":"研究生公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"inferred",
+          "source":"V38/ref/66.jpg 1410x693 站位投影 / northroad.jpg 反向局部为同站 / SAT25"
+        }
+      ],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#F13",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"orange_balcony_tower",
+      "needs":"核实分栋转角、可见后立面与门厅。",
+      "binding":"候选外观，个体身份或分向未证实。",
+      "rule_source":"work/housing/housing42.json",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F13",
+        "limits":"旧整套含屋面设备核顶54.1m，主体女儿墙/屋面低于此；V42报告高53.55m（差+0.5m主要来自设备核口径）。原片只锁定部分可见北向/风格，背立面、逐门逐窗与旧柱列位置非实测。V42现有对应参数化细部已较完整，合场前请以新旧同机位观感择优，避免质感倒退。"
+      }
+    },
+    "F14":{
+      "name":"研究生公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"inferred",
+          "source":"V38/ref/66.jpg 1410x693 站位投影 / northroad.jpg 反向局部为同站 / SAT25"
+        }
+      ],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#F14",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"orange_balcony_tower",
+      "needs":"核实分栋转角、可见后立面与门厅。",
+      "binding":"候选外观，个体身份或分向未证实。",
+      "rule_source":"work/housing/housing42.json",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F14",
+        "limits":"旧整套含屋面设备核顶54.1m，主体女儿墙/屋面低于此；V42报告高53.55m（差+0.5m主要来自设备核口径）。原片只锁定部分可见北向/风格，背立面、逐门逐窗与旧柱列位置非实测。V42现有对应参数化细部已较完整，合场前请以新旧同机位观感择优，避免质感倒退。"
+      }
+    },
+    "F15":{
+      "name":"研究生公寓",
+      "profile":"openbase",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"inferred",
+          "source":"V38/ref/66.jpg 1410x693 站位投影 / northroad.jpg 反向局部为同站 / SAT25"
+        }
+      ],
+      "entry":"架空候选，不视为全部敞开",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#F15",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"北向凸核和陶黄阳台、分格扶手",
+      "needs":"背面及实际轴距",
+      "binding":"实拍外形或单体特征，未见面不作实测",
+      "V43":{
+        "assignment":"整栋 · 组团映射待核",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · F15",
+        "limits":"旧整套含屋面设备核顶54.1m，主体女儿墙/屋面低于此；V42报告高53.55m（差+0.5m主要来自设备核口径）。原片只锁定部分可见北向/风格，背立面、逐门逐窗与旧柱列位置非实测。"
+      }
+    },
+    "F16":{
+      "name":"教工之家",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#F16",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计"
+    },
+    "F17":{
+      "name":"食堂F17 / 师生食堂",
+      "profile":"F17",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷双片读图_20261216/读片/06l.jpg 下方偏左近景（宽展灰屋面与橙棕檐缘）；局部 work/facade/crops/06l_C_F_residential_zoom.jpg 周边；UID按V39 F17位置暂联"
+        },
+        {
+          "side":"N and E oblique",
+          "status":"inferred",
+          "source":"66 +40 俯17 north66.jpg"
+        },
+        {
+          "side":"N and E oblique",
+          "status":"inferred",
+          "source":"66 +40 俯17 north66.jpg"
+        }
+      ],
+      "entry":"北侧檐下位置候选",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#F17",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"退台双槽、内收窗格及屋面设备体块",
+      "needs":"屋顶设备规格及南侧悬挑细部",
+      "binding":"实拍外形或单体特征，未见面不作实测"
+    },
+    "H1":{
+      "name":"本科生公寓",
+      "profile":"college",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷双片读图_20261216/读片/37f.jpg 右半后侧（H2之后的白墙黄套窗楼）；局部 work/facade/crops/37f_H2_H1_right_zoom.jpg；身份按V39 buildings.json/组团位置推断，无H1牌在所选裁图可读"
+        }
+      ],
+      "entry":"院内口和屋面收分层位待核",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#H1",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"h1_college_terrace",
+      "needs":"核实分栋转角、可见后立面与门厅。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/housing/housing42.json",
+      "V43":{
+        "assignment":"整栋 · 位置重定",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · H1",
+        "limits":"檐角与新边线约1至2米差，内院细部按历史类型暂定"
+      }
+    },
+    "H2":{
+      "name":"本科生公寓",
+      "profile":"college",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/38f.jpg 右侧（画面上角有H2牌）、38r.jpg 左侧；放大 work/facade/crops/38f_H2_facade_zoom.jpg；37f.jpg右侧高位斜视；V39 buildings.json H2"
+        }
+      ],
+      "entry":"院内口和屋面收分层位待核",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#H2",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"白色挑板、退入窗间与屋面花园",
+      "needs":"窗型变化、楼梯和各向层级",
+      "binding":"实拍外形或单体特征，未见面不作实测",
+      "V43":{
+        "assignment":"整栋 · 位置重定",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · H2",
+        "limits":"檐角与新边线约1至2米差，内院细部按历史类型暂定"
+      }
+    },
+    "H3":{
+      "name":"本科生书院 H3",
+      "profile":"academy",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"W",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/43r.jpg 左中（橙红楼、入口旁H3牌）；放大 work/facade/crops/43r_H3_facade_zoom.jpg；云谷校区-V39/master/buildings.json H3（facade_v38称西门）"
+        },
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷双片读图_20261216/读片/37f.jpg 中央橙红组团；局部 work/facade/crops/37f_H3_H4_zoom.jpg；V39 buildings.json H3及校名标识"
+        },
+        {
+          "side":"W",
+          "status":"observed",
+          "source":"43r / 37f / V38 East 透视注册"
+        }
+      ],
+      "entry":"西向门洞，仅原片可见部分",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#H3",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"西面圆角长短窗、贯通拱口、实拍门栅、退台与院口",
+      "needs":"后侧窗格、高程、门牌尺寸和通行时段",
+      "binding":"实拍外形或单体特征，未见面不作实测",
+      "V43":{
+        "assignment":"大部件 · 屋面分组",
+        "library":"assets/library/Architecture_CampusEdges.blend",
+        "source":"LIB43 · H3",
+        "limits":"设备数、机房用途与高度暂定。门栅状态不代表通行规律，H4题字位置未定"
+      }
+    },
+    "H4":{
+      "name":"本科生书院 H4",
+      "profile":"isolated_H4",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/37f.jpg 左下–前景白色环状组团；放大 work/facade/crops/37f_H4_left_zoom.jpg；V39 work/hubs/evidence/03_37f_H4_ring_gatehouse_H3_evidence.jpg（仅用于辨明关系，裁图与标注不作为立面纹理）"
+        },
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷校区-V39/work/hubs/evidence/07_H4_official_orange_college_sign_original.jpg（校方公开实景副本，拍摄日期/精确坐标未知）；与 云谷双片读图_20261216/读片/37f.jpg 橙门楼位置互证"
+        },
+        {
+          "side":"N/W",
+          "status":"observed",
+          "source":"27f / 37f"
+        }
+      ],
+      "entry":"低翼位置独立，门洞待核",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"08",
+      "source_path":"building_profiles.json#H4",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"已核白色分翼、局部琥珀窗框及独立斜翼",
+      "needs":"院墙闭合、北侧门宽、字墙定位",
+      "binding":"实拍外形或单体特征，未见面不作实测",
+      "V43":{
+        "assignment":"大部件 · 屋面分组",
+        "library":"assets/library/Architecture_CampusEdges.blend",
+        "source":"LIB43 · H4",
+        "limits":"设备数、机房用途与高度暂定。门栅状态不代表通行规律，H4题字位置未定"
+      }
+    },
+    "H5-W":{
+      "name":"学生活动中心候选西体",
+      "profile":"H5",
+      "height":"camera_prior_not_surveyed",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷双片读图_20261216/读片/43f.jpg 左半高银灰竖向遮阳玻璃壁与左前大台阶；站43见H5的V39来源关系；UID分区仅按V39 H5-W/H5-E粗方位暂联"
+        },
+        {
+          "side":"S",
+          "status":"observed",
+          "source":"43f / 27f / 06f"
+        }
+      ],
+      "entry":"南侧外梯与前场；无室内通达推断",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"09",
+      "source_path":"building_profiles.json#H5-W",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"camera_prior_not_surveyed",
+      "active_parts":"南向竖鳍、浅石基座、上行大梯",
+      "needs":"左右分翼绑定、上口平台、与下层的关系",
+      "binding":"场地对应有推断"
+    },
+    "H5-E":{
+      "name":"食堂候选东体",
+      "profile":"H5",
+      "height":"camera_prior_not_surveyed",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"inferred",
+          "source":"云谷双片读图_20261216/读片/43f.jpg 右半浅米白实体厚框+大面积蓝灰玻璃；V39 work/hubs/evidence/04b_43f_H5_forecourt_clean.jpg（干净局部）与 V39 H5下沉范围说明"
+        },
+        {
+          "side":"S",
+          "status":"observed",
+          "source":"43f / 27f / 06f"
+        }
+      ],
+      "entry":"南侧外梯与前场；无室内通达推断",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"09",
+      "source_path":"building_profiles.json#H5-E",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"camera_prior_not_surveyed",
+      "active_parts":"南侧厚石框、两段横窗、底层柱列",
+      "needs":"翼名、实测退界、下沉广场底标高",
+      "binding":"场地对应有推断"
+    },
+    "H6":{
+      "name":"实验实训楼",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/62f.jpg（内院正面）、62l.jpg、62r.jpg（转角/侧后退界）；身份同时见62f地面牌“实验实训楼 / Academic Laboratories”及V39 H6"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"10",
+      "source_path":"building_profiles.json#H6",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"灰色水平遮阳和玻璃柱列",
+      "needs":"真实入口、石牌位置和背面",
+      "binding":"实拍外形或单体特征，未见面不作实测"
+    },
+    "G1":{
+      "name":"通识教育中心候选 / 原校医院",
+      "profile":"marker",
+      "height":"conflict",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/65f.jpg（沿路长立面）、68r.jpg（路口斜看两翼与屋顶）、65r.jpg（左侧局部）；身份按 云谷校区-V39/master/buildings.json G1与站目通识教育中心"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[
+        "本体高度或组团归属未可靠确认，仅留平面标记"
+      ],
+      "model_stage":"无可生成实体",
+      "photos":"",
+      "source_path":"building_profiles.json#G1",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"conflict",
+      "active_parts":"仅保留定位",
+      "needs":"几何或身份/可靠高度",
+      "binding":"未投入生产"
+    },
+    "G2":{
+      "name":"后勤综合楼",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/68f.jpg（右半现代退台高楼与左侧竖槽裙翼）；放大 work/facade/crops/68f_G2_zoom.jpg；UID按V39 buildings.json G2"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#G2",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"浅色横框、退层与面屏",
+      "needs":"各向开间及背面",
+      "binding":"实拍外形或单体特征，未见面不作实测"
+    },
+    "G3":{
+      "name":"实验动物中心二期",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/63f.jpg（主幅近方形大屏罩楼及右后方窄条退台）；UID按V39 buildings.json G3与画面“实验动物中心（二期）”牌"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#G3",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"竖向遮阳及外框",
+      "needs":"开口方向、进门位置",
+      "binding":"实拍外形或单体特征，未见面不作实测"
+    },
+    "G4":{
+      "name":"试剂周转房",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#G4",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计"
+    },
+    "G-N":{
+      "name":"北侧小楼 / G5与G6编号冲突",
+      "profile":"marker",
+      "height":"unknown",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[
+        "本体高度或组团归属未可靠确认，仅留平面标记"
+      ],
+      "model_stage":"无可生成实体",
+      "photos":"",
+      "source_path":"building_profiles.json#G-N",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"unknown",
+      "active_parts":"仅保留定位",
+      "needs":"几何或身份/可靠高度",
+      "binding":"未投入生产"
+    },
+    "H7":{
+      "name":"北侧配套房",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"",
+      "source_path":"building_profiles.json#H7",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"补立面方位和开口节奏",
+      "binding":"仅估计"
+    },
+    "I1":{
+      "name":"体育中心",
+      "profile":"gym",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/27f.jpg 前景中央/左侧（运动场旁白色双曲大屋面）；放大 work/facade/crops/27f_I1_roof_zoom.jpg；06r.jpg 中左体育中心远景（裁图 06r_I1_from_aerial_zoom.jpg）；V39 buildings.json I1与29f地牌“体育中心 / Sports Center”"
+        },
+        {
+          "side":"unknown",
+          "status":"observed",
+          "source":"云谷双片读图_20261216/读片/29f.jpg 左中大型白/金棕建筑与前景地面牌“体育中心 / Sports Center”；身份与27f/06r的体育中心外观互证"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"07",
+      "source_path":"building_profiles.json#I1",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"双坡屋顶及采光口、南面玻璃与层带",
+      "needs":"入口数量、弧面、北口和设备层",
+      "binding":"实拍外形或单体特征，未见面不作实测",
+      "V43":{
+        "assignment":"整栋 · 刚性迁回",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · I1",
+        "limits":"峰顶约25.92米，报告25.8米。部分檐边比当前估计内收约2米，台阶接坡待测"
+      }
+    },
+    "J2":{
+      "name":"场边配套用房",
+      "profile":"marker",
+      "height":"unknown",
+      "evidence":[],
+      "entry":"未绑定",
+      "waiting":[
+        "本体高度或组团归属未可靠确认，仅留平面标记"
+      ],
+      "model_stage":"无可生成实体",
+      "photos":"",
+      "source_path":"building_profiles.json#J2",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"unknown",
+      "active_parts":"仅保留定位",
+      "needs":"几何或身份/可靠高度",
+      "binding":"未投入生产"
+    },
+    "E-AN":{
+      "name":"实验动物中心一期",
+      "profile":"extrude",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"S",
+          "status":"observed",
+          "source":"64f / 64l"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-AN",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"分向立面、窗框和分层构件",
+      "needs":"分层真实开间、后侧与真实门位。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/public/public42.json"
+    },
+    "E11":{
+      "name":"科研中心",
+      "profile":"labs",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"W",
+          "status":"observed",
+          "source":"59f / 37f"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E11",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"分向立面、窗框和分层构件",
+      "needs":"分层真实开间、后侧与真实门位。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/public/public42.json",
+      "V43":{
+        "assignment":"分翼整组 · 入口与天文台对接",
+        "library":"assets/library/Architecture_CampusEdges.blend",
+        "source":"LIB43 · E11",
+        "limits":"西侧短翼高差及穿行条件未定，外廓约1至3米误差，观测室基座需校正"
+      }
+    },
+    "E13":{
+      "name":"教学中心",
+      "profile":"teaching",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"W / S",
+          "status":"observed",
+          "source":"53f / 06f / 11f"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E13",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"分向立面、窗框和分层构件",
+      "needs":"分层真实开间、后侧与真实门位。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"work/public/public42.json",
+      "V43":{
+        "assignment":"整组 · 留南门廊",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · E13",
+        "limits":"东伸约2.8米，西端内收约1.5米，南低翼与原估高相差约3.5米"
+      }
+    },
+    "H8-W":{
+      "name":"北门框组",
+      "profile":"marker",
+      "height":"unknown",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"observed",
+          "source":"67f/r/l"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[
+        "本体高度或组团归属未可靠确认，仅留平面标记"
+      ],
+      "model_stage":"无可生成实体",
+      "photos":"04",
+      "source_path":"building_profiles.json#H8-W",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"unknown",
+      "active_parts":"仅保留定位",
+      "needs":"几何或身份/可靠高度",
+      "binding":"未投入生产"
+    },
+    "H8-E":{
+      "name":"北门框组",
+      "profile":"marker",
+      "height":"unknown",
+      "evidence":[
+        {
+          "side":"N",
+          "status":"observed",
+          "source":"67f/r/l"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[
+        "本体高度或组团归属未可靠确认，仅留平面标记"
+      ],
+      "model_stage":"无可生成实体",
+      "photos":"04",
+      "source_path":"building_profiles.json#H8-E",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"unknown",
+      "active_parts":"仅保留定位",
+      "needs":"几何或身份/可靠高度",
+      "binding":"未投入生产"
+    },
+    "E12":{
+      "name":"图书中心",
+      "profile":"library",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"S / E",
+          "status":"observed",
+          "source":"47f / 53l / 06f / lib_002–016、43"
+        }
+      ],
+      "entry":"47入口台与53l外梯，台位不直接等同屋面",
+      "waiting":[
+        "地面平台外梯不贯穿屋盖，首层入口细分不明。高层中庭平面错台，屋面天窗封顶。"
+      ],
+      "model_stage":"部分正式生产",
+      "photos":"03",
+      "source_path":"building_profiles.json#E12",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"逐层轮廓、密肋、顶采光带、南侧外梯与平台",
+      "needs":"塔脚、楼梯层位、第三梯段和中庭",
+      "binding":"实拍外形或单体特征，未见面不作实测"
+    },
+    "E12-T":{
+      "name":"图书中心标志塔",
+      "profile":"spire",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"E / S",
+          "status":"observed",
+          "source":"53l / 47r / 06f / lib_47"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"仅诊断体量",
+      "photos":"03",
+      "source_path":"building_profiles.json#E12-T",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按原轮廓及已知竖向显示",
+      "needs":"仍需分面生成与校核",
+      "binding":"仅估计",
+      "V43":{
+        "assignment":"整栋 · 位置重定",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · E12-T",
+        "limits":"竖缝与观景层开口按旧外观暂定。无平台通行推断"
+      }
+    },
+    "E0":{
+      "name":"学术会堂",
+      "profile":"auditorium",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"环周",
+          "status":"observed",
+          "source":"12r / 11f / 59r / uad1_43"
+        }
+      ],
+      "entry":"透玻围护与柱线分开，柱间未授权通路",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"06",
+      "source_path":"building_profiles.json#E0",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"外柱廊、内收玻璃、木色檐面、偏心鼓筒",
+      "needs":"中心偏差、柱相位、屋面构造",
+      "binding":"实拍外形或单体特征，未见面不作实测",
+      "V43":{
+        "assignment":"整栋 · 位置重定",
+        "library":"assets/library/Architecture_Districts.blend",
+        "source":"LIB43 · E0",
+        "limits":"鼓楼半径沿用旧22.86米，大约宽1米。仅按外观判断"
+      }
+    },
+    "E10":{
+      "name":"学术环",
+      "profile":"ring",
+      "height":"scaled_design_section",
+      "evidence":[
+        {
+          "side":"内弧",
+          "status":"observed",
+          "source":"11r / 11b / HENN16 / UAD43–47"
+        },
+        {
+          "side":"内弧",
+          "status":"observed",
+          "source":"15f / 16f / 17f"
+        }
+      ],
+      "entry":"厅口与三段梯位未逐轴绑定",
+      "waiting":[
+        "外挑层端为简化量段，顶层设备范围只覆盖主体弧段。旧AC-RING-L*为历史参考。"
+      ],
+      "model_stage":"部分正式生产",
+      "photos":"06",
+      "source_path":"building_profiles.json#E10",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"scaled_design_section",
+      "active_parts":"内弧层台、折檐、柱廊和屋面肋带",
+      "needs":"各层端部标高及与科研翼的准确接缝",
+      "binding":"实拍外形或单体特征，未见面不作实测",
+      "V43":{
+        "assignment":"整套屋面构架 · 截弧",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E10",
+        "limits":"分缝及圆形风口数量暂定，非实测"
+      }
+    },
+    "E-W01":{
+      "name":"生命科学楼",
+      "profile":"wing",
+      "height":"design_inferred",
+      "evidence":[
+        {
+          "side":"W",
+          "status":"inferred",
+          "source":"08f / 10f 与校图、uad1_43 比对"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[
+        "设计图2、3类与现导览学院标注位置相反，几何依翼段键，不按旧功能重排。"
+      ],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-W01",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"design_inferred",
+      "active_parts":"按图纸退层、照片侧向遮阳、分片玻璃、墙脚、立缝、屋面格架",
+      "needs":"端头身份、窗格数、精确高度、檐下退界。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/wings42.json",
+      "V43":{
+        "assignment":"大部件 · 设备庭和端墙",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E-W01",
+        "limits":"机电量和端板疏密按同类暂定，屋架宽跨只按可见边估计。"
+      }
+    },
+    "E-W02":{
+      "name":"生命科学楼",
+      "profile":"wing",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"W",
+          "status":"inferred",
+          "source":"08f / 10f 与校图、uad1_43 比对"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[
+        "设计图2、3类与现导览学院标注位置相反，几何依翼段键，不按旧功能重排。"
+      ],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-W02",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按图纸退层、照片侧向遮阳、分片玻璃、墙脚、立缝、屋面格架",
+      "needs":"端头身份、窗格数、精确高度、檐下退界。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/wings42.json",
+      "V43":{
+        "assignment":"大部件 · 设备庭和端墙",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E-W02",
+        "limits":"机电量和端板疏密按同类暂定，屋架宽跨只按可见边估计。"
+      }
+    },
+    "E-W03":{
+      "name":"基础医学楼",
+      "profile":"wing",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"W",
+          "status":"inferred",
+          "source":"08f / 10f 与校图、uad1_43 比对"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[
+        "设计图2、3类与现导览学院标注位置相反，几何依翼段键，不按旧功能重排。"
+      ],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-W03",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按图纸退层、照片侧向遮阳、分片玻璃、墙脚、立缝、屋面格架",
+      "needs":"端头身份、窗格数、精确高度、檐下退界。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/wings42.json",
+      "V43":{
+        "assignment":"大部件 · 设备庭和端墙",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E-W03",
+        "limits":"机电量和端板疏密按同类暂定，屋架宽跨只按可见边估计。"
+      }
+    },
+    "E-W04":{
+      "name":"基础医学楼",
+      "profile":"wing",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"W",
+          "status":"inferred",
+          "source":"08f / 10f 与校图、uad1_43 比对"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[
+        "设计图2、3类与现导览学院标注位置相反，几何依翼段键，不按旧功能重排。"
+      ],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-W04",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按图纸退层、照片侧向遮阳、分片玻璃、墙脚、立缝、屋面格架",
+      "needs":"端头身份、窗格数、精确高度、檐下退界。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/wings42.json",
+      "V43":{
+        "assignment":"大部件 · 设备庭和端墙",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E-W04",
+        "limits":"机电量和端板疏密按同类暂定，屋架宽跨只按可见边估计。"
+      }
+    },
+    "E-W05":{
+      "name":"理学楼",
+      "profile":"wing",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"S",
+          "status":"observed",
+          "source":"07f / 03f / uad1_43–46"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-W05",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按图纸退层、照片侧向遮阳、分片玻璃、墙脚、立缝、屋面格架",
+      "needs":"端头身份、窗格数、精确高度、檐下退界。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/wings42.json",
+      "V43":{
+        "assignment":"大部件 · 设备庭和端墙",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E-W05",
+        "limits":"机电量和端板疏密按同类暂定，屋架宽跨只按可见边估计。"
+      }
+    },
+    "E-W06":{
+      "name":"理学楼",
+      "profile":"wing",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"S",
+          "status":"observed",
+          "source":"07f / 03f / uad1_43–46"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-W06",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按图纸退层、照片侧向遮阳、分片玻璃、墙脚、立缝、屋面格架",
+      "needs":"端头身份、窗格数、精确高度、檐下退界。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/wings42.json",
+      "V43":{
+        "assignment":"大部件 · 设备庭和端墙",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E-W06",
+        "limits":"机电量和端板疏密按同类暂定，屋架宽跨只按可见边估计。"
+      }
+    },
+    "E-W07":{
+      "name":"工学楼",
+      "profile":"wing",
+      "height":"design_inferred",
+      "evidence":[
+        {
+          "side":"E + courtyards",
+          "status":"inferred",
+          "source":"09f / 37f / uad1_43–46"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-W07",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"design_inferred",
+      "active_parts":"按图纸退层、照片侧向遮阳、分片玻璃、墙脚、立缝、屋面格架",
+      "needs":"端头身份、窗格数、精确高度、檐下退界。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/wings42.json",
+      "V43":{
+        "assignment":"大部件 · 设备庭和端墙",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E-W07",
+        "limits":"机电量和端板疏密按同类暂定，屋架宽跨只按可见边估计。"
+      }
+    },
+    "E-W08":{
+      "name":"工学楼",
+      "profile":"wing",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"E + courtyards",
+          "status":"inferred",
+          "source":"09f / 37f / uad1_43–46"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-W08",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按图纸退层、照片侧向遮阳、分片玻璃、墙脚、立缝、屋面格架",
+      "needs":"端头身份、窗格数、精确高度、檐下退界。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/wings42.json",
+      "V43":{
+        "assignment":"大部件 · 设备庭和端墙",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E-W08",
+        "limits":"机电量和端板疏密按同类暂定，屋架宽跨只按可见边估计。风机随整庭，撤掉V42通用机柜。"
+      }
+    },
+    "E-W09":{
+      "name":"工学楼",
+      "profile":"wing",
+      "height":"reported",
+      "evidence":[
+        {
+          "side":"E + courtyards",
+          "status":"inferred",
+          "source":"09f / 37f / uad1_43–46"
+        }
+      ],
+      "entry":"未绑定",
+      "waiting":[],
+      "model_stage":"部分正式生产",
+      "photos":"",
+      "source_path":"building_profiles.json#E-W09",
+      "profile_width":"see individual foot and roof geometries",
+      "upright":"reported",
+      "active_parts":"按图纸退层、照片侧向遮阳、分片玻璃、墙脚、立缝、屋面格架",
+      "needs":"端头身份、窗格数、精确高度、檐下退界。",
+      "binding":"分向估计，背侧及重复数未测。",
+      "rule_source":"master/wings42.json",
+      "V43":{
+        "assignment":"大部件 · 设备庭和端墙",
+        "library":"assets/library/Architecture_Campus.blend",
+        "source":"LIB43 · E-W09",
+        "limits":"机电量和端板疏密按同类暂定，屋架宽跨只按可见边估计。"
+      }
+    }
+  },
+  "systems":{
+    "H3门洞与西立面":{
+      "stage":"可正式生产",
+      "bound":"43r 和 37f 所见拱口、开口节奏和门栅的外景形式。截面厚度和绝对标高另作推定。"
+    },
+    "H5前场":{
+      "stage":"部分正式生产",
+      "bound":"露骨料、深灰镶带与转角，草坪和栏板有原片。北端、坡度、栏板规格及植床中心是估计。坑底和暗顶不生产。"
+    },
+    "书院及F片标线":{
+      "stage":"部分正式生产",
+      "bound":"按 streets.json，黄色路缘样式和庭院灯按37、38、43、66站。延伸段、字样和固有色不作实测。"
+    },
+    "桥体":{
+      "stage":"部分正式生产",
+      "bound":"BR-03/04/10外形、边构件及分层，推定断面见 work/waters。10个设计桥保留图纸断面，其他按 bridges.json。"
+    },
+    "体育园":{
+      "stage":"部分正式生产",
+      "bound":"九片篮球场与两条街边入口有实景，中心校核 sports27.json。深色路面边止步；未建穿场通路。"
+    },
+    "水岸和植被":{
+      "stage":"部分正式生产",
+      "bound":"水位为相对参考，植被带、种植类型和逐株位置均有推断。见 provisional_cover.json、vegetation.json。"
+    },
+    "BR-17/18过径关系、H5坑底和H4题字墙":{
+      "stage":"无可生成实体",
+      "bound":"保留原资料和定位，不呈现虚构纵断或入口。"
+    },
+    "科研翼及连体":{
+      "stage":"部分正式生产",
+      "bound":"楼号按现导览组团。AC-C00 三层跨廊保留 W 双肢，AC-C01–04 上部连接层级推断，未赋路权。"
+    },
+    "23站廊架":{
+      "stage":"部分正式生产",
+      "bound":"重复折架只表达外形，具体位置及数量为推定，76集合。"
+    }
+  },
+  "stage_definitions":[
+    "可正式生产",
+    "部分正式生产",
+    "仅诊断体量",
+    "无可生成实体"
+  ],
+  "keys_with_components":[
+    "A1",
+    "A2",
+    "C1",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C2",
+    "E-AN",
+    "E-W01",
+    "E-W02",
+    "E-W03",
+    "E-W04",
+    "E-W05",
+    "E-W06",
+    "E-W07",
+    "E-W08",
+    "E-W09",
+    "E0",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "EX-podium",
+    "EX-tower",
+    "F1",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F17",
+    "F2",
+    "F6",
+    "F7",
+    "F8",
+    "G2",
+    "G3",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5-E",
+    "H5-W",
+    "H6",
+    "I1",
+    "S-GATE"
+  ],
+  "native43":{
+    "source":"library43.json",
+    "placements":"placement43.json",
+    "scope":"部分实景核对，归属及限制在放置表。前版stage字段只描述V42基线。"
+  }
+}

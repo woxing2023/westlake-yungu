@@ -1,0 +1,347 @@
+{
+  "schema": "fronts41.rules.v1",
+  "status_legend": {
+    "observed_site": "原片可直接看到外观语汇；方位或未入镜面仍不宣称实测",
+    "inferred_mapping": "原片外观清楚，但与母数据 UID/分翼的绑定为推断"
+  },
+  "materials_new": {
+    "taupe": [0.47, 0.455, 0.415]
+  },
+  "materials_existing": [
+    "limestone",
+    "concrete",
+    "stone",
+    "glazing",
+    "skylight",
+    "silver",
+    "metal",
+    "steel",
+    "top",
+    "warm",
+    "clay",
+    "planting",
+    "ochre",
+    "taupe"
+  ],
+  "buildings": {
+    "H5-W": {
+      "style": "h5_fin_wing",
+      "status": "inferred_mapping",
+      "evidence": [
+        "云谷双片读图_20261216/读片/43f.jpg 左段；站43",
+        "云谷校区-V40/work/facade/facades.json H5-W inferred",
+        "银灰密竖鳍、冷蓝玻璃、浅石基座和大台阶为直接外观；左段→H5-W为暂映射"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "podium_h": 4.42,
+        "glass_zones": [[5.24, 9.52], [9.96, 14.18], [14.62, 19.16]],
+        "band_depth": 0.19,
+        "fin_pitch": 0.54,
+        "fin_width": 0.085,
+        "fin_depth": 0.36,
+        "fin_off": 0.10,
+        "fin_z": [5.12, 19.24],
+        "bay_m": 1.9,
+        "glass_frac": 0.86,
+        "margin": 0.72
+      }
+    },
+    "H5-E": {
+      "style": "h5_stone_frame",
+      "status": "inferred_mapping",
+      "evidence": [
+        "云谷双片读图_20261216/读片/43f.jpg 右段；站43",
+        "云谷校区-V40/work/facade/facades.json H5-E inferred",
+        "暖米白厚石框、两层宽幅蓝灰玻璃、退入玻璃首层；右段→H5-E为暂映射"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "ground_core_inset": 0.72,
+        "ground_h": 4.38,
+        "column_pitch": 5.8,
+        "column_width": 0.56,
+        "column_depth": 0.78,
+        "frame_ledges": [[4.34, 5.08], [8.66, 9.76], [13.72, 15.4]],
+        "ledge_depth": 0.24,
+        "glass_zones": [[5.2, 8.56], [9.88, 13.62]],
+        "margin": 1.38,
+        "module_m": 2.05,
+        "glass_frac": 0.93,
+        "transom_fractions": [0.5]
+      }
+    },
+    "H6": {
+      "style": "h6_lab_bands",
+      "status": "observed_site",
+      "evidence": [
+        "云谷双片读图_20261216/读片/62f.jpg、62l.jpg、62r.jpg",
+        "云谷校区-V40/work/facade/facades.json H6 observed",
+        "冷灰大板转角筒、灰褐水平实带、密竖梃蓝灰带窗、底层深退柱廊"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "ground_core_inset": 0.76,
+        "ground_h": 4.2,
+        "column_pitch": 5.4,
+        "column_width": 0.54,
+        "column_depth": 0.78,
+        "glass_zones": [[5.62, 9.0], [10.48, 13.86], [15.34, 18.62]],
+        "spandrels": [[4.14, 5.62], [9.0, 10.48], [13.86, 15.34], [18.62, 20.0]],
+        "band_depth": 0.17,
+        "margin": 0.92,
+        "module_m": 1.72,
+        "glass_frac": 0.91,
+        "mullion_w": 0.066,
+        "mullion_depth": 0.12,
+        "transom_fractions": [0.5]
+      }
+    },
+    "G2": {
+      "style": "g2_stepped_frames",
+      "status": "observed_site",
+      "evidence": [
+        "云谷双片读图_20261216/读片/68f.jpg 右半",
+        "云谷校区-V40/work/facade/facades.json G2 observed",
+        "浅暖灰逐层凸板框、蓝青带窗、局部炭灰百叶和赭橙竖片；V40参考9F未当实测"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "storeys_visual": 9,
+        "band_depth": 0.25,
+        "band_height": 0.56,
+        "margin": 0.72,
+        "module_m": 4.1,
+        "glass_frac": 0.66,
+        "pier_w": 0.17,
+        "inner_mullions": 2,
+        "mullion_w": 0.055,
+        "mullion_depth": 0.10,
+        "louver_every": 3,
+        "orange_every": 3,
+        "orange_w": 0.22,
+        "orange_depth": 0.19,
+        "ground_slot_every": 2
+      }
+    },
+    "G3": {
+      "style": "g3_screen_cube",
+      "status": "observed_site",
+      "evidence": [
+        "云谷双片读图_20261216/读片/63f.jpg；楼牌为实验动物中心（二期）",
+        "云谷校区-V40/work/facade/facades.json G3 observed",
+        "银白/浅冷灰竖带穿孔屏罩交替、平直顶缘、退入深灰玻璃基座"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "base_h": 3.72,
+        "base_core_inset": 0.68,
+        "base_pitch": 5.2,
+        "base_column_w": 0.50,
+        "base_column_d": 0.72,
+        "screen_z": [3.78, 11.14],
+        "pattern": [[2.35, "silver"], [0.72, "steel"], [1.04, "silver"], [0.46, "taupe"]],
+        "panel_off": 0.055,
+        "seam_pitch": 1.88,
+        "seam_depth": 0.11,
+        "seam_w": 0.055
+      }
+    },
+    "I1": {
+      "style": "i1_sports_enhance",
+      "status": "observed_site",
+      "evidence": [
+        "云谷双片读图_20261216/读片/27f.jpg 场地侧高位斜视、29f.jpg 地面近角",
+        "云谷校区-V40/work/facade/facades.json I1 observed 两行",
+        "保留 massing.gym 的白色双曲屋面/中央开井；按南侧运动场方向补幕墙竖梃、层间平台白带和首层小门"
+      ],
+      "params": {
+        "group": "37 体育馆",
+        "glass_inset": 1.9,
+        "glass_zones": [[6.32, 10.04], [11.04, 19.28]],
+        "mullion_pitch": 1.28,
+        "mullion_w": 0.072,
+        "mullion_depth": 0.13,
+        "transom_z": [8.15, 15.2],
+        "balcony_z": [10.06, 10.96],
+        "balcony_out": 0.92,
+        "balcony_in": 1.72,
+        "rail_h": 1.12,
+        "south_door_pitch": 7.4,
+        "south_door_w": 1.22,
+        "south_door_h": 2.48,
+        "portal_x_frac": [0.265, 0.365],
+        "portal_h": 3.95,
+        "roof_seam_x_pitch": 8.4
+      }
+    },
+    "EX-tower": {
+      "style": "ex_ellipse_tower",
+      "status": "observed_site",
+      "evidence": [
+        "云谷双片读图_20261216/读片/06r.jpg 右下；高空斜视",
+        "云谷校区-V40/work/facade/facades.json EX-tower observed",
+        "椭圆连续玻璃筒、密银竖鳍、若干凸出环箍、金属椭圆格栅冠盖；不写万怡运营品牌"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "fin_pitch": 0.86,
+        "fin_w": 0.14,
+        "fin_depth": 0.26,
+        "fin_off": 0.06,
+        "fin_z": [1.15, 74.92],
+        "ring_z": [8.4, 18.6, 28.8, 39.0, 49.2, 59.4, 68.8],
+        "ring_depth": 0.28,
+        "ring_h": 0.28,
+        "cap_buffer": 1.08,
+        "grille_spacing": 2.55
+      }
+    },
+    "EX-podium": {
+      "style": "ex_green_podium",
+      "status": "inferred_mapping",
+      "evidence": [
+        "云谷双片读图_20261216/读片/06r.jpg 右缘塔脚",
+        "云谷校区-V40/work/facade/facades.json EX-podium inferred",
+        "浅色框架、深灰横带窗、红棕/暖橙檐边、绿化低屋面；局部外观归并EX-podium为位置推断"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "ground_core_inset": 0.66,
+        "ground_h": 4.18,
+        "column_pitch": 5.15,
+        "column_w": 0.50,
+        "column_d": 0.74,
+        "glass_zones": [[1.12, 3.38], [4.86, 7.5]],
+        "margin": 1.05,
+        "module_m": 2.15,
+        "glass_frac": 0.90,
+        "eave_z": [8.36, 9.08],
+        "eave_depth": 0.56,
+        "green_buffer": 0.38
+      }
+    },
+    "C18": {
+      "style": "c18_orange_eaves",
+      "status": "inferred_mapping",
+      "evidence": [
+        "云谷双片读图_20261216/读片/19l.jpg、19r.jpg；站19",
+        "云谷校区-V40/work/facade/facades.json C18 inferred",
+        "橙棕大挑檐及密竖格栅、银灰圆柱、浅灰基座、玻璃带；站目与C18来源组对应为推断"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "core_inset": 0.52,
+        "base_h": 4.48,
+        "glass_z": [4.72, 10.38],
+        "eave_buffer": 1.42,
+        "eave_thick": 0.56,
+        "column_pitch": 6.05,
+        "column_r": 0.29,
+        "column_off": 0.52,
+        "slat_pitch": 0.245,
+        "slat_w": 0.070,
+        "slat_off": 0.12,
+        "slat_depth": 0.27,
+        "slat_z": [4.62, 10.48],
+        "glass_margin": 0.42,
+        "mullion_pitch": 1.72,
+        "shutter_w": 3.2,
+        "shutter_h": 2.55
+      }
+    },
+    "C19": {
+      "style": "c19_glass_pavilion",
+      "status": "inferred_mapping",
+      "evidence": [
+        "云谷双片读图_20261216/读片/23f.jpg、23r.jpg",
+        "云谷校区-V40/work/facade/facades.json C19 inferred",
+        "蓝灰分段大屋盖、落地玻璃、钢竖梃、居中对开门、橙棕竖格栅和银圆柱；UID按来源组暂归"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "core_inset": 0.52,
+        "roof_buffer": 1.34,
+        "roof_thick": 0.46,
+        "roof_seam_pitch": 3.05,
+        "glass_z": [0.08, 5.98],
+        "mullion_pitch": 1.62,
+        "mullion_w": 0.066,
+        "mullion_depth": 0.11,
+        "transom_z": [3.28, 4.78],
+        "slat_zones": [[0.025, 0.27], [0.77, 0.975]],
+        "slat_pitch": 0.235,
+        "slat_w": 0.066,
+        "slat_depth": 0.24,
+        "slat_z": [0.34, 5.12],
+        "corner_pier": 0.78,
+        "column_pitch": 6.3,
+        "column_r": 0.275,
+        "column_off": 0.58,
+        "door_w": 3.72,
+        "door_h": 3.02
+      }
+    },
+    "C16": {
+      "style": "c16_low_activity",
+      "status": "inferred_mapping",
+      "evidence": [
+        "云谷双片读图_20261216/读片/19f.jpg；站19",
+        "云谷校区-V40/work/facade/facades.json C16 inferred",
+        "暖橙大檐底、银灰圆柱、浅石中横带、上下玻璃界面、橙棕竖格栅；UID按来源组暂归"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "simplify": 0.16,
+        "core_inset": 0.48,
+        "roof_buffer": 1.38,
+        "roof_thick": 0.56,
+        "roof_seam_pitch": 2.75,
+        "glass_lower_z": [0.10, 2.68],
+        "glass_upper_z": [4.28, 5.94],
+        "fascia_z": [2.72, 4.24],
+        "fascia_out": 0.18,
+        "fascia_in": 0.20,
+        "panel_seam_pitch": 1.85,
+        "lower_mullion_pitch": 1.74,
+        "upper_mullion_pitch": 1.56,
+        "mullion_w": 0.066,
+        "mullion_depth": 0.11,
+        "lower_screen_zones": [[0.045, 0.18]],
+        "upper_screen_zones": [[0.20, 0.42]],
+        "slat_pitch": 0.238,
+        "slat_w": 0.066,
+        "slat_depth": 0.24,
+        "column_pitch": 7.25,
+        "column_r": 0.285,
+        "column_off": 0.56,
+        "door_w": 3.55,
+        "door_h": 2.48
+      }
+    },
+    "H2": {
+      "style": "h2_stepped_college",
+      "status": "observed_site",
+      "evidence": [
+        "云谷双片读图_20261216/读片/38f.jpg 右侧 H2墙端牌、38r.jpg 反向、37f.jpg 高位斜视",
+        "云谷校区-V40/work/facade/facades.json H2 observed",
+        "暖白水平挑板、蓝灰带窗、深灰竖梃/局部百叶、退台绿化与白屋顶；阶梯锚点沿用母数据step_run_anchors_px"
+      ],
+      "params": {
+        "group": "40 普通楼与组团",
+        "storeys_visual": 7,
+        "inset": 0.42,
+        "slab_h": 0.80,
+        "pier_pitch": 4.15,
+        "pier_w": 0.56,
+        "pier_depth": 0.48,
+        "mullion_pitch": 1.04,
+        "mullion_w": 0.058,
+        "mullion_depth": 0.10,
+        "accent_pier_every": 3,
+        "roof_green_inset": 2.15,
+        "terrace_green_inset": 0.72
+      }
+    }
+  }
+}

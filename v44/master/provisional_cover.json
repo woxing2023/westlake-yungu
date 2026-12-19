@@ -1,0 +1,19 @@
+{
+  "source_classes_m2":{
+    "C-change":0.0,
+    "C-interface":0.0,
+    "C-roof":0.0,
+    "C-crown":286.379,
+    "B-green":0.0,
+    "D-green":138.647,
+    "C-shadow":346.115,
+    "B-edge":0.0,
+    "D-edge":0.0,
+    "A-review":186.009,
+    "B-light":0.0,
+    "C-seams":0.0
+  },
+  "area_m2":34665.642793409395,
+  "source":"V41 估计植被带及V42 23站场地局部。旧待核仍需实证。",
+  "policy":"原始待核地表仍待分解。按证据支持的种植环境显示，可关闭。"
+}

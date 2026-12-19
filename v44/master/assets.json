@@ -1,0 +1,157 @@
+{
+  "library":"../云谷校区-V38/assets/components.blend",
+  "sha256":"139de80367bf0b5988451fd07b2350f5d03f0ff426a89a8f41ad6114be6e5c05",
+  "manifest":"..\\云谷校区-V38\\assets\\components.json",
+  "standalone":[
+    {
+      "donor":"H3.parts",
+      "lookup":"V30 · H3 · 挑廊、庭院与屋面",
+      "target":"H3",
+      "faces":1072,
+      "fit":"以BL-H3-F及独立檐口、门洞复核缩放，旧原点不迁移。斜屋面和门洞仅部分可用。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"H3.shell",
+      "lookup":"V30 · H3 · 陶黄弧口与通廊",
+      "target":"H3",
+      "faces":105494,
+      "fit":"以BL-H3-F及独立檐口、门洞复核缩放，旧原点不迁移。斜屋面和门洞仅部分可用。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"H4.parts",
+      "lookup":"V30 · H4 · 斜檐、庭院与屋面",
+      "target":"H4",
+      "faces":1650,
+      "fit":"以BL-H4-F及独立檐口、门洞复核缩放，旧原点不迁移。斜屋面和门洞仅部分可用。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"H4.shell",
+      "lookup":"V30 · H4 · 退台与琥珀窗框",
+      "target":"H4",
+      "faces":44138,
+      "fit":"以BL-H4-F及独立檐口、门洞复核缩放，旧原点不迁移。斜屋面和门洞仅部分可用。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.canopy_mid0.木",
+      "lookup":"28 | bend_island 056 木",
+      "target":"vegetation",
+      "faces":763,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.canopy_mid0.冠",
+      "lookup":"28 | bend_island 056 冠",
+      "target":"vegetation",
+      "faces":88560,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.canopy_tall1.木",
+      "lookup":"28 | research_front 017 木",
+      "target":"vegetation",
+      "faces":763,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.canopy_tall1.冠",
+      "lookup":"28 | research_front 017 冠",
+      "target":"vegetation",
+      "faces":88560,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.columnar1.木",
+      "lookup":"28 | front_garden 123 木",
+      "target":"vegetation",
+      "faces":763,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.columnar1.冠",
+      "lookup":"28 | front_garden 123 冠",
+      "target":"vegetation",
+      "faces":88560,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.understory0.木",
+      "lookup":"28 | bend_island 088 木",
+      "target":"vegetation",
+      "faces":763,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.understory0.冠",
+      "lookup":"28 | bend_island 088 冠",
+      "target":"vegetation",
+      "faces":88560,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.canopy_mid1.木",
+      "lookup":"28 | bend_island 043 木",
+      "target":"vegetation",
+      "faces":763,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.canopy_mid1.冠",
+      "lookup":"28 | bend_island 043 冠",
+      "target":"vegetation",
+      "faces":88560,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.understory1.木",
+      "lookup":"28 | canteen_west 104 木",
+      "target":"vegetation",
+      "faces":763,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    },
+    {
+      "donor":"tree.understory1.冠",
+      "lookup":"28 | canteen_west 104 冠",
+      "target":"vegetation",
+      "faces":88560,
+      "fit":"树群轮廓下候选实例，物种、冠幅、位置须另核。",
+      "reuse":"candidate only, no coordinates copied"
+    }
+  ],
+  "source_rules":{
+    "H3/H4 独立件":"../云谷校区-V38/src/academy.py",
+    "塔楼模数":"../云谷校区-V38/src/towers.py",
+    "色板供小样":"../云谷校区-V38/src/palette.py",
+    "地面曲线":"../云谷校区-V38/src/prepare.py"
+  },
+  "legacy":{
+    "V37.1":"仅作后续候选资产库，不导入整体和地面。",
+    "unverified":[
+      "图书馆塔和台地",
+      "会堂柱廊",
+      "其他桥型与酒店冠部"
+    ]
+  },
+  "geometry_review":"本轮只检查现有资产登记与文件哈希，未打开或验收旧模型。",
+  "reuse":{
+    "H3":"V38 academy.make 只按门洞和层段重建，旧 H3.shell/parts 不整装",
+    "H4":"仅 H4.shell 独立网格，保留局部原点；旧庭院件和题字不导入",
+    "F6 F7 F8":"V38 towers.tower 按逐座原点与实高参数，限三座",
+    "trees":"本轮不实例化；保留16个条目与原始哈希"
+  },
+  "current_scope":"V40 input references only, geometry read-back in checks/"
+}

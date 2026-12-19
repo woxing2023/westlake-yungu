@@ -1,0 +1,774 @@
+{
+  "schema": "housing42.exterior.v1",
+  "group": "46 住宅与生活配套 · V42",
+  "units": "米；V41/V42 本地坐标，X 向东、Y 向北、Z 向上；z=0 为道路相对零点。",
+  "scope": "只接管 F1、F2、F10、F12、F13、F14、C1、H1。F6–F8、F11、F15、F17 等已升级主体不接管；其余未核 C/D 键返回 False。",
+  "evidence_policy": {
+    "direct": "可在原片普通透视或已核母数据中直接辨认的轮廓、层带、窗型、橙框、退台关系。",
+    "inferred": "由已核母数据轮廓、报告层数/总高与同型可见面外推的规则；逐项在 estimated_boundaries 写明。",
+    "unknown": "具体门窗数、入口位置、不可见立面、室内、逐层标高、柱网和屋面设备真实位置不声称已知。"
+  },
+  "materials_existing": [
+    "limestone", "concrete", "glazing", "skylight", "silver", "metal", "steel",
+    "clay", "ochre", "warm", "top", "stone", "planting", "taupe"
+  ],
+  "materials_new": {},
+  "geometry_contract": {
+    "input": "build(book, id, p, g, Z) 使用 V41/V42 master 的楼脚/基底轮廓 g 与 building_profiles 的层数、诊断总高。",
+    "meshes": "每个材质/部件聚合成一个 MeshBook 条目；不使用贴图、照片平面、灯具、地面或旧场景整体。",
+    "orientation": "矩形塔楼长边与短端由轮廓外环方向自动识别；H1、C1 沿实际多边形边界生成。"
+  },
+  "buildings": {
+    "F1": {
+      "style": "ribbon_slab",
+      "identity": "F1 · 教师周转公寓（V39 buildings.json；N-B10）",
+      "input_geometry": "BL-F1-F / BL-F1-R；bounds (-713.741,-54.861,-640.493,-38.938) m，约 73.2×15.9 m。",
+      "evidence_status": {
+        "plan": "已核母数据轮廓，status=inferred；本模块不移动轮廓。",
+        "height": "报告 11F、38.7 m（V38/source/raw/zjj_web3249_eia_047ef359.pdf p.49 表2-14 行4），非实测。",
+        "ground": "报告首层架空；净高3.52 m为可逆诊断值，范围2.8–4.4 m。",
+        "facade": "北/面向66侧依据V38/ref/66.jpg及V39 ground observation：连续白色水平板、深色退入开间、浅灰端墙、屋顶分段凸起；窗数和挑出深度未量。"
+      },
+      "view_sources": [
+        {
+          "file": "云谷校区-V38/ref/66.jpg",
+          "local": "画面中部偏左长板公寓；V39投影记录中心对约(785,256)-(786,76) px。",
+          "date": "未知（720云场景66）",
+          "supports": "长板比例、水平楼板带、白色实墙/深色凹廊节奏、屋顶分段。"
+        },
+        {
+          "file": "云谷校区-V39/ref/c66.jpg",
+          "local": "66站反向/邻近压缩视图，住宅组团中部长条板楼。",
+          "date": "未知",
+          "supports": "复核连续水平阳台与端墙关系；不用于量测。"
+        },
+        {
+          "file": "云谷校区-V41/master/building_profiles.json",
+          "local": "key=F1；height_source、pilotis、facades[1]、north_mass。",
+          "date": "母数据2026-12-17整理；报告日期见原PDF",
+          "supports": "11F/38.7m、首层架空候选、north_mass.family=ribbons、reveal_display_m=0.88。"
+        }
+      ],
+      "estimated_boundaries": [
+        "开间步距3.45 m、窗宽占比、玻璃分格、竖梃数量均为外观估计，不是逐窗测绘。",
+        "仅确认面向66之侧的水平板/深色凹廊语法；南侧、山墙细部采用同型保守代理。",
+        "首层柱位、门厅范围、入口位置和屋顶3处机房的真实位置/高度为可撤销估计。",
+        "围护标高取相对道路0；翘曲、台阶和真实首层地坪未测。"
+      ],
+      "untreated_faces": [
+        "全部室内、真实门扇、楼牌、首层各入口定位、真实柱网、立面照明、管线与屋面设备型号。",
+        "不可见南立面与两端山墙的逐窗开法未单独核实。"
+      ],
+      "historical_assets": [
+        {
+          "id": "V37.1 Studio / 1WALL_north_v10_f01_main_shell__residence_white_inorganic_morta",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "旧坐标(约-403,157)与当前母数据不一致；不导入网格。提取白色大面、连续楼板与凹窗的生成语法到当前BL-F1-F重新参数化。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f01_main_glazing__residence_recessed_glass ; CAMPUS_north_v10_f01_main_mullions__residence_grey_frame",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "回收凹入深色玻璃与灰框的层次关系；开间数和分格重算，不复制旧网格。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f01_main_roof_finish__roof_gravel ; CAMPUS_north_v10_f01_main_roof_rim__residence_white_inorganic_m ; CAMPUS_north_v10_f01_main_roof_service_core__residence_white_in",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "C",
+          "decision": "仅作浅灰屋面、女儿墙和分段机房的观感参考；真实位置与尺寸不足以复用，按当前母数据轮廓重建屋顶收边并以估计定位少量机房。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f01_main_stilt_columns__residence_white_inorga ; *_stilt_core ; *_stilt_soffit",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "D",
+          "decision": "旧柱网、柱数与架空核旧位置不满足当前证据，不迁入；当前只在首层按报告架空候选布置可逆柱列与内退门厅。"
+        }
+      ],
+      "core_inset_m": 0.62,
+      "long_side_min_m": 25.0,
+      "pilotis_lobby_inset_m": 2.05,
+      "pilotis_column_pitch_m": 6.4,
+      "pilotis_column_radius_m": 0.34,
+      "long_margin_m": 1.25,
+      "bay_pitch_m": 3.45,
+      "balcony_period": 6,
+      "balcony_offsets": [1, 2, 4, 5],
+      "balcony_width_fraction": 0.62,
+      "balcony_outer_offset_m": -0.02,
+      "balcony_rail_height_m": 1.08,
+      "end_margin_m": 0.8,
+      "end_window_pitch_m": 4.0,
+      "end_window_width_fraction": 0.30,
+      "parapet_height_m": 0.58,
+      "parapet_width_m": 0.28,
+      "roof_cores": [
+        {"u0": 0.20, "u1": 0.31, "v0": 0.24, "v1": 0.76, "height_m": 2.10},
+        {"u0": 0.45, "u1": 0.57, "v0": 0.18, "v1": 0.70, "height_m": 1.65},
+        {"u0": 0.73, "u1": 0.86, "v0": 0.27, "v1": 0.80, "height_m": 2.25}
+      ]
+    },
+    "F2": {
+      "style": "ribbon_slab",
+      "identity": "F2 · 教师周转公寓（V39 buildings.json；N-B12）",
+      "input_geometry": "BL-F2-F / BL-F2-R；bounds (-706.462,-112.186,-645.497,-96.262) m，约 61.0×15.9 m。",
+      "evidence_status": {
+        "plan": "已核母数据轮廓，status=inferred；本模块不移动轮廓。",
+        "height": "报告 11F、38.0 m（PDF p.49 表2-14 行5），非实测。",
+        "ground": "报告首层架空；诊断净高3.45 m，范围2.8–4.4 m。",
+        "facade": "V38/ref/66.jpg 中部偏右同型长板；连续水平板、深色退入开间、白色实墙。较短于F1，不复制F1的段数。"
+      },
+      "view_sources": [
+        {
+          "file": "云谷校区-V38/ref/66.jpg",
+          "local": "画面中部偏右、F1后侧长板公寓；V39投影中心对约(613,216)-(611,52) px。",
+          "date": "未知（场景66）",
+          "supports": "较短长板比例、水平楼板、深色凹廊。"
+        },
+        {
+          "file": "云谷校区-V41/work/66.jpg",
+          "local": "66站原图同内容1120×550副本，中部住宅长板。",
+          "date": "未知",
+          "supports": "人工放大复核板楼正面与端墙关系。"
+        },
+        {
+          "file": "云谷校区-V41/master/building_profiles.json",
+          "local": "key=F2；height_source、pilotis、facades[1]、north_mass。",
+          "date": "母数据2026-12-17整理",
+          "supports": "11F/38.0m、首层架空候选、ribbons与0.88m模态凹廊显示深度。"
+        }
+      ],
+      "estimated_boundaries": [
+        "开间数、窗占比、阳台间隔为外观估计；不将F1格数等比缩放为实测。",
+        "背侧与端墙采用同型保守代理；入口、柱网与屋顶机房位置未知。"
+      ],
+      "untreated_faces": [
+        "室内、真实入口、门牌、柱网、屋顶设备细部、不可见南侧与端墙逐窗。"
+      ],
+      "historical_assets": [
+        {
+          "id": "V37.1 Studio / 1WALL_north_v10_f02_main_shell__residence_white_inorganic_morta",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "仅回收白色板楼与凹廊生成语法；旧位置/长边段数不代表当前F2，重新参数化。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f02_main_glazing__residence_recessed_glass ; CAMPUS_north_v10_f02_main_mullions__residence_grey_frame",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "回收窗/竖梃层次，数量按61m当前轮廓重算。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f02_main_roof_finish__roof_gravel ; *_roof_rim ; *_roof_service_core",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "C",
+          "decision": "只作屋顶观感参考；按当前轮廓重出女儿墙与屋面，机房位置只是估计。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f02_main_stilt_columns__residence_white_inorga ; *_stilt_core ; *_stilt_soffit",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "D",
+          "decision": "旧柱列/门厅范围不迁入；当前采用报告架空候选的可逆柱列。"
+        }
+      ],
+      "core_inset_m": 0.62,
+      "long_side_min_m": 25.0,
+      "pilotis_lobby_inset_m": 2.00,
+      "pilotis_column_pitch_m": 6.2,
+      "pilotis_column_radius_m": 0.34,
+      "long_margin_m": 1.20,
+      "bay_pitch_m": 3.35,
+      "balcony_period": 6,
+      "balcony_offsets": [1, 2, 4, 5],
+      "balcony_width_fraction": 0.62,
+      "balcony_outer_offset_m": -0.02,
+      "balcony_rail_height_m": 1.08,
+      "end_margin_m": 0.8,
+      "end_window_pitch_m": 4.0,
+      "end_window_width_fraction": 0.30,
+      "parapet_height_m": 0.58,
+      "parapet_width_m": 0.28,
+      "roof_cores": [
+        {"u0": 0.15, "u1": 0.29, "v0": 0.24, "v1": 0.77, "height_m": 2.15},
+        {"u0": 0.44, "u1": 0.58, "v0": 0.20, "v1": 0.72, "height_m": 1.60},
+        {"u0": 0.76, "u1": 0.88, "v0": 0.28, "v1": 0.82, "height_m": 1.95}
+      ]
+    },
+    "F10": {
+      "style": "postdoc_slab",
+      "identity": "F10 · 博士后公寓（V39 buildings.json；N-B06）",
+      "input_geometry": "BL-F10-F / BL-F10-R；bounds (-722.385,37.495,-670.065,53.418) m，约 52.3×15.9 m。",
+      "evidence_status": {
+        "plan": "已核母数据轮廓，status=inferred。",
+        "height": "报告 15F、48.85 m（PDF p.49 表2-14 行8），非实测。",
+        "ground": "首层门厅、服务、设备与架空并存；本模块不把整层画成敞开，只做强退入首层界面。",
+        "facade": "北/面向66侧据V38/ref/66.jpg及母数据：双实墙竖带、中段深色通长窗带、白色深窗、水平阳台、屋顶机房分列；开间未数出。"
+      },
+      "view_sources": [
+        {
+          "file": "云谷校区-V38/ref/66.jpg",
+          "local": "中部偏右较高的浅灰白塔楼；V39投影记录约(1184,320)-(1196,68) px。",
+          "date": "未知（场景66）",
+          "supports": "双白实墙竖带与中段深色竖向窗带的总体关系、屋面分段。"
+        },
+        {
+          "file": "云谷校区-V40/work/facade/crops/06l_C_F_residential_zoom.jpg",
+          "local": "06l裁图中央/右侧高白塔与橙色点窗楼；可见白色竖向体量与深色窗列交替。",
+          "date": "未知（06l）",
+          "supports": "复核白色大面、深窗/阳台阴影和屋顶机房分列；因距离不用于量测。"
+        },
+        {
+          "file": "云谷校区-V41/master/building_profiles.json",
+          "local": "key=F10；height_source、pilotis、facades[1]。",
+          "date": "母数据2026-12-17整理",
+          "supports": "15F/48.85m、首层混合门厅/服务/架空、双实墙竖带与深色中段。"
+        }
+      ],
+      "estimated_boundaries": [
+        "双实墙竖带的宽度比例、中段玻璃带宽、外侧阳台数均为外观估计。",
+        "未确认首层各段门厅/架空边界，故不切空洞；首层用内退深色界面代理。",
+        "四组屋面机房的真实数量、位置、高度与设备仅为估计观感，不作为竣工设备。"
+      ],
+      "untreated_faces": [
+        "室内、首层具体架空范围与柱网、入口定位、不可见南/端立面逐窗、屋面设备型号与管线。"
+      ],
+      "historical_assets": [
+        {
+          "id": "V37.1 Studio / 1WALL_north_v10_f10_main_shell__residence_white_inorganic_morta",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "旧主壳位置和比例不进场景；拆取其双实墙竖带与凹窗层级，按当前52.3×15.9m轮廓重做。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f10_main_glazing__residence_recessed_glass ; CAMPUS_north_v10_f10_main_mullions__residence_grey_frame",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "深色竖向玻璃带和灰框的层次可回收；格数、宽度与高度按当前母数据重算。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f10_main_roof_finish__roof_gravel ; *_roof_rim ; *_roof_service_core",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "C",
+          "decision": "作为屋面灰面、白收边和分段机房外观参考；重新生成位置估计的少量聚合体。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f10_main_stilt_columns__residence_white_inorga ; *_stilt_core ; *_stilt_soffit",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "D",
+          "decision": "旧首层架空/柱网定位不足以证明当前混合门厅分区，不迁入。"
+        }
+      ],
+      "core_inset_m": 0.66,
+      "long_side_min_m": 25.0,
+      "ground_margin_m": 0.85,
+      "ground_sill_m": 0.55,
+      "center_glass_span": [0.34, 0.66],
+      "pier_spans": [[0.20, 0.33], [0.67, 0.80]],
+      "outer_wings": [[0.065, 0.19], [0.82, 0.935]],
+      "wing_bay_count": 2,
+      "center_mullions": [0.3333, 0.6667],
+      "wing_balcony_width_fraction": 0.80,
+      "balcony_outer_offset_m": -0.03,
+      "balcony_rail_height_m": 1.08,
+      "end_margin_m": 0.85,
+      "end_window_pitch_m": 3.9,
+      "end_window_width_fraction": 0.34,
+      "parapet_height_m": 0.58,
+      "parapet_width_m": 0.28,
+      "roof_cores": [
+        {"u0": 0.11, "u1": 0.25, "v0": 0.22, "v1": 0.78, "height_m": 2.25, "mechanical": true},
+        {"u0": 0.30, "u1": 0.44, "v0": 0.28, "v1": 0.82, "height_m": 1.55, "mechanical": false},
+        {"u0": 0.50, "u1": 0.65, "v0": 0.20, "v1": 0.76, "height_m": 2.10, "mechanical": true},
+        {"u0": 0.73, "u1": 0.89, "v0": 0.24, "v1": 0.80, "height_m": 1.70, "mechanical": true}
+      ]
+    },
+    "F12": {
+      "style": "orange_balcony_tower",
+      "identity": "F12 · 研究生公寓（V39 buildings.json；N-B01）",
+      "input_geometry": "BL-F12-F / BL-F12-R；bounds (-792.903,141.680,-742.403,157.603) m，约 50.5×15.9 m。",
+      "evidence_status": {
+        "plan": "已核母数据轮廓，status=inferred。",
+        "height": "报告 16F、53.55 m（PDF p.49 表2-14 行9），非实测。",
+        "ground": "首层含门厅、服务、无障碍公寓与局部架空；具体位置未知，不切空洞。",
+        "facade": "V38/ref/66.jpg右前高层、V39/V40立面记录：白色山墙与中央外凸竖核，深灰/白水平板逐层挑出，黄橙竖片成对形成阳台框，深色凹阳台；窗数/挑出深度未量。"
+      },
+      "view_sources": [
+        {
+          "file": "云谷校区-V38/ref/66.jpg",
+          "local": "右侧前景高层，约画面x=1040–1360 px；可见白色中央竖核、深色凹阳台与黄橙竖框。",
+          "date": "未知（场景66）",
+          "supports": "橙框成对、白色凸核、端部阳台叠置、水平楼板逐层挑出。"
+        },
+        {
+          "file": "云谷校区-V41/work/66.jpg",
+          "local": "同一站点1120×550副本，右侧高层近景。",
+          "date": "未知",
+          "supports": "检查橙框与白墙/深灰凹面关系及顶部轮廓。"
+        },
+        {
+          "file": "云谷校区-V40/work/facade/crops/06l_C_F_residential_zoom.jpg",
+          "local": "06l裁图左侧/后侧住宅组团，可见白色竖核、橙色窗套与深色阳台。",
+          "date": "未知（06l）",
+          "supports": "不同站位复核同型橙框/白墙/阳台语法；不将不同楼逐栋混配。"
+        },
+        {
+          "file": "云谷校区-V41/master/building_profiles.json",
+          "local": "key=F12；height_source、facades[1]、outside_evidence。",
+          "date": "母数据2026-12-17整理",
+          "supports": "16F/53.55m、首层混合功能、中央凸核、成对黄橙竖片与转角阳台。"
+        }
+      ],
+      "estimated_boundaries": [
+        "成对黄橙竖片位置、对数、每层横橙框、阳台开间数为外观估计；不是逐窗竣工图。",
+        "仅面向66侧可直接读；背侧与端部按同型结构语法做保守代理，端部黄橙收边明示为推断。",
+        "中央白核在背侧也采用对应凸核代理，实际背面凸出范围未知。",
+        "首层具体架空/无障碍公寓/门厅分区未知，仅以玻璃界面和白色基底表达。",
+        "屋顶两组机房为估计外观，位置/高度/设备未核。"
+      ],
+      "untreated_faces": [
+        "室内、真实入口与首层分区、逐窗门窗数量与开启、不可见侧逐层变化、屋面设备型号。"
+      ],
+      "historical_assets": [
+        {
+          "id": "V37.1 Studio / 1WALL_north_v10_f12_main_shell__residence_white_inorganic_morta",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "旧壳位置和段数不作为现实依据；只提取白墙/山墙+凹廊语法，按当前50.5×15.9m、16F重新生成。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f12_main_glazing__residence_recessed_glass ; CAMPUS_north_v10_f12_main_mullions__residence_grey_frame",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "回收深色退台窗与灰框层次；分格数按当前轮廓重算。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f12_main_roof_finish__roof_gravel ; *_roof_rim ; *_roof_service_core",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "C",
+          "decision": "仅作屋面浅灰完成面、女儿墙和设备罩观感参考；不导入旧网格或旧位置。"
+        },
+        {
+          "id": "V37.1 Studio / V37.1 base housing_v10_a_1_* / 橙铜竖片类资产（若作外观对照）",
+          "source_index": "V37.1 Studio base/material index，未见与F12唯一绑定，仅作类别参考",
+          "processing": "C",
+          "decision": "未能将旧橙框组件与当前F12唯一绑定，故不复制；按66实景重新以ochre/clay材质规则生成。"
+        }
+      ],
+      "core_inset_m": 0.72,
+      "long_side_min_m": 25.0,
+      "long_bay_span": [0.075, 0.925],
+      "long_bays": 10,
+      "pane_width_fraction": 0.72,
+      "balcony_bays": [0, 1, 8, 9],
+      "balcony_width_fraction": 0.68,
+      "balcony_outer_offset_m": -0.01,
+      "balcony_rail_height_m": 1.08,
+      "fin_pairs": [
+        [0.095, 0.155], [0.245, 0.305], [0.335, 0.395],
+        [0.615, 0.675], [0.705, 0.765], [0.835, 0.895]
+      ],
+      "fin_width_m": 0.24,
+      "fin_depth_m": 0.50,
+      "orange_transoms": true,
+      "central_core_span": [0.445, 0.575],
+      "central_core_protrusion_m": 0.70,
+      "central_core_overrun_m": 0.35,
+      "core_slot_width_m": 0.90,
+      "end_margin_m": 0.8,
+      "end_window_pitch_m": 3.8,
+      "end_window_width_fraction": 0.24,
+      "end_accent_depth_m": 0.28,
+      "parapet_height_m": 0.58,
+      "parapet_width_m": 0.28,
+      "roof_cores": [
+        {"u0": 0.10, "u1": 0.26, "v0": 0.26, "v1": 0.76, "height_m": 1.85},
+        {"u0": 0.72, "u1": 0.88, "v0": 0.28, "v1": 0.78, "height_m": 1.65}
+      ]
+    },
+    "F13": {
+      "style": "orange_balcony_tower",
+      "identity": "F13 · 研究生公寓（V39 buildings.json；N-B03）",
+      "input_geometry": "BL-F13-F / BL-F13-R；bounds (-739.218,107.103,-688.263,123.027) m，约 51.0×15.9 m。",
+      "evidence_status": {
+        "plan": "已核母数据轮廓，status=inferred。",
+        "height": "报告 16F、53.55 m（PDF p.49 表2-14 行9），非实测。",
+        "ground": "首层含门厅、服务、无障碍公寓与局部架空；位置未定。",
+        "facade": "与F12同型且母数据记录同一组黄橙成对竖片/白色山墙/中央凸核；本站位未单独读到F13牌，面向66侧按同型比例，背侧为代理。"
+      },
+      "view_sources": [
+        {
+          "file": "云谷校区-V38/ref/66.jpg",
+          "local": "右侧住宅组团中段/后段，与前景橙框塔同型；V39投影约(1558,376)-(1585,75) px。",
+          "date": "未知（场景66）",
+          "supports": "同型橙框塔的白色凸核、凹阳台、成对竖片和水平楼板。"
+        },
+        {
+          "file": "云谷校区-V40/work/facade/crops/06l_C_F_residential_zoom.jpg",
+          "local": "06l裁图住宅组团中部，俯看同型白/橙住宅塔顶及侧立面。",
+          "date": "未知（06l）",
+          "supports": "复核同型风格与屋顶收边，不据此断言逐窗归属。"
+        },
+        {
+          "file": "云谷校区-V41/master/building_profiles.json",
+          "local": "key=F13；height_source、facades[1]。",
+          "date": "母数据2026-12-17整理",
+          "supports": "16F/53.55m、同型立面语法、中央凸核与转角阳台。"
+        }
+      ],
+      "estimated_boundaries": [
+        "与F12共享设计语言，但开间数、橙框位置和阳台数按当前51.0m轮廓重算，未逐窗实测。",
+        "朝向66的可见面为有据同型代理；背侧与两端逐层差异未知。",
+        "首层分区、入口、屋顶机房位置均未知。"
+      ],
+      "untreated_faces": [
+        "室内、入口、首层分区、不可见侧逐窗、真实设备与管线。"
+      ],
+      "historical_assets": [
+        {
+          "id": "V37.1 Studio / 1WALL_north_v10_f13_main_shell__residence_white_inorganic_morta",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "旧坐标与段数不作为当前依据；以当前轮廓和16F重新参数化白墙/凹廊语法。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f13_main_glazing__residence_recessed_glass ; CAMPUS_north_v10_f13_main_mullions__residence_grey_frame",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "窗/框层次可回收，数量与位置重算。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f13_main_roof_finish__roof_gravel ; *_roof_rim ; *_roof_service_core",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "C",
+          "decision": "仅作屋面观感参考，重新生成简化屋顶及估计机房。"
+        },
+        {
+          "id": "V37.1 Studio / V37.1 base housing_v10_a_* 类橙框/阳台组件（未与F13唯一绑定）",
+          "source_index": "V37.1 Studio base/material index",
+          "processing": "C",
+          "decision": "不能确认具体旧对象属于F13，不直接复用；由当前实景语法生成。"
+        }
+      ],
+      "core_inset_m": 0.72,
+      "long_side_min_m": 25.0,
+      "long_bay_span": [0.075, 0.925],
+      "long_bays": 10,
+      "pane_width_fraction": 0.72,
+      "balcony_bays": [0, 1, 8, 9],
+      "balcony_width_fraction": 0.68,
+      "balcony_outer_offset_m": -0.01,
+      "balcony_rail_height_m": 1.08,
+      "fin_pairs": [
+        [0.095, 0.155], [0.245, 0.305], [0.335, 0.395],
+        [0.615, 0.675], [0.705, 0.765], [0.835, 0.895]
+      ],
+      "fin_width_m": 0.24,
+      "fin_depth_m": 0.50,
+      "orange_transoms": true,
+      "central_core_span": [0.455, 0.585],
+      "central_core_protrusion_m": 0.70,
+      "central_core_overrun_m": 0.35,
+      "core_slot_width_m": 0.90,
+      "end_margin_m": 0.8,
+      "end_window_pitch_m": 3.8,
+      "end_window_width_fraction": 0.24,
+      "end_accent_depth_m": 0.28,
+      "parapet_height_m": 0.58,
+      "parapet_width_m": 0.28,
+      "roof_cores": [
+        {"u0": 0.11, "u1": 0.27, "v0": 0.26, "v1": 0.76, "height_m": 1.80},
+        {"u0": 0.71, "u1": 0.88, "v0": 0.28, "v1": 0.78, "height_m": 1.70}
+      ]
+    },
+    "F14": {
+      "style": "orange_balcony_tower",
+      "identity": "F14 · 研究生公寓（V39 buildings.json；N-B02）",
+      "input_geometry": "BL-F14-F / BL-F14-R；bounds (-689.173,143.954,-638.673,159.878) m，约 50.5×15.9 m。",
+      "evidence_status": {
+        "plan": "已核母数据轮廓，status=inferred。",
+        "height": "报告 16F、53.55 m（PDF p.49 表2-14 行9），非实测。",
+        "ground": "首层门厅/服务/无障碍公寓/局部架空混合，具体边界未知。",
+        "facade": "与F12/F13同型；66站可见白色凸核、橙黄成对竖片、深色凹阳台与水平板，背面及端部细部未核实。"
+      },
+      "view_sources": [
+        {
+          "file": "云谷校区-V38/ref/66.jpg",
+          "local": "右侧住宅组团后段，同型橙框塔；V39投影约(1599,479)-(1631,135) px。",
+          "date": "未知（场景66）",
+          "supports": "白核/橙框/凹阳台同型关系和高层比例。"
+        },
+        {
+          "file": "云谷校区-V40/work/facade/crops/06l_C_F_residential_zoom.jpg",
+          "local": "06l裁图右上方白/橙住宅塔，与66视角互补。",
+          "date": "未知（06l）",
+          "supports": "侧面白色墙体和屋顶体量复核；不据此分配逐窗。"
+        },
+        {
+          "file": "云谷校区-V41/master/building_profiles.json",
+          "local": "key=F14；height_source、facades[1]。",
+          "date": "母数据2026-12-17整理",
+          "supports": "16F/53.55m、同型立面、中央凸核及转角阳台。"
+        }
+      ],
+      "estimated_boundaries": [
+        "逐窗、橙框位置和阳台转回深度均按同型估计；未把F12格数硬拷贝，按当前50.5m轮廓布置。",
+        "可见侧外侧细部推断，不可见南/端侧仅保守代理。",
+        "首层各区与屋顶设备未知。"
+      ],
+      "untreated_faces": [
+        "室内、真实入口/首层分区、不可见侧逐窗、设备细部。"
+      ],
+      "historical_assets": [
+        {
+          "id": "V37.1 Studio / 1WALL_north_v10_f14_main_shell__residence_white_inorganic_morta",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "只提取白色山墙/凸核/凹廊语汇，旧位置网格丢弃，按当前轮廓重做。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f14_main_glazing__residence_recessed_glass ; CAMPUS_north_v10_f14_main_mullions__residence_grey_frame",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "B",
+          "decision": "回收玻璃退入/灰竖梃层次，数量按当前轮廓重算。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_north_v10_f14_main_roof_finish__roof_gravel ; *_roof_rim ; *_roof_service_core",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "C",
+          "decision": "仅作屋面浅灰、白边与设备罩外观参考；不复制旧机房位置。"
+        },
+        {
+          "id": "V37.1 Studio / V37.1 base housing_v10_a_* 类阳台/橙框组件（未与F14唯一绑定）",
+          "source_index": "V37.1 Studio base/material index",
+          "processing": "C",
+          "decision": "缺少唯一身份绑定，不能作为F14实测资产；仅按已读语法规则生成。"
+        }
+      ],
+      "core_inset_m": 0.72,
+      "long_side_min_m": 25.0,
+      "long_bay_span": [0.075, 0.925],
+      "long_bays": 10,
+      "pane_width_fraction": 0.72,
+      "balcony_bays": [0, 1, 8, 9],
+      "balcony_width_fraction": 0.68,
+      "balcony_outer_offset_m": -0.01,
+      "balcony_rail_height_m": 1.08,
+      "fin_pairs": [
+        [0.095, 0.155], [0.245, 0.305], [0.335, 0.395],
+        [0.615, 0.675], [0.705, 0.765], [0.835, 0.895]
+      ],
+      "fin_width_m": 0.24,
+      "fin_depth_m": 0.50,
+      "orange_transoms": true,
+      "central_core_span": [0.440, 0.570],
+      "central_core_protrusion_m": 0.70,
+      "central_core_overrun_m": 0.35,
+      "core_slot_width_m": 0.90,
+      "end_margin_m": 0.8,
+      "end_window_pitch_m": 3.8,
+      "end_window_width_fraction": 0.24,
+      "end_accent_depth_m": 0.28,
+      "parapet_height_m": 0.58,
+      "parapet_width_m": 0.28,
+      "roof_cores": [
+        {"u0": 0.10, "u1": 0.26, "v0": 0.26, "v1": 0.76, "height_m": 1.85},
+        {"u0": 0.73, "u1": 0.89, "v0": 0.28, "v1": 0.78, "height_m": 1.65}
+      ]
+    },
+    "C1": {
+      "style": "c1_perimeter_tower",
+      "identity": "C1 · 教师周转公寓（V39 buildings.json；C1#；23b左下竖牌C1）",
+      "input_geometry": "BL-C1-F / BL-C1-R；不规则多边形，bounds (-582.895,-593.460,-512.288,-578.772) m，外包约70.6×14.7 m，面积760.7 m²。",
+      "evidence_status": {
+        "plan": "已核母数据轮廓，status=inferred；楼脚局部受遮，不将旧模型矩形硬覆盖。",
+        "height": "报告10F、32.4 m（PDF p.42 表2-11 行6），非实测；旧V37 C1壳顶约26.9m不作为当前竣工高度。",
+        "ground": "组内明确1F架空/公共基座，但具体入口、门厅与斜挑雨棚定位未随23b绑定到本地坐标。",
+        "facade": "23b左下锁定C1一处近角：暖白大板实墙、深蓝反射玻璃叠层、灰白水平挑板、橙铜竖框；首层可见灰斜挑雨棚、橙色门套与青绿圆形标识，但该角罗盘/世界坐标未定。"
+      },
+      "view_sources": [
+        {
+          "file": "云谷双片读图_20261216/读片/23b.jpg",
+          "local": "左下立面与竖牌C1；全图5760×5760，V40裁图对应低部雨棚/门套/高层玻璃叠层。",
+          "date": "未知（场景23b）",
+          "supports": "楼牌C1、暖白大板、深蓝玻璃/灰白挑板/橙铜竖框及首层雨棚局部外观。"
+        },
+        {
+          "file": "云谷校区-V40/work/facade/crops/23b_left_lowrise_zoom.jpg",
+          "local": "裁图左上暖白实墙、右侧深蓝玻璃层带、下部灰色斜挑雨棚与橙门套、C1牌。",
+          "date": "未知（原片放大）",
+          "supports": "大面白墙分格、玻璃叠层/橙铜边、首层雨棚与橙色门套的存在性；不用于绝对尺寸。"
+        },
+        {
+          "file": "云谷校区-V41/master/building_profiles.json",
+          "local": "key=C1；foot_id=bounds_px、height_source、facades[0]。",
+          "date": "母数据2026-12-17整理",
+          "supports": "10F/32.4m、已核轮廓、仅一近角可读、其余三面与总数未知。"
+        }
+      ],
+      "estimated_boundaries": [
+        "除23b可见近角外，其他边/背面的逐窗、阳台、橙框位置由同型语汇保守外推；不声称精确总开间。",
+        "未把23b雨棚/橙色门套放在猜测的本地坐标；首层只做统一退入玻璃/白色基座代理。",
+        "橙铜竖框按可见长边节奏估计，短边只保留少量推断收边。",
+        "屋顶出梯间尺寸和位置(包围百分比)是可撤销估计；若与真实不规则屋顶不符会自动跳过，不悬空。"
+      ],
+      "untreated_faces": [
+        "首层具体架空范围、真实入口/雨棚/橙色门套/青绿标识定位、门厅与柱网。",
+        "不可见三面的逐窗、真实阳台设备、屋面机房/楼梯间精确位置、所有室内。"
+      ],
+      "historical_assets": [
+        {
+          "id": "V37.1 Studio / 28 | C1 · 橙框、层带与山墙",
+          "source_index": "_work/v37/base/objects.json；V37.1 Studio 实际网格（未提取到src16）",
+          "processing": "B",
+          "decision": "旧坐标约(-271,-357)与当前C1不符，不能整体搬回；拆取灰白层带、暖白大面、橙框/山墙的构造语法，按当前不规则轮廓重新生成。"
+        },
+        {
+          "id": "V37.1 Studio / 28 | C1 · 退界阳台",
+          "source_index": "_work/v37/base/objects.json；V37.1 Studio",
+          "processing": "B",
+          "decision": "旧退界阳台只证明该楼型有凹阳台语汇；按当前轮廓长边周期性可逆布置，不复制旧开间数和旧位置。"
+        },
+        {
+          "id": "V37.1 Studio / 28 | C1 · 阳台设备与细横片",
+          "source_index": "云谷校区-V42/work/legacy/measured.json Studio行；data=src16.npz，3744顶点/5904三角；旧范围约(-268.4,-360.7,3.64)-(-210.1,-360.1,30.14)",
+          "processing": "B",
+          "decision": "按用户只读提取信息核对：其为贴单侧的阳台设备/细横片，不可替代当前不规则主体；未导入NPZ网格，仅保留细横片层次作为外观参考，不用其证明现实设备位置。"
+        },
+        {
+          "id": "V37.1 Studio / 28 | C1 · 屋面出梯间",
+          "source_index": "_work/v37/base/objects.json；V37.1 Studio",
+          "processing": "C",
+          "decision": "旧尺寸/位置不足以确定当前出梯间；仅重建一个位于当前屋顶内部的小型估计体，并清楚标为位置估计。"
+        },
+        {
+          "id": "V37.1 Studio / 28 | C1 · 廊下步道、接坡与拉索",
+          "source_index": "_work/v37/base/objects.json；V37.1 Studio",
+          "processing": "D",
+          "decision": "旧首层廊道、接坡、拉索及场地位置可能沿袭旧错误；按housing分工不做地面/灯具/步道，保留原件不进V42。"
+        }
+      ],
+      "core_inset_m": 0.66,
+      "minimum_edge_m": 1.2,
+      "bay_margin_m": 0.72,
+      "bay_pitch_m": 3.4,
+      "pane_width_fraction": 0.78,
+      "balcony_min_edge_m": 10.0,
+      "balcony_period": 3,
+      "balcony_offset": 1,
+      "balcony_width_fraction": 0.68,
+      "balcony_outer_offset_m": -0.04,
+      "balcony_rail_height_m": 1.05,
+      "fin_period": 3,
+      "fin_offset": 1,
+      "fin_width_m": 0.28,
+      "fin_depth_m": 0.42,
+      "parapet_height_m": 0.58,
+      "parapet_width_m": 0.28,
+      "roof_core": {"u0": 0.62, "u1": 0.74, "v0": 0.22, "v1": 0.68, "height_m": 2.10}
+    },
+    "H1": {
+      "style": "h1_college_terrace",
+      "identity": "H1 · 本科生公寓/书院（V39 buildings.json；E-B01；身份按组团位置推断，37f未直接读牌）",
+      "input_geometry": "BL-H1-F / BL-H1-R；不规则U/退台围合多边形，bounds (77.795,127.925,163.906,198.969) m，外包约86.1×71.0 m，面积3217.3 m²。",
+      "evidence_status": {
+        "plan": "已核母数据轮廓，status=inferred；FAC-H1-T1为北边植草台与黄色窗框带候选，status=inferred、z_m=null。",
+        "height": "报告7F、23.95 m（PDF p.50 表2-14 行19），非实测；各翼层数与逐层标高未全部读清。",
+        "ground": "首层公共功能为主，不是纯架空；各栋/各翼门厅定位未知。",
+        "facade": "V40 37f右后侧及h12：暖白/米白水平体量、深色方/竖窗与成组带窗、部分窗加柠檬黄至橙黄宽套框、白色退台边缘与绿色屋顶/露台；无H1牌直接读取，边界与H2/H3不完全无歧义。"
+      },
+      "view_sources": [
+        {
+          "file": "云谷校区-V40/work/facade/crops/37f_H2_H1_right_zoom.jpg",
+          "local": "裁图右上/右中远景：H2之后白墙黄套窗楼；可见深色窗、黄色方/竖框、绿屋顶与退台；无H1牌。",
+          "date": "未知（37f原片裁切）",
+          "supports": "H1背景体量的白墙/黄框/深窗/绿顶/退台语法；身份为组团位置推断，不用于逐窗定量。"
+        },
+        {
+          "file": "云谷校区-V39/ref/h12.jpg",
+          "local": "右侧白墙黄框楼群与中部绿色退台屋面；用于复核同组书院退台白墙/绿顶/黄框。",
+          "date": "未知",
+          "supports": "不同裁剪来源复核公共外观；不将H2局部误套为H1逐窗。"
+        },
+        {
+          "file": "云谷校区-V41/master/campus.json",
+          "local": "FAC-H1-T1；name=北边植草台与黄色窗框带；source=SAT25绿顶白框/37f/27f；bounds_m=(117.764,186.310)-(145.595,199.967)。",
+          "date": "母数据2026-12-17整理；SAT25 2025-02-24",
+          "supports": "北侧植草退台范围、yellow window frame band的母数据候选；z_m空，故只作相对退台约2层推断。"
+        },
+        {
+          "file": "云谷校区-V41/master/building_profiles.json",
+          "local": "key=H1；height_source、facades[0]、setback_controls=['FAC-H1-T1']、outside_evidence。",
+          "date": "母数据2026-12-17整理",
+          "supports": "7F/23.95m、首层公共功能、H1与H2/H3/H4不共享退台序列、东侧坡口/绿色退台候选。"
+        }
+      ],
+      "estimated_boundaries": [
+        "把FAC-H1-T1作为5F屋顶/约17.1m退台、其上保留两翼至7F，是沿用母数据0.72H退台关系的相对推断，不是实测标高。",
+        "黄色窗框分布为已见外观的统计式代理（下段约46%、上段约76%选取），不是逐窗位置图。",
+        "H1身份与37f中H2之后的背景楼按组团位置绑定，无牌号直读；其余方向未单独核实，逐窗同样为估计。",
+        "退台3块种植池、低位屋面绿化斑块和3处白色机房位置/尺寸均为可撤销估计，非竣工构造。",
+        "首层未定位门厅，统一用深色退入玻璃界面代理，不声称架空或具体入口。"
+      ],
+      "untreated_faces": [
+        "H1逐翼真实层数/逐层标高、首层门厅与公共入口、内院真实门窗划分、坡口精确几何。",
+        "室内、楼牌、真实种植种类与屋面设备、逐窗黄色套框实际数量。"
+      ],
+      "historical_assets": [
+        {
+          "id": "V37.1 Studio / CAMPUS_college_0_v11_floor_*_slab__college_white_mineral_render ; *_balcony_piers__college_white_mineral_render",
+          "source_index": "_work/v37/base/objects.json；对象层（可能的旧书院标号资产，未与H1逐项唯一绑定）",
+          "processing": "C",
+          "decision": "仅用于观察白色水平挑板/阳台墙肢/退台的构造语汇；因旧H栋标号与当前H1对应关系未证，不导入网格，按当前不规则母数据与37f/h12重做。"
+        },
+        {
+          "id": "V37.1 Studio / CAMPUS_college_0_roof_merged_16.393__college_roof_green_finish ; CAMPUS_college_0_roof_parapet__college_white_mineral_render",
+          "source_index": "_work/v37/base/objects.json；对象层（旧书院屋顶合并层，身份未唯一绑定）",
+          "processing": "C",
+          "decision": "仅作绿色屋面+白色女儿墙/种植池外观参考；退台与绿顶实际范围以当前FAC-H1-T1和轮廓重算，不复制旧标高16.393m。"
+        },
+        {
+          "id": "V37.1 Studio / V37.1 base college_0/v11 窗框、窗洞子件（未能确认当前H1对应）",
+          "source_index": "_work/v37/base/objects.json；对象层",
+          "processing": "D",
+          "decision": "身份/位置/比例均不能唯一落到当前H1，拒绝整组迁入；黄色框只按37f/h12可见语法重新生成。"
+        }
+      ],
+      "core_inset_m": 0.55,
+      "terrace_control_id": "FAC-H1-T1",
+      "fallback_terrace": [0.46, 0.82, 0.79, 1.0],
+      "upper_floors_over_terrace": 2,
+      "minimum_edge_m": 1.2,
+      "bay_margin_m": 0.72,
+      "bay_pitch_m": 3.35,
+      "pane_width_fraction": 0.58,
+      "ground_sill_m": 0.45,
+      "ground_head_m": 0.35,
+      "yellow_frame_upper_percent": 76,
+      "yellow_frame_lower_percent": 46,
+      "yellow_frame_thickness_m": 0.15,
+      "yellow_frame_depth_m": 0.20,
+      "parapet_height_m": 0.58,
+      "parapet_width_m": 0.28,
+      "roof_cores": [
+        {"u0": 0.045, "u1": 0.155, "v0": 0.25, "v1": 0.49, "height_m": 1.90},
+        {"u0": 0.80, "u1": 0.925, "v0": 0.38, "v1": 0.67, "height_m": 2.10},
+        {"u0": 0.045, "u1": 0.25, "v0": 0.05, "v1": 0.17, "height_m": 1.50}
+      ]
+    }
+  },
+  "not_handled": {
+    "reason_selector": "以下键不在buildings，build() 返回 False，由主控保留原状或另派。未核 C/D 不套用F/H模板。",
+    "F_group": {
+      "keys": ["F3", "F4", "F5", "F6", "F7", "F8", "F9", "F11", "F15", "F16", "F17"],
+      "analysis": "F6–F8、F11、F15、F17为已升级主体不接管；F3–F5、F9为长板/点楼但站位未绑定至逐栋，F16为低层公共建筑，不在本轮8键授权内，不硬造。"
+    },
+    "C_group": {
+      "keys": ["C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10", "C11", "C12", "C13", "C14", "C15"],
+      "analysis": "V40 facades.json 均为unknown；C11–15虽在历史base有housing_v10_c_*及Studio28 C14/C15组件，但对应关系/形体/位置未与当前母数据逐栋闭合，且普通条楼/12F与F12–14不同，不接管。"
+    },
+    "public_and_low_rise": {
+      "keys": ["C16", "C17", "C18", "C19", "D-P01", "D-P02", "D-P03", "D-P04", "D-P05"],
+      "analysis": "C16/C18/C19已有fronts41候选升级，C17证据不足；D组未与逐个UID绑定，均不接管。"
+    }
+  }
+}

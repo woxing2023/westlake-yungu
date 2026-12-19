@@ -1,0 +1,103 @@
+{
+  "version":"V44-street44-1",
+  "coordinate_system":"local metric; X east, Y north, Z up; origin and datum inherited from V43 master/ground.m.json",
+  "evidence":[
+    "云谷校区-V39/raw/campus.png 4864x5120; local crop registered by x=(u-3536)*0.25769, y=(1738-v)*0.25769; 2025-02-24",
+    "work/street/evidence/I1_raw.jpg (x=-20..240,y=-460..-140)",
+    "work/street/evidence/research_E11_E13_raw.jpg (x=-530..-30,y=-210..170)",
+    "work/street/evidence/library_E12_raw.jpg (x=-530..-270,y=-120..170)",
+    "云谷校区-V43/evidence/06llab.jpg and ref37.jpg: real planting, continuous dark asphalt, pale paving and edge lines",
+    "云谷校区-V43/images/V43_Final_Arena.png, I27.png, E12-roof.png, Research.png used only to locate defects, never as ground geometry"
+  ],
+  "method":"路面矢量在 master/ground.m.json。三区局部查询及轴线确认原片后，叠加路边实线与中心虚线。标线宽度与断续暂定。",
+  "uncertain_kinds":[
+    "A-review",
+    "B-edge",
+    "B-green",
+    "B-light",
+    "C-change",
+    "C-crown",
+    "C-interface",
+    "C-roof",
+    "C-seams",
+    "C-shadow",
+    "D-edge",
+    "D-green",
+    "green_est",
+    "slope"
+  ],
+  "excluded_zone":{
+    "description":"H3/H4 precinct and all x>55,y>-118 left untouched",
+    "x_gt":55,
+    "y_gt":-118
+  },
+  "zones":{
+    "I1":[
+      -32,
+      -335,
+      208,
+      -192
+    ],
+    "RESEARCH":[
+      -312,
+      -188,
+      18,
+      65
+    ],
+    "LIBRARY":[
+      -505,
+      -92,
+      -285,
+      152
+    ]
+  },
+  "roles":{
+    "plaza":"lighter staggered granite paving for aprons, forecourts and promenade",
+    "stone":"darker granite perimeter/drainage course and inset bands",
+    "path":"pedestrian-only paving spine / approach",
+    "lawn":"former shadow/vegetation inference made continuous lawn; still supports tree raycast",
+    "planting":"continuous planted edge beside west sports facade and under existing canopy"
+  },
+  "road_markings":[
+    {
+      "id":"RN-ER05b",
+      "width":8.5,
+      "center":true
+    },
+    {
+      "id":"RN-ER04",
+      "width":8.3,
+      "center":false
+    },
+    {
+      "id":"RN-I03",
+      "width":9.0,
+      "center":true
+    },
+    {
+      "id":"RN-A05",
+      "width":7.5,
+      "center":true
+    },
+    {
+      "id":"RN-A06",
+      "width":6.2,
+      "center":false
+    },
+    {
+      "id":"RN-A07",
+      "width":6.3,
+      "center":false
+    },
+    {
+      "id":"RN-A09",
+      "width":7.2,
+      "center":true
+    }
+  ],
+  "limits":[
+    "Aerial date unknown; some visible bare ground and construction vehicles are historical, not modeled as permanent ground.",
+    "Material module sizes (4.8 m expansion rhythm, 0.092 m curb strap, 0.072 m painted line) are explicit estimates, not field measurements.",
+    "Tree positions and building bridge/water assets owned by other collaborators are not edited."
+  ]
+}

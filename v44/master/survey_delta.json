@@ -1,0 +1,351 @@
+{
+  "changes":[
+    {
+      "id":"V41-H3-shore",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"43S 灌木和草地延伸，37f 曲桥东南侧为种植岸坡。内部树池、沟和坡度待核。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"V41-H3-flank",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"43r、43S 内外侧分别可见，保留遮挡区尺度误差。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"V41-J01-branch",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"43S 桥边至浅灰弯路的路缘",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"SF-EP05",
+      "prior":"V38/data/East.json#P05 / SAT25 / 43 +78° −5°, 27 −7°, survey.py",
+      "previous_m2":220.10755935705055,
+      "delta_m2":117.12484255929503,
+      "summary":"近侧按43图两侧缘，远侧渐接卫片原线。旧轴偏入草坪，转折外缘南移。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"SF-EP23",
+      "prior":"V38/data/East.json#P23 / SAT25 / 43 +78° −5°, 27 −7°, survey.py",
+      "previous_m2":65.95707645135002,
+      "delta_m2":17.55803517215006,
+      "summary":"43r 内侧浅色回弯，远端按卫片，宽度估计。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"V40-H5-B",
+      "prior":"V38 East grass_control / 43r 反投影，边界条件估计",
+      "previous_m2":226.81615808756564,
+      "delta_m2":123.0760741490929,
+      "summary":"43r 前端为弧线，与两侧硬面共边。坡顶未定。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"V41-H5-apron",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"清除重读为第二条深带的灰影，保留黄线分区。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"SF-ET21",
+      "prior":"V38/data/East.json#T21 / SAT25 / 06 37 43",
+      "previous_m2":400.15585824989984,
+      "delta_m2":69.08860746969692,
+      "summary":"43r 左转内缘与黄色实线对应，远端受透视压缩。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"SF-ET23",
+      "prior":"V38/data/East.json#T23 / SAT25 / 06 37 43",
+      "previous_m2":150.4850245059499,
+      "delta_m2":77.17903253436023,
+      "summary":"43r 近地面两缘与草坪岛和曲桥方向配合。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"SF-ET24",
+      "summary":"withdrawn · 43r 无第二条并列深带",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"V41-Y43",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"实拍有标记，内容不清，仅作外缘。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"RN-EP05",
+      "prior":"V38/data/East.json#P05 / SAT25 / 43 +78° −5°, 27 −7°, survey.py",
+      "previous_m2":0.0,
+      "delta_m2":null,
+      "summary":"按两侧铺装间重定参考轴。保留入广场、南侧原端点和原权限。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"RN-EP23",
+      "prior":"V38/data/East.json#P23 / SAT25 / 43 +78° −5°, 27 −7°, survey.py",
+      "previous_m2":0.0,
+      "delta_m2":null,
+      "summary":"按两侧铺装间重定参考轴。保留入广场、南侧原端点和原权限。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"V41-SPORT-BED",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"27l 直接可见环形座台、植床与灰路，细小树池和边界未量。",
+      "source":"读片/27l.jpg 5760方幅下部，导览创建与拍摄日不同，拍摄日未知。V39/raw/campus.png 2025-02-24 原片 x3559–3808,y3303–3677"
+    },
+    {
+      "id":"V41-P-I13S",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"两侧边见27l，宽3–5米估计，止于路缘。",
+      "source":"读片/27l.jpg 5760方幅下部，导览创建与拍摄日不同，拍摄日未知。V39/raw/campus.png 2025-02-24 原片 x3559–3808,y3303–3677"
+    },
+    {
+      "id":"V41-R-I13S",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"仅为物理接面，不延伸到车行面。",
+      "source":"读片/27l.jpg 5760方幅下部，导览创建与拍摄日不同，拍摄日未知。V39/raw/campus.png 2025-02-24 原片 x3559–3808,y3303–3677"
+    },
+    {
+      "id":"V41-P-I13N",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"两侧边见27l，宽3–5米估计，止于路缘。",
+      "source":"读片/27l.jpg 5760方幅下部，导览创建与拍摄日不同，拍摄日未知。V39/raw/campus.png 2025-02-24 原片 x3559–3808,y3303–3677"
+    },
+    {
+      "id":"V41-R-I13N",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"仅为物理接面，不延伸到车行面。",
+      "source":"读片/27l.jpg 5760方幅下部，导览创建与拍摄日不同，拍摄日未知。V39/raw/campus.png 2025-02-24 原片 x3559–3808,y3303–3677"
+    },
+    {
+      "id":"V41-I2-GARDEN",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"可见段按27l园路中心估计，宽约1.3米，不生成遮挡部分。独立景观步面，未承诺导航。",
+      "source":"读片/27l.jpg 5760方幅下部，导览创建与拍摄日不同，拍摄日未知。V39/raw/campus.png 2025-02-24 原片 x3559–3808,y3303–3677"
+    },
+    {
+      "id":"V41-BANK-F",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"住宅临河红径两侧，北岸66前排点楼、两端桥头与连续岸草。 仅植被岸带类型可判。宽度按路径、岸顶约束并估计，树下不指定草种，非实测岸顶。",
+      "source":"V38/ref/66.jpg, 66f 右中, SAT25，全景日期未知，2025-02-24 卫片约束平面。"
+    },
+    {
+      "id":"V41-BANK-H",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"曲桥上下游红径两侧草坡，桥下阴影另列。 仅植被岸带类型可判。宽度按路径、岸顶约束并估计，树下不指定草种，非实测岸顶。",
+      "source":"66f 左方与27f上侧、43b、37f曲桥，全景日期未知，2025-02-24 卫片约束平面。"
+    },
+    {
+      "id":"V41-BANK-E",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"白色书院转角至南汊，南侧曲线步道外。 仅植被岸带类型可判。宽度按路径、岸顶约束并估计，树下不指定草种，非实测岸顶。",
+      "source":"27f 白色H4临河和37f，全景日期未知，2025-02-24 卫片约束平面。"
+    },
+    {
+      "id":"V41-BANK-N",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"北轴桥两汊近水植被，保留主桥、红径和硬铺地。 仅植被岸带类型可判。宽度按路径、岸顶约束并估计，树下不指定草种，非实测岸顶。",
+      "source":"66f 中下北桥两侧，全景日期未知，2025-02-24 卫片约束平面。"
+    },
+    {
+      "id":"V41-BANK-W",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"住宅对岸图书中心以西的带状岸坡。 仅植被岸带类型可判。宽度按路径、岸顶约束并估计，树下不指定草种，非实测岸顶。",
+      "source":"66f +40 西半部，SAT25，全景日期未知，2025-02-24 卫片约束平面。"
+    },
+    {
+      "id":"V41-BANK-X",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"东侧双汊弯岸，两侧浅坡。 仅植被岸带类型可判。宽度按路径、岸顶约束并估计，树下不指定草种，非实测岸顶。",
+      "source":"37f、43b、66f 左中，全景日期未知，2025-02-24 卫片约束平面。"
+    },
+    {
+      "id":"V41-GREEN-38-a",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"38f 左侧和 37f 正面，H3 北门前树列、扇形草带。 范围估计，树下仍有不可见部分。",
+      "source":"读片/37f、38f、38r、27f、66f，拍摄日期未知。SAT25 单独核方向。"
+    },
+    {
+      "id":"V41-GREEN-38-b",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"38f 右侧 H2 花池前绿带，端点不外推至院内。 范围估计，树下仍有不可见部分。",
+      "source":"读片/37f、38f、38r、27f、66f，拍摄日期未知。SAT25 单独核方向。"
+    },
+    {
+      "id":"V41-GREEN-38-c",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"38r 及37f H2 临街树列，楼脚接地另留待核。 范围估计，树下仍有不可见部分。",
+      "source":"读片/37f、38f、38r、27f、66f，拍摄日期未知。SAT25 单独核方向。"
+    },
+    {
+      "id":"V41-GREEN-38-d",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"37f 前景隔离绿带与沿街树列。 范围估计，树下仍有不可见部分。",
+      "source":"读片/37f、38f、38r、27f、66f，拍摄日期未知。SAT25 单独核方向。"
+    },
+    {
+      "id":"V41-GREEN-H4south",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"27f 前景白色 H4 外的草坡，按硬坪及近水边线裁剪。 范围估计，树下仍有不可见部分。",
+      "source":"读片/37f、38f、38r、27f、66f，拍摄日期未知。SAT25 单独核方向。"
+    },
+    {
+      "id":"V41-GREEN-H3w",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"43r 草坪与浅径，37f及27f 侧后向延展。 范围估计，树下仍有不可见部分。",
+      "source":"读片/37f、38f、38r、27f、66f，拍摄日期未知。SAT25 单独核方向。"
+    },
+    {
+      "id":"V41-GREEN-F17",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"66f +40 临河食堂柱廊南侧可见绿地，四周硬地保留。 范围估计，树下仍有不可见部分。",
+      "source":"读片/37f、38f、38r、27f、66f，拍摄日期未知。SAT25 单独核方向。"
+    },
+    {
+      "id":"V41-H5-lip",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"43f 南缘以实景回投值收边。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"HS-H5-LAWN-ISLAND",
+      "prior":"SAT25 3420,1540–3850,1770 / 43f,r / EIA24 p51 / H5",
+      "previous_m2":237.66143818075003,
+      "delta_m2":45.732684628951944,
+      "summary":"近边来自43f原幅HSV分割及人工剔除树干干扰，北边保留卫片上口，前缘尺度是地平投影估计。",
+      "source":"V38/ref/43.jpg 1320×792、原始43r/43f及43S同站。37f看远侧。成景，拍摄日期未知。V39/raw/campus.png 2025-02-24 仅方向和远端。"
+    },
+    {
+      "id":"V41-E0-GARDEN",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"按各岛实体边拟合周期曲线，保留已核地物禁入范围。树影内收口约 0.5–1.5 m估计。",
+      "source":"V39/raw/campus.png 2025-02-24 原分辨率 1731,2114 起，16处圆弧边界。11_detail、06f与66f确认草与浅色石径。"
+    },
+    {
+      "id":"V41-E0-STONE",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"与曲线草岛共边，底图不推定路权或石材规格。",
+      "source":"V39/raw/campus.png 2025-02-24 原分辨率 1731,2114 起，16处圆弧边界。11_detail、06f与66f确认草与浅色石径。"
+    },
+    {
+      "id":"H2",
+      "summary":"改为东低西高，逐段平台和户外梯从同一组数值生成。",
+      "source":"读片 38f 右端楼号和低段三排窗加首层，37f 右下屋面三段退台西升。两处独立站，日期未知。"
+    },
+    {
+      "id":"V41-PLATE-H3",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"仅复原楼号，牌面规格和高度估计。",
+      "source":"读片/43r 正面左侧柱外，拍摄日期未知"
+    },
+    {
+      "id":"V41-PLATE-H2",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"仅复原楼号，牌面规格和高度估计。",
+      "source":"读片/38f 右上转角，拍摄日期未知"
+    },
+    {
+      "id":"V41-X38",
+      "prior":null,
+      "previous_m2":null,
+      "delta_m2":null,
+      "summary":"可见过街样式，线数与端口高差待核。",
+      "source":"读片/37f 右中斑马线、38f 前景远端。V39/raw/campus.png (4231,1559) 附近。"
+    }
+  ],
+  "ground_delta_m2":{
+    "water":0.0,
+    "pool":0.0,
+    "foot":0.0,
+    "sport":0.0,
+    "lawn":-74.8,
+    "planting":-72.663,
+    "road":0.0,
+    "red":0.0,
+    "dark":-111.316,
+    "stone":570.39,
+    "path":106.119,
+    "parking":0.0,
+    "ochre":0.0,
+    "court":0.0,
+    "plaza":-178.693,
+    "slope":0.0,
+    "C-change":0.0,
+    "C-interface":0.0,
+    "C-roof":0.0,
+    "C-crown":-8549.035,
+    "B-green":-4522.513,
+    "D-green":-5570.942,
+    "C-shadow":0.0,
+    "B-edge":-4638.012,
+    "D-edge":-522.863,
+    "A-review":-10032.191,
+    "B-light":-112.0,
+    "reserve":0.0,
+    "C-seams":0.0,
+    "green_est":33708.493
+  },
+  "status":"Partial exterior. No access changes."
+}

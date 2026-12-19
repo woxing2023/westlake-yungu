@@ -1,0 +1,73 @@
+{
+  "sources":[
+    "V40/evidence/07b、03f 和 SAT25 x2080–2520 y3840–4200，刻度估计。",
+    "V40/evidence/09f 原片同站左、右与背面，09b地面中心井盖和边线。",
+    "05_detail，04_detail 硬坪与深色侧嵌条。",
+    "V25 south25.py 花带内外色序和 V27 streets.py 灯具规则；坐标不继承。"
+  ],
+  "rings":[
+    [
+      16.24,
+      0.164
+    ],
+    [
+      15.81,
+      0.095
+    ],
+    [
+      14.53,
+      0.152
+    ]
+  ],
+  "accent":[
+    [
+      [
+        -396,
+        -591.91
+      ],
+      [
+        -352,
+        -591.91
+      ]
+    ],
+    [
+      [
+        -396,
+        -596.43
+      ],
+      [
+        -352,
+        -596.43
+      ]
+    ],
+    [
+      [
+        -292,
+        -591.91
+      ],
+      [
+        -248,
+        -591.91
+      ]
+    ],
+    [
+      [
+        -292,
+        -596.43
+      ],
+      [
+        -248,
+        -596.43
+      ]
+    ]
+  ],
+  "eastline":{
+    "key":"RN-A10",
+    "from_y":-402,
+    "to_y":-274,
+    "offset":-3.66,
+    "estimated":true
+  },
+  "crossbeam":"Fitted to entrance photo 09b, not measured. Surface details must be clipped to terrain.",
+  "sidewalk":"ground.m.json classes only, no new street graph"
+}

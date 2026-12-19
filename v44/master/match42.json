@@ -1,0 +1,75 @@
+{
+  "groups":{
+    "ring":{
+      "old_minus_current_m":[
+        301.98,
+        207.89,
+        0
+      ],
+      "anchor":"E0 表心与旧V25弧带中心，西翼参考"
+    },
+    "sc":{
+      "old_minus_current_m":[
+        307.01,
+        207.78,
+        0
+      ],
+      "anchor":"AC-C00 玻璃中心"
+    },
+    "south":{
+      "old_minus_current_m":[
+        304.23,
+        201.88,
+        0
+      ],
+      "anchor":"V32 题名字面"
+    },
+    "east":{
+      "old_minus_current_m":[
+        309.11,
+        241.77,
+        0
+      ],
+      "anchor":"工学楼旧车棚中心与09f新暂定位，方向不动，不用旧点反校新空间。"
+    },
+    "H":{
+      "old_minus_current_m":[
+        305.9,
+        201.94,
+        0
+      ],
+      "anchor":"H3 东棚中心"
+    },
+    "life":{
+      "old_minus_current_m":[
+        307.7,
+        226,
+        0
+      ],
+      "anchor":"C1 外墙横片近似局部相对量"
+    },
+    "food":{
+      "old_minus_current_m":[
+        317.4,
+        193.6,
+        0
+      ],
+      "anchor":"C17 主屋面设备组近似"
+    }
+  },
+  "use":{
+    "Sci07":"sc",
+    "Sci-walk":"sc",
+    "Sci-inside":"sc",
+    "Gate02":"south",
+    "Admin04":"south",
+    "Service04":"south",
+    "Eng09":"east",
+    "Eng-side":"east",
+    "E37":"H",
+    "E43":"H",
+    "C-court":"life",
+    "Food19":"food"
+  },
+  "limits":"V37.1 仅细节参考。局部平移，不改镜头朝向和视场。历史物体的互相偏位保留，不作为新工程尺度。灯光与底面随原版。"
+}

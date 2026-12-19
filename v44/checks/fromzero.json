@@ -1,0 +1,30 @@
+{
+  "original":"3893e140d4d2d255641ba47732789bebd4f06110d51acc26f300cedbd9fb31d1",
+  "rebuilt":"8baf19de325b5d0f6e68ba51388fde26b435ccc7720bba2b96d82f1c7ec37112",
+  "independent":"..\\_work\\v44\\release-fromzero\\model\\Yungu_V44.blend",
+  "same_binary":false,
+  "matches":{
+    "objects":true,
+    "mesh_objects":true,
+    "triangles":true,
+    "unique_triangles":true,
+    "packed_images":true,
+    "retained_signatures":true,
+    "cameras":true,
+    "V44/library.json":true,
+    "V44/bridges.json":true,
+    "V44/coverage.json":true,
+    "V44/field.json":true,
+    "V44/ortho.png":true,
+    "V44/lower.png":true,
+    "V44/sections.png":true,
+    "signature":true,
+    "boxes":true,
+    "roots":true,
+    "V44_contacts.json":true,
+    "visible_materials_bounds":true
+  },
+  "unexpected":[],
+  "rebuild_verified":true,
+  "note":"分别重开后逐名比较可见性、网格尺寸、材质、地物、逐桥及各梯段。文件内部生成时间及排序不作为同一性判据。"
+}
